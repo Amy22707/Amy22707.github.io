@@ -1,4 +1,51 @@
 {
+  "blog/december2026/index.html": {
+    "倒排文档": {
+      "en": "Inverted Index"
+    },
+    "开关问题": {
+      "en": "The Switch Problem"
+    },
+    "四分树": {
+      "en": "Quadtree"
+    },
+    "回文子序列": {
+      "en": "Palindromic Subsequences"
+    },
+    "map不能按value排序，因此把map转为vector<set<string,int>>然后自定义排序。set默认从小到大排序。": {
+      "en": "You can't sort a map by value, so I converted it to a vector<set<string,int>> and used a custom comparator. A set sorts in ascending order by default."
+    },
+    "异或方程高斯消元": {
+      "en": "Gaussian Elimination for a System of XOR Equations"
+    },
+    "两连通块大小分别为a和b，合并后增加的路径数为": {
+      "en": "Merging two connected components of sizes a and b increases the number of paths by"
+    },
+    "另：不开long long见祖宗。": {
+      "en": "Also: skip long long and you're dead."
+    },
+    "这辈子再也不会忘记小根堆的写法或者写错Dijkstra了。其实验证的话也可以三角不等式线性解法。": {
+      "en": "I'm never going to forget how to write a min-heap or mess up Dijkstra's algorithm again. Actually, if you just need to verify the result, you can also use the triangle inequality to do it in linear time."
+    },
+    "求逆序对数": {
+      "en": "Counting Inversions"
+    },
+    "距离排序": {
+      "en": "Sorting by Distance"
+    },
+    "底层使用归并排序，为稳定排序": {
+      "en": "uses merge sort and is stable"
+    },
+    "转大写，": {
+      "en": "converts to uppercase,"
+    },
+    "转小写": {
+      "en": "converts to lowercase"
+    },
+    "向字符串中插入": {
+      "en": "inserts text into a string"
+    }
+  },
   "blog/agent-systems-wiki/index.html": {
     "如果 A 的历史刚写进 CPU，B、C 的大历史又把它挤走；A 回来后重算并写入，接着又挤走 B。问题是状态没有活到复用时刻，单次搬运速度无法解释它。": {
       "en": "Suppose A's history has just been written to CPU memory, only to be evicted by the large histories of B and C. When A returns, it recomputes and writes its state, evicting B in turn. The problem is that state does not survive until reuse; the speed of an individual transfer cannot explain it."
@@ -40,6 +87,15 @@
     }
   },
   "studio/travel-frog/index.html": {
+    "网盘中的文件对应 v0.2.5。": {
+      "en": "The files on Baidu Netdisk are for v0.2.5."
+    },
+    "普通版和图鉴版的庭院会在北京时间的立春、立夏、立秋和立冬换季。": {
+      "en": "In both the Normal and Gallery editions, the courtyard changes seasons at the Start of Spring, Summer, Autumn, and Winter, following Beijing time."
+    },
+    "需要 Windows 10 / 11 的 64 位系统与 Microsoft WebView2 Runtime。Windows 使用内嵌 WebView2 的独立游戏窗口。下载文件没有商业代码签名；若系统提示风险，请核实下载来源后自行决定是否继续。": {
+      "en": "Requires 64-bit Windows 10 or 11 and the Microsoft WebView2 Runtime. The Windows version runs in a standalone window with WebView2 embedded. The downloads do not have a commercial code signature. If Windows displays a warning, verify the download source before deciding whether to proceed."
+    },
     "GALLERY EDITION": {
       "zh": "图鉴版"
     },
@@ -159,9 +215,6 @@
     },
     "。覆盖升级请选择原来的安装目录。换目录或换电脑时，先导出存档，再在新位置的同一版本中导入。关闭游戏窗口后，本地服务会自动退出。": {
       "en": ". To upgrade in place, select the original install folder. When changing folders or computers, export a save first, then import it into the same edition at the new location. Closing the game window also shuts down the local service."
-    },
-    "需要 Windows 10 / 11 的 64 位系统与 Microsoft WebView2 Runtime。Windows v0.2.4 使用内嵌 WebView2 的独立游戏窗口。下载文件没有商业代码签名；若系统提示风险，请核实下载来源后自行决定是否继续。": {
-      "en": "Windows 10 or 11 (64-bit) and Microsoft WebView2 Runtime are required. Windows v0.2.4 runs in its own window with an embedded WebView2. The downloads are not commercially code-signed; if your system warns you, verify the download source and decide whether to continue."
     },
     "在「 → 关于本机」查看芯片。Apple 芯片选择 arm64，Intel 芯片选择 x86_64。需要 macOS 13 或更新版本。": {
       "en": "Check the chip in Apple menu → About This Mac. Choose arm64 for Apple silicon or x86_64 for Intel. The game requires macOS 13 or later."
@@ -325,9 +378,39 @@
     },
     "小技巧：提前记录后序遍历每个节点在中序遍历中的位置。": {
       "en": "Tip: while performing the postorder traversal, record each node's position in the inorder sequence in advance."
+    },
+    "树的转换": {
+      "en": "Tree Conversion"
+    },
+    "发现它，抓住它": {
+      "en": "Find Them, Catch Them"
+    },
+    "种类并查集。开一个数组记录是否和根节点是同一团体，是的话为0，不是为1。只要有关系就合并，每次合并时异或一下。查找时路径压缩也通过异或维持关系。": {
+      "en": "Use a parity disjoint-set union (DSU). After a find, a node's parity is 0 if it belongs to the same gang as its root and 1 otherwise. When given a relation, merge the sets and update the parity with XOR. Path compression also uses XOR to preserve the relationships."
     }
   },
   "blog/travel-frog/index.html": {
+    "Stage45.导入后庭院空白": {
+      "en": "Stage45. Blank Courtyard After Import"
+    },
+    "该日志将持续更新该项目的进度与技术实现。代码同步于": {
+      "en": "This log will track the project's progress and technical implementation. The code is also available at"
+    },
+    "2026.12.4编：由于": {
+      "en": "Edit, December 4, 2026: Since"
+    },
+    "游戏复活了": {
+      "en": "the game is back"
+    },
+    "，本项目后续不再更新，仅作为学习记录。特此庆祝🥰🥰🥰": {
+      "en": ", I won't be updating this project anymore. I'll keep it here as a record of what I learned. Time to celebrate! 🥰🥰🥰"
+    },
+    "Windows 普通版 v0.2.4 导入缺少天气记录的登录备份后，庭院会尝试读取编号为 00 的资源，小屋仍可打开。登录时统一按当前节气返回季节。存档中的时段有效时沿用该时段，缺失或无效时使用白天。先前已导入的存档更新后重新打开即可读取正确的庭院资源。": {
+      "en": "In the Windows Normal Edition v0.2.4, importing a login backup with no weather record made the courtyard try to load asset 00. The house still opened. Login now returns the season based on the current solar term. If the save has a valid time of day, the game keeps it; otherwise it defaults to daytime. If you've already imported a save, just reopen it after updating to load the correct courtyard assets."
+    },
+    "回归测试覆盖缺少天气记录的 JSONL、时段无效或天气字段格式异常的 .frogsave，以及有效时段的保留。相关反馈见": {
+      "en": "Regression tests covered JSONL files missing weather records, .frogsave files with invalid times of day or malformed weather fields, and preservation of valid times of day. See"
+    },
     "Stage40.本地体验修正与旅行循环复核": {
       "en": "Stage 40. Local Gameplay Fixes and Travel-Cycle Verification"
     },
@@ -535,6 +618,36 @@
     "Stage42.返程照片保存与立冬料理补领": {
       "en": "Stage42. Saving Return Photos and Claiming Missed Start-of-Winter Dishes"
     },
+    "Stage43.庭院按节气换季": {
+      "en": "Stage43. Courtyard Seasons Follow the Solar Terms"
+    },
+    "庭院的背景、屋外摆件与积雪覆盖原本已有四季和不同时段的资源。离线运行时，季节取自存档里的旧天气记录，因此到了冬天也会继续显示秋景。": {
+      "en": "The courtyard already had backgrounds, outdoor decorations, and snow cover assets for different seasons and times of day. In offline play, the season came from an old weather record in the save, so the courtyard could still look like autumn in winter."
+    },
+    "现在普通版和图鉴版在登录同步时读取当天的季节，同一天的判断与游戏日历统一使用北京时间。立春、立夏、立秋、立冬零点分别切换对应皮肤。2026年的日期是2月4日、5月5日、8月7日和11月7日，之后根据各年的节气表调整。": {
+      "en": "The Normal and Gallery editions now get the current season when they sync at login. Both the day check and the in-game calendar use Beijing time. The courtyard switches to the corresponding look at midnight on the Start of Spring, Summer, Autumn, and Winter. In 2026, those dates are February 4, May 5, August 7, and November 7; later years follow their own solar-term calendars."
+    },
+    "TapTap玩家记录显示11月底已可见雪景，现有9月存档记录了秋景。具体官服切换日尚无完整资料，按四个节气切换是离线版的时间规则。": {
+      "en": "TapTap player records show snow by late November, while the September saves we have show autumn scenery. The exact dates when the official servers switched seasons are not fully documented; the offline edition uses these four solar terms as its own rule."
+    },
+    "测试覆盖四个节气前后一秒、跨年和各年的日期差异，也验证了两版读取旧秋季存档时会收到冬季场景。两版本地网页均已实际加载冬季庭院。": {
+      "en": "Tests covered one second before and after each of the four solar-term transitions, the turn of the year, and differences in dates from year to year. They also confirmed that both editions receive the winter scene when loading an old autumn save. The winter courtyard was also loaded in both editions in the local web builds."
+    },
+    "Stage44.存档与客户端状态同步": {
+      "en": "Stage44. Syncing Saves and Client State"
+    },
+    "普通版和图鉴版共用存档加载流程。网页、PWA 和安卓导入官服备份后，会和桌面版一样处理缺少本地行程的在途状态。已有本地行程按存档时间继续。许愿池在登录时同步，抽中的家具立即记入家具清单。": {
+      "en": "The Normal and Gallery editions share the same save-loading process. After importing a backup from the official servers, the web, PWA, and Android versions now handle an in-progress trip with no local itinerary the same way the desktop versions do. Existing local trips resume based on the saved timing. The wishing pool syncs at login, and any furniture won is added to the furniture list immediately."
+    },
+    "回到庭院时同步花盆、集草网、家具摊与周末小插曲；进屋时同步花瓶的开花阶段。打开堆肥箱、工作台和手作房时读取最新状态。日历和烹饪任务在收到奖励或完成相应操作后刷新进度，收割三叶草不再计入扭蛋机的消费任务。": {
+      "en": "Returning to the courtyard syncs the flower pots, clover collection net, furniture stall, and weekend vignettes. Going indoors syncs the vase's blooming stage. Opening the compost bin, workbench, or crafting room loads its latest state. Calendar and cooking tasks refresh their progress when rewards are received or the relevant actions are completed. Harvesting clovers no longer counts toward the capsule machine's spending task."
+    },
+    "本地网页两版使用隔离存档验证了导入返家，以及庭院、屋内、堆肥箱、工作台和手作房的数据刷新。Windows 两版的随包服务通过存档恢复与场景请求测试。16 项回归测试通过。": {
+      "en": "Both local web editions were tested with isolated saves to verify the frog's return after import and state refreshes in the courtyard, indoors, and in the compost bin, workbench, and crafting room. The services bundled with both Windows editions passed save recovery and scene request tests. All 16 regression tests passed."
+    },
+    "macOS 安装包构建按版本文件校验所选 Release，从对应版本的 Windows ZIP 读取客户端资源，四个安装包归入同一 Release。": {
+      "en": "The macOS installer build checks the selected release against the version file and reads the client assets from the matching Windows ZIP. All four installers go into the same release."
+    },
     "继续处理实际游玩发现的问题，修改仍保存在本地。": {
       "en": "Continuing to fix issues found in actual play; the changes are still saved locally."
     },
@@ -576,6 +689,456 @@
     }
   },
   "blog/ics/index.html": {
+    "16～128 KB": {
+      "en": "16-128 KB"
+    },
+    "256 KB～2 MB": {
+      "en": "256 KB-2 MB"
+    },
+    "4～64 MB": {
+      "en": "4-64 MB"
+    },
+    "8～64 GB": {
+      "en": "8-64 GB"
+    },
+    "256 GB～4 TB": {
+      "en": "256 GB-4 TB"
+    },
+    "1～20 TB": {
+      "en": "1-20 TB"
+    },
+    "写后读依赖（RAW）": {
+      "en": "read-after-write (RAW) dependency"
+    },
+    "。当使用者已经要读，而新结果还没写回时，直接读寄存器就可能读到旧值，这才产生了需要处理的数据冒险。": {
+      "en": ". A data hazard arises when the consumer needs the value before it has been written back: reading the register directly could return the old value."
+    },
+    "让使用者等一拍。": {
+      "en": "Stall the consumer for one cycle."
+    },
+    "值在哪一级产生，使用者最早在哪一级需要它": {
+      "en": "Which stage produces the value, and what is the earliest stage at which the consumer needs it?"
+    },
+    "第 1 讲：从一个程序看计算机系统": {
+      "en": "Lecture 1: A Computer System Through the Life of a Program"
+    },
+    "非规格化数与渐进下溢": {
+      "en": "Subnormal Numbers and Gradual Underflow"
+    },
+    "一维下标与二维数组的行跨度": {
+      "en": "One-Dimensional Indexing and Row Stride in Two-Dimensional Arrays"
+    },
+    "HCL 与多路选择逻辑": {
+      "en": "HCL and Multiplexer Logic"
+    },
+    "例三：popq 的旧栈顶与新栈指针": {
+      "en": "Example 3: The Old Top of the Stack and the New Stack Pointer in popq"
+    },
+    "组合逻辑延迟与时钟周期下限": {
+      "en": "Combinational Logic Delay and the Minimum Clock Period"
+    },
+    "控制冒险与分支预测失败": {
+      "en": "Control Hazards and Branch Mispredictions"
+    },
+    "网络接口、IP 地址与子网": {
+      "en": "Network Interfaces, IP Addresses, and Subnets"
+    },
+    "HTTP、Tiny 与代理": {
+      "en": "HTTP, Tiny, and Proxies"
+    },
+    "迭代服务器的阻塞位置": {
+      "en": "Where an Iterative Server Blocks"
+    },
+    "多进程服务器与描述符的两份引用": {
+      "en": "Multiprocess Servers and the Two Descriptor References"
+    },
+    "Pthreads 的创建、退出与回收": {
+      "en": "Creating, Exiting, and Reaping POSIX Threads"
+    },
+    "第 25 讲：共享变量、互斥与线程同步": {
+      "en": "Lecture 25: Shared Variables, Mutual Exclusion, and Thread Synchronization"
+    },
+    "信号量的 P、V 操作与互斥锁": {
+      "en": "P and V Operations on Semaphores and Mutexes"
+    },
+    "第 26 讲：读写同步、死锁与线程安全": {
+      "en": "Lecture 26: Reader-Writer Synchronization, Deadlock, and Thread Safety"
+    },
+    "读者优先与首尾读者": {
+      "en": "Reader Preference and the First and Last Readers"
+    },
+    "竞争、死锁、活锁与饥饿": {
+      "en": "Race Conditions, Deadlock, Livelock, and Starvation"
+    },
+    "L0 Linux、编译和调试工具": {
+      "en": "L0 Linux, Compilation, and Debugging Tools"
+    },
+    "SSH、SCP 和文件的位置": {
+      "en": "SSH, SCP, and File Locations"
+    },
+    "Makefile 的依赖关系": {
+      "en": "Makefile Dependencies"
+    },
+    "L1 Data Lab：从目标位反推表达式": {
+      "en": "L1 Data Lab: Working Backward from the Desired Bits"
+    },
+    "格雷码的前缀异或与分组计数": {
+      "en": "Prefix XOR and Grouped Counting for Gray Codes"
+    },
+    "由乘二反推浮点减半": {
+      "en": "Deriving Floating-Point Halving from Doubling"
+    },
+    "字节交换与异或折叠": {
+      "en": "Byte Swapping and XOR Folding"
+    },
+    "L2 Bomb Lab：从汇编还原输入条件": {
+      "en": "L2 Bomb Lab: Inferring Input Constraints from Assembly"
+    },
+    "静态文件与运行现场": {
+      "en": "Static Files and Runtime State"
+    },
+    "六个关卡与隐藏关": {
+      "en": "Six Phases and a Secret Phase"
+    },
+    "从汇编追踪栈指针": {
+      "en": "Tracing the Stack Pointer in Assembly"
+    },
+    "Part A：链表、递归与数组边界": {
+      "en": "Part A: Linked Lists, Recursion, and Array Bounds"
+    },
+    "加载值作为存储数据时的旁路": {
+      "en": "Forwarding a Loaded Value to a Store"
+    },
+    "标准流水线与优化版的区别": {
+      "en": "The Standard and Optimized Pipelines Compared"
+    },
+    "L5 Cache Lab：访存轨迹与矩阵转置": {
+      "en": "L5 Cache Lab: Memory Access Traces and Matrix Transposition"
+    },
+    "L6 Shell Lab：进程、信号与作业控制": {
+      "en": "L6 Shell Lab: Processes, Signals, and Job Control"
+    },
+    "键盘信号与状态变化": {
+      "en": "Keyboard Signals and State Changes"
+    },
+    "前台等待与丢失唤醒": {
+      "en": "Waiting for Foreground Jobs and Lost Wakeups"
+    },
+    "接口与实验约束": {
+      "en": "Interfaces and Lab Constraints"
+    },
+    "块布局、对齐与最小块": {
+      "en": "Block Layout, Alignment, and Minimum Block Size"
+    },
+    "分配、释放与合并": {
+      "en": "Allocation, Deallocation, and Coalescing"
+    },
+    "realloc 的移动与失败": {
+      "en": "When realloc Moves a Block or Fails"
+    },
+    "翻译与链接。": {
+      "en": "Translation and linking."
+    },
+    "写回、写分配": {
+      "en": "write-back, write-allocate"
+    },
+    "同一种普通信号在待处理期间会合并。": {
+      "en": "Pending instances of the same standard signal coalesce."
+    },
+    "成立，说明有连接可接收。调用": {
+      "en": "is true, a connection is ready to accept. Call"
+    },
+    "前被处理。先回收再登记，就会留下一个不存在的前台作业。": {
+      "en": ". Reaping the child before recording it leaves a nonexistent foreground job in the table."
+    },
+    "第 22 讲：计算机网络基础": {
+      "en": "Lecture 22: Computer Networking Fundamentals"
+    },
+    "主机、接入网与网络核心": {
+      "en": "Hosts, Access Networks, and the Network Core"
+    },
+    "层次": {
+      "en": "Layer"
+    },
+    "家庭接入与物理链路": {
+      "en": "Home Internet Access and Physical Links"
+    },
+    "五层协议与封装": {
+      "en": "The Five-Layer Model and Encapsulation"
+    },
+    "无线链路与移动性": {
+      "en": "Wireless Links and Mobility"
+    },
+    "网络安全目标": {
+      "en": "Network Security Goals"
+    },
+    "教材 §11.1–11.3，重点是 §11.2 的网络互连和 §11.3 的全局 IP 因特网。应用程序要与另一台机器上的进程通信，数据会经过接入网、路由器和不同类型的链路。理解这条路径后，就能看出五层协议各自负责哪一段，以及发送和接收时如何处理数据。": {
+      "en": "Textbook Sections 11.1-11.3, especially internetworking in Section 11.2 and the global IP Internet in Section 11.3. When an application communicates with a process on another machine, the data travels through access networks, routers, and different types of links. Following this path makes it easier to see what each of the five layers does and how it handles outgoing and incoming data."
+    },
+    "主机（host）": {
+      "en": "Host"
+    },
+    "也叫端系统，是运行网络应用的设备。客户端进程发起服务请求，服务端进程接收请求并响应。手机、电脑和数据中心里的服务器都属于主机。主机通过": {
+      "en": ", also called an end system, is a device that runs network applications. A client process requests a service, and a server process receives the request and responds. Phones, computers, and servers in data centers are all hosts. A host connects to a link through"
+    },
+    "网卡（网络适配器）": {
+      "en": "Network interface card (network adapter)"
+    },
+    "局域网（LAN）通常覆盖建筑物或校园，广域网（WAN）跨越更大的地理区域。": {
+      "en": "A local area network (LAN) typically covers a building or campus, while a wide area network (WAN) spans a larger geographic area."
+    },
+    "指多个网络互连形成的网络。": {
+      "en": "is a network formed by interconnecting multiple networks."
+    },
+    "指全球公共互联网，是一个具体的互联网络。服务商（ISP）为家庭、企业等提供接入，各 ISP 相互连接，数据中心和内容提供商也通过各自的网络接入。": {
+      "en": "is a specific example: the global public Internet. Internet service providers (ISPs) connect homes, businesses, and other users. ISPs interconnect, and data centers and content providers connect through their own networks."
+    },
+    "网络边缘": {
+      "en": "Network edge"
+    },
+    "放置运行应用的终端和服务器": {
+      "en": "Hosts the end devices and servers that run applications"
+    },
+    "接入网": {
+      "en": "Access network"
+    },
+    "把端系统连到接入该网络的边缘路由器，可以通过家用宽带、校园网或蜂窝网接入": {
+      "en": "Connects end systems to an edge router via home broadband, a campus network, or a cellular network"
+    },
+    "网络核心": {
+      "en": "Network core"
+    },
+    "由相互连接的路由器和链路组成，把分组逐跳送往目的网络": {
+      "en": "Consists of interconnected routers and links that forward packets hop by hop toward the destination network"
+    },
+    "交换机在局域网内转发帧，路由器在网络之间转发 IP 数据报。": {
+      "en": "Switches forward frames within a LAN; routers forward IP datagrams between networks."
+    },
+    "以太网交换机通常按目的 MAC 地址选端口。MAC 地址是链路层用于标识接口的地址。路由器按目标 IP 地址和转发表选择下一跳。下一跳是数据离开当前路由器后交付的下一台设备。": {
+      "en": "An Ethernet switch typically selects a port based on the destination MAC address. A MAC address identifies an interface at the link layer. A router uses the destination IP address and its forwarding table to select the next hop, the device that receives the data after it leaves the router."
+    },
+    "光纤入户的常见路径是「电脑或手机 → 家用路由器 → 光猫 → 运营商网络」。终端通过网线连接局域网端口，或用 Wi-Fi 接到无线接入点（AP）。家用路由器通常把 AP、以太网交换、路由等功能做在同一台设备里。": {
+      "en": "A typical fiber-to-the-home path is computer or phone → home router → optical network terminal (ONT) → ISP network. The end device connects to a LAN port via Ethernet or to a wireless access point (AP) via Wi-Fi. A home router usually combines an AP, an Ethernet switch, and a router in one device."
+    },
+    "AP 负责把无线终端接入局域网，路由功能负责在家庭局域网和外部网络之间转发。": {
+      "en": "The AP connects wireless devices to the LAN, while the router forwards traffic between the home LAN and external networks."
+    },
+    "光猫终结运营商的光纤接入链路，也可能和路由功能集成。": {
+      "en": "The ONT terminates the ISP's fiber access link and may also incorporate a router."
+    },
+    "物理媒介": {
+      "en": "Physical medium"
+    },
+    "双绞线": {
+      "en": "Twisted pair"
+    },
+    "家里和机房的以太网网线": {
+      "en": "Ethernet cables in homes and equipment rooms"
+    },
+    "同轴电缆": {
+      "en": "Coaxial cable"
+    },
+    "有线电视宽带。在光纤同轴混合网（HFC）中承担部分接入链路": {
+      "en": "Cable broadband; carries part of the access link in a hybrid fiber-coaxial (HFC) network"
+    },
+    "光纤": {
+      "en": "Optical fiber"
+    },
+    "用光信号传输，常用于光纤入户、骨干链路和数据中心互连": {
+      "en": "Carries optical signals; commonly used for fiber to the home, backbone links, and data center interconnects"
+    },
+    "无线电": {
+      "en": "Radio"
+    },
+    "Wi-Fi、蜂窝、蓝牙、地面微波和卫星链路": {
+      "en": "Wi-Fi, cellular, Bluetooth, terrestrial microwave, and satellite links"
+    },
+    "课件也介绍了 DSL，即通过电话铜线传送数字数据。它把语音和数据放在不同频段。家庭接入线路的类型决定了需要光猫、DSL 调制解调器还是其他接入设备。": {
+      "en": "The slides also cover DSL, which carries digital data over copper telephone lines. Voice and data use separate frequency bands. The type of access line determines whether a home needs an ONT, a DSL modem, or another access device."
+    },
+    "应用消息可以被拆成较小的数据块。设待发送的分组长度为": {
+      "en": "An application message can be split into smaller chunks. Suppose a packet contains"
+    },
+    "bit，链路速率为": {
+      "en": "bits and the link rate is"
+    },
+    "。单个比特在线路上走过距离": {
+      "en": ". The time for one bit to travel a distance of"
+    },
+    "的时间为": {
+      "en": "is"
+    },
+    "。沿途还可能有处理和排队时间。": {
+      "en": ". Processing and queuing can add further delays along the path."
+    },
+    "网络协议": {
+      "en": "A network protocol"
+    },
+    "规定消息的格式、交换顺序和收发双方的动作。每层通过这些规则与对端同层协作，同时利用下一层提供的服务。例如，应用可以交给 TCP 一串字节，TCP 再借助 IP 把数据发往目标主机。": {
+      "en": "specifies message formats, the order of exchanges, and how the sender and receiver act. Each layer uses these rules to coordinate with its peer while relying on the services of the layer below. For example, an application can pass a stream of bytes to TCP, which uses IP to send the data to the destination host."
+    },
+    "负责什么": {
+      "en": "Role"
+    },
+    "协议或技术举例": {
+      "en": "Example protocols or technologies"
+    },
+    "数据单位": {
+      "en": "Data unit"
+    },
+    "应用层": {
+      "en": "Application layer"
+    },
+    "规定应用怎样请求和提供服务": {
+      "en": "Defines how applications request and provide services"
+    },
+    "消息": {
+      "en": "Message"
+    },
+    "传输层": {
+      "en": "Transport layer"
+    },
+    "把数据交给对端的应用进程，端口号帮助区分通信端点": {
+      "en": "Delivers data to the receiving application process; port numbers distinguish communication endpoints"
+    },
+    "TCP 段、UDP 数据报": {
+      "en": "TCP segment, UDP datagram"
+    },
+    "网络层": {
+      "en": "Network layer"
+    },
+    "IP、路由协议": {
+      "en": "IP, routing protocols"
+    },
+    "IP 数据报": {
+      "en": "IP datagram"
+    },
+    "链路层": {
+      "en": "Link layer"
+    },
+    "在当前链路上交付数据": {
+      "en": "Delivers data over the current link"
+    },
+    "帧": {
+      "en": "Frame"
+    },
+    "物理层": {
+      "en": "Physical layer"
+    },
+    "把比特变成电信号、光信号或无线电信号并发送": {
+      "en": "Converts bits into electrical, optical, or radio signals and transmits them"
+    },
+    "双绞线、光纤、无线电": {
+      "en": "Twisted pair, optical fiber, radio"
+    },
+    "比特": {
+      "en": "Bit"
+    },
+    "TCP 提供可靠、有序的字节流，应用消息的边界需由应用协议自己识别。UDP 按数据报交付，协议本身不保证送达或顺序。IP 提供": {
+      "en": "TCP provides a reliable, ordered byte stream. The application protocol must identify message boundaries. UDP delivers datagrams without guaranteeing delivery or order. IP offers"
+    },
+    "尽力而为": {
+      "en": "best-effort"
+    },
+    "的交付服务，即尽力转发，但分组可能丢失或乱序。需要可靠性时，可以由 TCP 在 IP 之上用确认和重传等机制实现。": {
+      "en": "delivery: it tries to forward packets, but they may be lost or arrive out of order. When reliability is needed, TCP can provide it over IP through acknowledgments and retransmissions."
+    },
+    "以运行在 TCP 上的 HTTP 请求为例：": {
+      "en": "Consider an HTTP request sent over TCP:"
+    },
+    "发送端封装。": {
+      "en": "Encapsulation at the sender."
+    },
+    "浏览器生成 HTTP 消息。TCP 给待发数据加传输层首部，IP 再加网络层首部。链路层把 IP 数据报装进帧，物理层用信号发送比特。TCP 可以将应用交给它的字节拆成多个段。": {
+      "en": "The browser creates an HTTP message. TCP adds a transport-layer header to the outgoing data, and IP adds a network-layer header. The link layer wraps the IP datagram in a frame, and the physical layer transmits the bits as signals. TCP may split the bytes from the application into multiple segments."
+    },
+    "中途转发。": {
+      "en": "Forwarding along the path."
+    },
+    "以太网交换机依据帧的链路层信息转发。路由器取出 IP 数据报，按目的 IP 地址选下一跳，然后按出站链路重新封装。在 Wi-Fi 接入的路径上，下一段链路可以换成以太网或光纤，IP 仍能跨这些链路传输。": {
+      "en": "An Ethernet switch forwards frames using link-layer information. A router extracts the IP datagram, selects the next hop based on the destination IP address, and encapsulates the datagram again for the outgoing link. On a path that starts with Wi-Fi, the next link might use Ethernet or fiber. IP works across all these links."
+    },
+    "接收端解封装。": {
+      "en": "Decapsulation at the receiver."
+    },
+    "从比特恢复帧，再逐层处理链路、IP 和 TCP 的首部。TCP 向接收进程交付字节流，服务器应用解析 HTTP 消息并返回响应。": {
+      "en": "The receiver reconstructs frames from bits, then processes the link-layer, IP, and TCP headers in turn. TCP delivers a byte stream to the receiving process. The server application parses the HTTP message and sends a response."
+    },
+    "链路层一跳一跳送帧，网络层把数据报送向目的主机，传输层为两端的进程提供通信。": {
+      "en": "The link layer delivers frames one hop at a time, the network layer moves datagrams toward the destination host, and the transport layer lets the two processes communicate."
+    },
+    "DNS 可以先把服务器域名解析为 IP 地址，IP 地址供网络层转发，目的端口供接收侧找到相应的通信端点。": {
+      "en": "DNS can first resolve the server's domain name to an IP address. The network layer uses that address for forwarding, and the receiver uses the destination port to identify the communication endpoint."
+    },
+    "无线": {
+      "en": "Wireless"
+    },
+    "描述某一跳通过无线电通信。": {
+      "en": "describes a hop that uses radio communication."
+    },
+    "移动性": {
+      "en": "Mobility"
+    },
+    "描述设备改变接入点时，网络怎样继续交付分组。固定的无线摄像头也使用无线链路。手机换到另一个蜂窝基站时，即使一直在用无线链路，也会遇到新的分组转发路径问题。": {
+      "en": "describes how the network keeps delivering packets as a device changes its point of attachment. A stationary wireless camera also uses a wireless link. When a phone switches to another cell tower, the network has to adapt the forwarding path even though the phone has been using wireless links all along."
+    },
+    "基础设施模式下，无线终端经 Wi-Fi AP 或蜂窝基站接入网络。终端改用另一个基站或 AP 的过程叫": {
+      "en": "In infrastructure mode, wireless devices connect through a Wi-Fi AP or a cellular base station. Switching to another base station or AP is called a"
+    },
+    "切换（handoff）": {
+      "en": "handoff"
+    },
+    "。自组织模式（ad hoc）下，设备可在无线覆盖范围内直接通信，必要时由其他设备转发。无线链路的干扰、链路重传和接入点切换可能增加延迟或带来丢包。TCP 可能把丢包当作拥塞信号而降低发送速率。": {
+      "en": ". In ad hoc mode, devices within radio range can communicate directly, with other devices forwarding data when necessary. Interference, link-layer retransmissions, and handoffs may increase latency or cause packet loss. TCP may interpret loss as congestion and reduce its sending rate."
+    },
+    "安全目标": {
+      "en": "Security goal"
+    },
+    "常见威胁": {
+      "en": "Common threat"
+    },
+    "对应机制": {
+      "en": "Countermeasure"
+    },
+    "机密性": {
+      "en": "Confidentiality"
+    },
+    "通信被窃听": {
+      "en": "Eavesdropping"
+    },
+    "加密，例如 TLS 保护传输中的应用数据": {
+      "en": "Encryption, such as TLS to protect application data in transit"
+    },
+    "身份认证": {
+      "en": "Authentication"
+    },
+    "对方冒用身份，例如伪造源 IP 地址": {
+      "en": "Impersonation, for example by spoofing a source IP address"
+    },
+    "用证书等机制校验通信方的身份": {
+      "en": "Verify the other party's identity using certificates or similar mechanisms"
+    },
+    "完整性": {
+      "en": "Integrity"
+    },
+    "消息在途中被篡改": {
+      "en": "Tampering with messages in transit"
+    },
+    "用消息认证码或数字签名检测改动": {
+      "en": "Detect changes using message authentication codes or digital signatures"
+    },
+    "可用性": {
+      "en": "Availability"
+    },
+    "拒绝服务消耗带宽、连接或计算资源": {
+      "en": "Denial of service exhausts bandwidth, connections, or computing resources"
+    },
+    "限流、流量过滤和流量清洗": {
+      "en": "Rate limiting, traffic filtering, and traffic scrubbing"
+    },
+    "恶意软件可以破坏终端、窃取数据，或把被控制的设备纳入僵尸网络。安全措施要与威胁对应，例如加密保护消息内容，身份认证则帮助确认这些消息发给了谁。": {
+      "en": "Malware can damage endpoints, steal data, or turn compromised devices into part of a botnet. Match each security measure to the threat: encryption protects message contents, while authentication helps establish who is receiving them."
+    },
     "分块例子换用每行 8 个 double 的模型。未分块的 ijk 每个输出元素重扫一行 A 和一列 B，约": {
       "en": "The blocking example switches to a model with 8 doubles per line. The unblocked ijk accesses each output element by rescanning a row of A and a column of B, approximately"
     },
@@ -594,20 +1157,11 @@
     "执行 Execute：ALU 计算 valE": {
       "en": "Execute: the ALU computes valE"
     },
-    "写回 Write back：访存，写回 dstE、dstM": {
-      "en": "Write back: access memory and write dstE/dstM"
-    },
-    "更新 PC PC update": {
-      "en": "PC update"
-    },
     "RAW 冒险": {
       "en": "RAW hazard"
     },
     "数据转发及转发优先级": {
       "en": "Data forwarding and forwarding priority"
-    },
-    "控制冒险&分支预测失败": {
-      "en": "Control hazards and branch misprediction"
     },
     "编译器四种优化及两个限制": {
       "en": "Four compiler optimizations and two limitations"
@@ -642,9 +1196,6 @@
     "第 17 讲：信号与非本地跳转": {
       "en": "Lecture 17: Signals and nonlocal jumps"
     },
-    "后台任务为什么需要信号": {
-      "en": "Why background jobs need signals"
-    },
     "信号的基本机制": {
       "en": "Basic signal mechanism"
     },
@@ -663,20 +1214,11 @@
     "非本地跳转": {
       "en": "Nonlocal jumps"
     },
-    "Cache Lab：模拟缓存与分块转置": {
-      "en": "Cache Lab: cache simulation and blocked transpose"
-    },
     "Part A：从访存地址定位缓存行": {
       "en": "Part A: locating a cache line from an access address"
     },
-    "LRU 怎样选替换对象": {
-      "en": "How LRU chooses a victim"
-    },
     "Part B：先算矩阵访问的步长": {
       "en": "Part B: derive the access stride for the matrix"
-    },
-    "测试": {
-      "en": "Testing"
     },
     "课件先讲栈地址随机化，教材介绍更广的 ASLR。是否随机化程序代码、库和其他区域取决于可执行文件与系统配置。栈随机化只改变栈的映射位置，代码等区域的地址可能保持固定；课件中的固定代码地址是简化示例。": {
       "en": "The courseware first covers stack address randomization, while the textbook introduces the broader ASLR. Whether program code, libraries, and other regions are randomized depends on the executable and system configuration. Stack randomization only changes where the stack is mapped; addresses of regions such as code may remain fixed. The fixed code address in the courseware is a simplified example."
@@ -743,9 +1285,6 @@
     },
     "I1 需要五个周期才能完成，但填满后可以每周期完成一条。这是多条指令在不同阶段重叠，不是同一 ALU 在同一时刻执行多条指令。 PC 的选择并入 F 的控制，不再作为第六个独立流水级。": {
       "en": "I1 takes five cycles to complete, but once the pipeline is full, one instruction can finish each cycle. This is multiple instructions overlapping in different stages, not one ALU executing several instructions at the same instant. PC selection is folded into F's control rather than being a sixth independent pipeline stage."
-    },
-    "若后一条指令需要前一条尚未写回的结果，就存在写后读（Read After Write，RAW）。": {
-      "en": "A read-after-write (RAW) hazard exists when a later instruction needs a result that an earlier instruction has not yet written back."
     },
     "预测只决定先取哪条指令，不改变 ISA 规定的执行结果。 条件跳转到 E 时，根据 CC 与 ifun 得到真实 e_Cnd；错误路径上的指令必须在产生程序副作用前取消。": {
       "en": "Prediction only determines which instruction to fetch first; it does not change the execution result required by the ISA. When a conditional jump reaches E, the true e_Cnd is obtained from CC and ifun; instructions on the wrong path must be canceled before they produce program side effects."
@@ -828,9 +1367,6 @@
     "2. Memory Aliasing（存储器别名限制）": {
       "en": "2. Memory Aliasing (limitation)"
     },
-    "教材第 7 章。": {
-      "en": "Chapter 7 of the textbook."
-    },
     "用 nm 看本模块提供哪些定义、需要哪些定义。T 常表示代码节的全局定义，D 表示已初始化的全局数据，U 表示未定义引用。只有声明且没有实际引用的名字，通常不会留下 U 项。readelf -sW 能进一步区分符号的绑定、类型和所在节。": {
       "en": "Use nm to see which definitions this module provides and which it needs. T usually denotes a global definition in the code section, D initialized global data, and U an undefined reference. A name that is only declared and never actually referenced usually leaves no U entry. readelf -sW further distinguishes a symbol's binding, type, and section."
     },
@@ -874,7 +1410,7 @@
       "en": "Library instrumentation can record a function's arguments and return value. At compile time, macros rewrite call sites. At link time, GNU ld's --wrap redirects undefined references to foo to __wrap_foo, while __real_foo inside the wrapper points to the real implementation. At load time, setting LD_PRELOAD for the current program lets the dynamic loader prefer the wrapper implementation, and the wrapper can use dlsym with RTLD_NEXT to reach the next definition."
     },
     "教材 §8.1–8.4。本讲从一条指令遇到事件时怎样进入内核，讲到内核怎样让多个进程各自继续执行。": {
-      "en": "Textbook §8.1–8.4. This lecture covers how an instruction enters the kernel when an event occurs, and how the kernel lets multiple processes each continue executing."
+      "en": "Textbook §8.1-8.4. This lecture covers how an instruction enters the kernel when an event occurs, and how the kernel lets multiple processes each continue executing."
     },
     "顺序执行、跳转、call 和 ret 都按程序指令选取后续 PC。定时器到期、磁盘读完、缺页和系统调用也会改变执行位置，但由事件触发，处理器将控制交给内核入口。内核保存继续执行所需的现场，处理结束后可以重试当前指令、接着执行下一条，或结束当前控制流。": {
       "en": "Sequential execution, jumps, call, and ret all select the next PC according to program instructions. A timer expiring, a disk read completing, a page fault, and a system call also change where execution continues, but they are triggered by events and the processor hands control to a kernel entry point. The kernel saves the state needed to continue; after handling, it can retry the current instruction, continue with the next one, or end the current control flow."
@@ -954,26 +1490,8 @@
     "创建失败，检查 errno": {
       "en": "Creation failed; check errno"
     },
-    "wait(&status) 回收任意一个可回收的子进程，成功时返回子 PID。": {
-      "en": "wait(&status) reaps any one reapable child and returns the child's PID on success."
-    },
-    "waitpid(pid, &status, 0) 等指定孩子。孩子还没结束时会等待，即使其他孩子已可回收。": {
-      "en": "waitpid(pid, &status, 0) waits for a specific child. It waits while that child has not finished, even if other children are already reapable."
-    },
-    "WIFEXITED 成立后读 WEXITSTATUS，WIFSIGNALED 成立后读 WTERMSIG。status 是编码后的状态。": {
-      "en": "After WIFEXITED holds, read WEXITSTATUS; after WIFSIGNALED holds, read WTERMSIG. status is an encoded status value."
-    },
-    "execve(path, argv, envp) 成功后替换当前进程的程序映像，PID 保持不变，原调用位置不会继续执行。失败时返回 -1。": {
-      "en": "execve(path, argv, envp) replaces the current process's program image on success, keeping the PID; execution does not continue at the original call site. On failure it returns -1."
-    },
     "shell 启动外部命令的常见流程是父进程 fork，子进程 execve，父进程按需要 waitpid。argv 和 envp 都用空指针结束，环境字符串形如 PATH=/usr/bin。新程序开始时能从初始栈取得参数和环境。打开的描述符通常会保留，设置了 close-on-exec 的描述符会关闭。": {
       "en": "The usual flow for the shell to start an external command is: the parent forks, the child calls execve, and the parent calls waitpid as needed. Both argv and envp end with a null pointer, and environment strings look like PATH=/usr/bin. The new program can obtain arguments and the environment from the initial stack. Open descriptors are usually preserved, while descriptors marked close-on-exec are closed."
-    },
-    "对应教材 §8.5–8.6。本讲解决两个问题：进程怎样在内核通知下处理异步事件，函数怎样跳出深层调用栈。": {
-      "en": "This corresponds to textbook §8.5–8.6. This lecture addresses two questions: how a process handles asynchronous events notified by the kernel, and how a function escapes a deep call stack."
-    },
-    "信号是用小整数 ID（1–30）标识的通知，表示系统里发生了某类事件，由内核发给进程；另一进程可以用 kill 系统调用请求内核代为发送。除 ID 之外信号不携带信息。": {
-      "en": "A signal is a notification identified by a small integer ID (1-30) indicating that some type of event occurred in the system; the kernel sends it to a process, and another process can call the kill system call to ask the kernel to send one. Signals carry no information beyond the ID."
     },
     "默认动作": {
       "en": "Default action"
@@ -1002,15 +1520,6 @@
     "子进程停止或终止": {
       "en": "A child stops or terminates"
     },
-    "进程对信号的三种反应是忽略、终止（可带 core dump）、或执行用户安装的处理函数（handler）。每种信号有预定义默认动作：终止、终止并转储 core、停止直到收到 SIGCONT、忽略。": {
-      "en": "A process can respond to a signal in three ways: ignore it, terminate (optionally with a core dump), or run a user-installed handler. Each signal has a predefined default action: terminate, terminate with core dump, stop until SIGCONT, or ignore."
-    },
-    "handler 执行期间可以被其他信号打断。内核隐式屏蔽与当前正在处理的信号同类的 pending 信号，所以同类信号不会嵌套。显式屏蔽用 sigprocmask 配合 sigset_t：sigemptyset、sigfillset、sigaddset、sigdelset 构造集合，SIG_BLOCK、SIG_UNBLOCK、SIG_SETMASK 修改屏蔽集。屏蔽集也叫信号掩码，execve 之后会继承当前屏蔽集。": {
-      "en": "A handler can be interrupted by other signals while it runs. The kernel implicitly blocks pending signals of the same type as the one being handled, so signals of that type do not nest. Explicit blocking uses sigprocmask with a sigset_t: sigemptyset, sigfillset, sigaddset, and sigdelset build the set, and SIG_BLOCK, SIG_UNBLOCK, and SIG_SETMASK modify the mask. The blocked set is also called the signal mask; execve inherits the current mask."
-    },
-    "handler 必须在信号可能到达之前安装。fork 之后父进程立刻 kill 时，子进程可能还没执行到注册语句，信号按默认动作处理而丢失，需要先注册再 fork。": {
-      "en": "A handler must be installed before a signal can arrive. If the parent calls kill immediately after fork, the child may not yet have executed the registration statement, so the signal takes its default action and is lost; register first, then fork."
-    },
     "handler 与主程序并发执行、共享全局数据：": {
       "en": "The handler runs concurrently with the main program and shares global data:"
     },
@@ -1019,9 +1528,6 @@
     },
     "进入时保存 errno，退出前恢复。": {
       "en": "Save errno on entry and restore it before returning."
-    },
-    "访问共享数据结构时临时屏蔽所有信号，防止更新到一半被打断。": {
-      "en": "Temporarily block all signals while accessing shared data structures to prevent an update from being interrupted halfway."
     },
     "fork 之后父子谁先运行不确定。fork 前屏蔽 SIGCHLD，父进程把子进程登记进作业表后再恢复屏蔽；子进程在 execve 前恢复继承的屏蔽集。这样登记完成之前 SIGCHLD 不会插入。": {
       "en": "After fork, it is uncertain whether the parent or child runs first. Block SIGCHLD before fork, have the parent register the child in the job table and then unblock it, and have the child restore the inherited mask before execve. This way SIGCHLD cannot arrive before registration is complete."
@@ -1070,9 +1576,6 @@
     },
     "按源矩阵的 24 行、4 列分块。先读 4 个值再写，最后一块只处理剩余行": {
       "en": "Block by 24 rows and 4 columns of the source matrix. Read four values before writing; the last block handles only the remaining rows."
-    },
-    "可得到不同符号的无穷。": {
-      "en": "produce infinities of different signs."
     },
     "。因而非规格化数与最小规格化数使用同一个实际指数，只是前导位从": {
       "en": "cannot be applied directly. Thus subnormal numbers and the smallest normalized number share the same actual exponent, but the leading bit changes from"
@@ -1404,24 +1907,6 @@
     "、头文件名和宏用于预处理，类型关键字供编译器解析。全局函数、全局对象的定义以及被使用的外部引用可以出现在链接符号表里。函数参数和自动局部变量由编译器决定其寄存器或栈位置，调试信息中仍可能记录它们的名字。": {
       "en": ", header names, and macros are used by preprocessing; type keywords are for the compiler. Definitions of global functions and global objects, and external references that are used, can appear in the linker symbol table. Function parameters and automatic local variables have their register or stack locations chosen by the compiler, though debug information may still record their names."
     },
-    "readelf -rW 可列出 RELA 条目，其中有节内偏移、类型、符号和加数。链接器给各输入节分配输出地址后，根据节首地址和偏移确定要填的位置。图中的 R_X86_64_32 / R_X86_64_32S 按": {
-      "en": "readelf -rW lists RELA entries, which contain the section offset, type, symbol, and addend. After the linker assigns output addresses to input sections, it determines the location to patch from the section base address and offset. R_X86_64_32 / R_X86_64_32S in the figure write the absolute values"
-    },
-    "填绝对值，分别要求低 32 位能零扩展或符号扩展回完整值。R_X86_64_PC32 按": {
-      "en": ", requiring respectively that the low 32 bits zero-extend or sign-extend back to the full value. R_X86_64_PC32 writes the PC-relative displacement"
-    },
-    "填 PC 相对位移。": {
-      "en": "."
-    },
-    "正好是下一条指令的地址。第 36 页示例中": {
-      "en": "is exactly the address of the next instruction. In the page 36 example,"
-    },
-    "，所以写入": {
-      "en": ", so the value written is"
-    },
-    "，机器码里的四字节为 0A 00 00 00。现代工具链对外部函数调用还常生成 R_X86_64_PLT32。若调用可直接绑定到本程序内的定义，链接器可写入到该定义的相对位移。": {
-      "en": ", and the four bytes in the machine code are 0A 00 00 00. Modern toolchains also often generate R_X86_64_PLT32 for external function calls. If a call can bind directly to a definition within this program, the linker can write the relative displacement to that definition."
-    },
     "的反汇编时，立即数字段或相对位移里的零可能是占位值。先用": {
       "en": ", a zero in an immediate field or relative displacement may be a placeholder. First use"
     },
@@ -1482,27 +1967,6 @@
     "只等待调用者自己的子进程。若中间进程先回收它的孩子，再由上层父进程回收中间进程，就可以沿这条等待关系推出哪一段代码必须最后执行。": {
       "en": "waits only for the caller's own children. If an intermediate process reaps its child first, and then the upper parent reaps the intermediate process, the wait relationships determine which code must execute last."
     },
-    "shell 启动前台命令时 fork 子进程并 waitpid 等待；命令以": {
-      "en": "When the shell starts a foreground command, it forks a child and waits with waitpid; if the command ends with"
-    },
-    "结尾时，父进程打印子进程 PID 后继续读下一条命令。后台任务结束时没有进程回收它，会一直留在僵尸状态。shell 长期运行，僵尸堆积会耗尽内核资源。信号解决这个问题：子进程停止或终止时，内核向父进程发送 SIGCHLD，父进程借此在合适的时机回收。": {
-      "en": ", the parent prints the child's PID and continues reading commands. No process reaps a background task when it finishes, so it stays a zombie. As the shell runs for a long time, zombies accumulate and can exhaust kernel resources. Signals solve this: when a child stops or terminates, the kernel sends SIGCHLD to the parent, which can then reap it at a suitable time."
-    },
-    "内核为每个进程维护": {
-      "en": "The kernel maintains two bit vectors,"
-    },
-    "两个位向量。发送信号就是内核把目标进程 pending 的第": {
-      "en": ", for each process. Sending a signal means the kernel sets bit"
-    },
-    "位置 1；接收信号就是进程被强制作出反应，同时清掉该位。pending 记录已发送但还没接收的信号，blocked 记录被屏蔽、暂时不接收的信号。": {
-      "en": "in the target process's pending vector; receiving a signal means the process is forced to react and the bit is cleared. pending records signals sent but not yet received; blocked records signals that are masked and temporarily not received."
-    },
-    "同类信号不排队。": {
-      "en": "Signals of the same kind do not queue."
-    },
-    "每种信号在 pending 中只占一位，已有同类信号 pending 时再次发送会被丢弃。信号只能报告\"某类事件发生过\"，不能用来计数（比如数清有几个子进程退出）。屏蔽期间到达的信号，解除屏蔽后最多处理一次。": {
-      "en": "Each signal type occupies only one bit in pending, so if a signal of that type is already pending, another is discarded. Signals can only report \"an event of this type occurred\"; they cannot count events (for example, how many children exited). A signal that arrives while blocked is handled at most once after unblocking."
-    },
     "信号有两个来源：内核检测到事件（除零发 SIGFPE、子进程终止发 SIGCHLD），或另一进程调用 kill 请求内核发送。": {
       "en": "Signals have two sources: the kernel detects an event (division by zero sends SIGFPE, child termination sends SIGCHLD), or another process calls kill to request that the kernel send one."
     },
@@ -1518,77 +1982,11 @@
     "进程组发 SIGINT（默认终止），Ctrl-Z 发 SIGTSTP（默认停止），后台进程组收不到键盘信号。": {
       "en": "process group, and Ctrl-Z sends SIGTSTP (default: stop); background process groups do not receive keyboard signals."
     },
-    "内核从异常处理程序返回、准备把控制交给进程": {
-      "en": "When the kernel returns from an exception handler and is about to hand control to process"
-    },
-    "时，计算": {
-      "en": ", it computes"
-    },
-    "。pnb 为空就执行下一条指令；否则取编号最小的位": {
-      "en": ". If pnb is empty, it executes the next instruction; otherwise it takes the lowest-numbered bit"
-    },
-    "，强制": {
-      "en": ", forces"
-    },
-    "接收信号": {
-      "en": "to receive signal"
-    },
-    "，处理完再重复检查。进程上下文切换都由进入某个异常处理程序开始，所以信号只在进程从内核态返回用户态的时刻被接收。多线程进程由内核随机选一个不屏蔽该信号的线程接收。": {
-      "en": ", and repeats the check after handling. Every process context switch begins by entering some exception handler, so signals are received only when a process returns from kernel mode to user mode. In a multithreaded process, the kernel picks a thread that does not block the signal."
-    },
-    "把 signum 的动作换成 handler；handler 取 SIG_IGN 时忽略该信号，取 SIG_DFL 时恢复默认动作。handler 返回后回到被信号打断的位置继续执行。handler 是与主程序并发的": {
-      "en": "changes the action for signum to handler; SIG_IGN ignores the signal, and SIG_DFL restores the default action. When handler returns, execution resumes at the point where the signal interrupted it. The handler is a"
-    },
-    "逻辑流": {
-      "en": "logical flow"
-    },
-    "，属于同一进程：进入 handler 不创建新进程，也共用原进程的地址空间。": {
-      "en": "concurrent with the main program and belongs to the same process: entering the handler creates no new process and shares the original address space."
-    },
     "只调用": {
       "en": "Call only"
     },
     "异步信号安全": {
       "en": "async-signal-safe"
-    },
-    "函数（可重入，或不会被信号打断）。": {
-      "en": "functions (reentrant, or not interruptible by signals)."
-    },
-    "安全；": {
-      "en": "are safe;"
-    },
-    "不安全，": {
-      "en": "are unsafe, and"
-    },
-    "是唯一安全的输出函数。格式化输出可用 SIO 包（sio_puts、sio_putl、受限格式的 sio_printf）。主程序与 handler 都用 printf 可能因共享 stdio 缓冲而死锁。": {
-      "en": "is the only safe output function. For formatted output, use the SIO package (sio_puts, sio_putl, and a restricted sio_printf). If both the main program and a handler use printf, they can deadlock on the shared stdio buffer."
-    },
-    "全局变量声明为 volatile；只读写的全局标志用": {
-      "en": "Declare global variables volatile; for a global flag that is only read and written, use"
-    },
-    "，不需要额外保护。": {
-      "en": "and no extra protection is needed."
-    },
-    "SIGCHLD 的 handler 要用": {
-      "en": "The SIGCHLD handler must loop with"
-    },
-    "循环回收，直到 errno 等于 ECHILD。多个孩子终止可能只送来一个 SIGCHLD，只 wait 一次会漏掉其余僵尸。": {
-      "en": "to reap children until errno equals ECHILD. Several children may terminate while only one SIGCHLD is delivered, so waiting once can leave the rest as zombies."
-    },
-    "有竞争窗口：检查 pid 之后、进入 pause 之前信号到达，pause 就再也等不到下一次。": {
-      "en": "has a race window: if the signal arrives after pid is checked but before pause is entered, pause waits forever for the next one."
-    },
-    "安全但慢。": {
-      "en": "is safe but slow."
-    },
-    "原子地完成\"临时把屏蔽集换成 prev 并挂起\"：信号到达且 handler 返回后，恢复原屏蔽集再返回，检查与挂起之间没有窗口。": {
-      "en": "atomically \"temporarily replaces the mask with prev and suspends\": after the signal arrives and the handler returns, the original mask is restored and the call returns, leaving no window between check and suspend."
-    },
-    "把当前寄存器上下文（栈指针、基址指针、PC）存入 j 并返回 0。": {
-      "en": "saves the current register context (stack pointer, frame pointer, PC) in j and returns 0."
-    },
-    "从 j 恢复上下文，把返回值设为 i，跳到 j 中保存的 PC，于是 setjmp 再次返回、这次返回 i。setjmp 调用一次可以返回多次，longjmp 调用一次不返回。深层嵌套调用出错时，一步跳回入口处的": {
-      "en": "restores the context from j, sets the return value to i, and jumps to the PC saved in j, so setjmp returns again, this time with i. One setjmp call can return many times; one longjmp call never returns. When an error occurs deep in nested calls, jump straight back to the"
     },
     "，按返回值分派错误处理。": {
       "en": "at the entry point and dispatch error handling by return value."
@@ -1601,15 +1999,6 @@
     },
     "的函数的 setjmp 点。setjmp 所在的函数一旦返回，它的栈帧已不在栈上，再对它 longjmp 行为未定义。": {
       "en": ". Once the function containing setjmp returns, its stack frame is no longer on the stack, and a longjmp to it has undefined behavior."
-    },
-    "这个实验对应第 13 讲的 Cache 组织与性能。Part A 用": {
-      "en": "This lab corresponds to Lecture 13 on cache organization and performance. Part A uses"
-    },
-    "重放访存记录，统计命中、缺失和淘汰。Part B 用": {
-      "en": "to replay a memory-access trace, counting hits, misses, and evictions. Part B uses"
-    },
-    "实现矩阵转置，通过改变访问顺序减少缺失。评分器用 Valgrind 记录转置函数的访存地址，再用参考模拟器统计这些访问在指定缓存上的结果。": {
-      "en": "to implement matrix transpose, reducing misses by changing access order. The grader uses Valgrind to record the addresses accessed by the transpose function, then uses a reference simulator to count how those accesses behave in the specified cache."
     },
     "命令行参数": {
       "en": "The command-line arguments are"
@@ -1652,24 +2041,6 @@
     },
     "。时间为零表示无效，每次模拟访问先推进计数器。": {
       "en": ". A time of zero means invalid, and each simulated access first advances the counter."
-    },
-    "时，地址": {
-      "en": ", addresses"
-    },
-    "对应块号 0、2、4，都映射到组 0。依次执行": {
-      "en": "map to block numbers 0, 2, and 4, all in set 0. Executing"
-    },
-    "，前两条各缺失一次，": {
-      "en": "in order gives one miss each for the first two;"
-    },
-    "连续命中两次并让块 0 成为最近使用的块。最后一次访问缺失，淘汰块 2。结果为": {
-      "en": "hits twice in a row and makes block 0 the most recently used. The last access misses and evicts block 2. The result is"
-    },
-    "。模拟结束用题目要求的": {
-      "en": ". At the end, print the counts with the required"
-    },
-    "输出计数。": {
-      "en": "."
     },
     "函数参数": {
       "en": "The function parameters are"
@@ -1749,32 +2120,8 @@
     "的暂存分三步。先读 A 的上四行，把左上象限转置到 B 的最终位置，右上象限暂放在 B 的对应上半行内。再读 A 的左下象限，同时取出 B 里暂存的值，分别写到各自的最终位置。最后转置 A 的右下象限。B 里暂存的数据要先取出，再覆盖原位置。": {
       "en": "case uses three staging steps. First read the upper four rows of A and transpose the upper-left quadrant to its final position in B, while the upper-right quadrant is temporarily placed in the corresponding upper half of B. Then read the lower-left quadrant of A while retrieving the temporary values from B, and write each to its final position. Finally transpose the lower-right quadrant of A. Temporarily stored data in B must be retrieved before its location is overwritten."
     },
-    "提交函数使用描述字符串": {
-      "en": "The submitted function uses the description string"
-    },
-    "，供评分器识别。题目允许针对三个尺寸选择不同实现。Part B 最多用 12 个局部": {
-      "en": ", which the grader uses to identify it. The problem allows different implementations for the three sizes. Part B may use at most 12 local"
-    },
     "，A 保持只读，允许使用 B 暂存。当前实现的四个循环下标和八个暂存变量正好用满 12 个。": {
       "en": "; A stays read-only, and B may be used for staging. The current implementation's four loop indices and eight temporary variables use exactly 12."
-    },
-    "在 Linux 或 Ubuntu WSL 的": {
-      "en": "Run in the"
-    },
-    "目录运行：": {
-      "en": "directory on Linux or Ubuntu WSL:"
-    },
-    "Part A 若计数不同，先选短 trace，用": {
-      "en": "If Part A counts differ, start with a short trace, compare it line by line with"
-    },
-    "逐条对照，找出第一次状态分叉。Part B 先确认转置正确，再比较 miss。": {
-      "en": ", and find the first state divergence. For Part B, confirm correctness first, then compare misses. The"
-    },
-    "可以交给": {
-      "en": "can be fed to"
-    },
-    "检查具体哪些访问发生缺失。": {
-      "en": "to see which accesses miss."
     },
     "下面的参数、返回值和保存责任采用本课Linux x86-64 System V ABI。整数和指针参数使用这组通用寄存器，浮点参数主要使用XMM寄存器；混合参数分别按各自序列分配。表中的参数顺序描述调用时的角色，进入函数后寄存器还可以保存局部变量或中间结果。": {
       "en": "The parameters, return values, and saving responsibilities below follow the Linux x86-64 System V ABI used in this course. Integer and pointer parameters use this set of general-purpose registers, and floating-point parameters mainly use XMM registers; mixed parameters are allocated in their respective sequences. The order of parameters in the table describes their roles during the call, and after entering the function, registers can still hold local variables or intermediate results."
@@ -1818,12 +2165,6 @@
     "取负使最低置位右侧不变、左侧翻转，按位与后只留下该位。": {
       "en": "Negation leaves the bits to the right of the lowest set bit unchanged and flips the bits above it; a bitwise AND then keeps only that bit."
     },
-    "三份程序都关掉了 PIE，代码地址固定，可以直接在 GDB 里对函数名设断点：": {
-      "en": "All three programs are built without PIE, so code addresses are fixed and breakpoints can be set directly on function names in GDB:"
-    },
-    "按当前要调试的程序选一组；另一组里的函数名在这个程序中没有定义。以 rtarget 第五关为例，生成二进制输入并启动调试：": {
-      "en": "Choose a set according to the program being debugged; the function names in the other set are not defined in this program. For example, to debug level five of rtarget, generate the binary input and start debugging:"
-    },
     "M 级发现预测错误时，给 D、E、M 注入气泡，取消三条年轻指令；下一周期从 W 保存的顺序地址恢复取指。": {
       "en": "When the M stage detects a misprediction, it injects bubbles into D, E, and M and cancels three younger instructions; in the next cycle, instruction fetch is restored from the sequential address saved by W."
     },
@@ -1839,9 +2180,6 @@
     "紧接它的编码": {
       "en": "The next encoding"
     },
-    "只计算这个地址表达式，因此也能高效算": {
-      "en": "only computes this address expression, so it can also efficiently compute"
-    },
     "符号扩展。看汇编时先标注每个寄存器目前表示的 C 变量，再逐条算地址与数值，最后写出等价的 C 表达式。": {
       "en": "sign-extends. When reading assembly, first mark which C variable each register currently represents, then calculate the address and value of each instruction, and finally write out the equivalent C expression."
     },
@@ -1856,9 +2194,6 @@
     },
     "同时计算并设置条件码；": {
       "en": "computes and sets the condition codes as well;"
-    },
-    "先算候选值再按条件选择；条件传送适合两边都便宜且没有危险访问或副作用的表达式。": {
-      "en": "computes the candidate value first and then selects according to the condition; conditional move suits expressions where both sides are cheap and have no risky accesses or side effects."
     },
     "”，再算局部变量、保存寄存器和返回地址的偏移。": {
       "en": "', then calculate the offsets of local variables, saved registers, and the return address."
@@ -1929,29 +2264,17 @@
     "。另外还要算功能部件和 load 的吞吐下限，取各种限制中较大的那个。内积每元素要读两个输入，课件的两路 load 即给出 1 CPE 下限。double 乘积可以提前算，内积的单累加器却仍被浮点加法的 3 周期延迟限制。展开 6×1 保留该链，6×6 或 6×1a 才能把依赖限制压到接近吞吐限制。": {
       "en": ". Also compute the throughput bounds of the functional units and of loads, and take the largest bound. A dot product reads two inputs per element, and the two load ports in the courseware give a 1 CPE lower bound. Double products can be computed ahead of time, but a single-accumulator dot product is still limited by the 3-cycle latency of floating-point addition. A 6×1 unrolling keeps that chain; only 6×6 or 6×1a can push the dependency bound close to the throughput bound."
     },
-    "的位移。ELF 的某些 PC 相对重定位条目按": {
-      "en": "displacement. Certain PC-relative relocation entries in ELF are computed as"
-    },
     "是浮点数的位表示，不能按普通整数乘除来计算浮点值。先提取字段：": {
       "en": "is the bit representation of a floating-point number, which cannot be multiplied or divided as an ordinary integer to obtain its float value. First extract the fields:"
     },
     "按小班课的四步处理：先排除 NaN；再处理两种符号的零；异号时正数更大；同号时比较位模式，正数方向相同，负数方向相反。例如负数编码更大，可能表示绝对值更大、数值更小。": {
       "en": "Use the four steps from recitation: first rule out NaN; then handle zeros of both signs; with different signs the positive number is larger; with the same sign compare the bit patterns, where the direction is the same for positive numbers and reversed for negative numbers. For example, a larger encoding of a negative number may mean a larger magnitude, that is, a smaller value."
     },
-    "会崩溃。链上每个 slot 都在改变奇偶性，所以对齐要按整条链算，不能只看最后一个地址。": {
-      "en": "will crash. Every slot on the chain changes parity, so alignment must be computed along the whole chain, not just from the last address."
-    },
-    "用 M.valA 保存顺序地址，恢复项的右侧相应为 M.valA。当前实现在两个文件的分支恢复项中各将": {
-      "en": "uses M.valA to store the sequential address, so the right side of the restore item is M.valA. The current implementation changes"
-    },
     "对应《深入理解计算机系统》§6.4–6.6。本讲把上一讲的局部性落实到两个问题：": {
-      "en": "This corresponds to \"Computer Systems: A Programmer's Perspective\" §§6.4–6.6. This lecture applies the locality from the previous lecture to two questions:"
+      "en": "This corresponds to \"Computer Systems: A Programmer's Perspective\" §§6.4-6.6. This lecture applies the locality from the previous lecture to two questions:"
     },
     "教材第 5 章。先减少无用工作，再看依赖链、功能部件吞吐量以及访存开销。": {
       "en": "Chapter 5 of the textbook. First reduce unnecessary work, then look at dependency chains, functional-unit throughput, and memory access overhead."
-    },
-    "想等 SIGCHLD 到达再继续时，": {
-      "en": "To wait until SIGCHLD arrives before continuing,"
     },
     "1 字节是 8 位；两位十六进制数对应一字节，如": {
       "en": "One byte is 8 bits; two hex digits correspond to one byte, e.g."
@@ -1971,59 +2294,2516 @@
     "。Y86-64 的 call 长": {
       "en": ". The Y86-64 call is"
     },
-    "。错误路径调用": {
-      "en": ". The error path calls"
-    },
     "先把完整数据补齐到指定字宽，再从最低字节编号。芯片分工由数据线连线决定，内存地址的小端字节顺序由系统存储约定决定。": {
       "en": "First pad the complete data to the specified word width, then number bytes from the least significant byte. Chip division is determined by the data-line connections, and the little-endian byte order of memory addresses is determined by system storage conventions."
     },
     "一次 CPU 字节访问先定位整个块。落在同块内的另一个字节时，可能直接命中。读命中、写命中都应按题设更新 LRU，新装入块通常记为最近使用。替换一条干净行只产生装入，替换一条脏行还需把旧块写回。写分配让普通写缺失也装入块并置脏。": {
       "en": "A single CPU byte access locates the entire block. If it lands on another byte within the same block, it may hit directly. Read and write hits should update the LRU according to the problem statement, and newly loaded blocks are usually marked as recently used. Replacing a clean line only requires a load; replacing a dirty line also requires writing back the old block. Write allocation loads an ordinary write miss into a block and marks it dirty."
     },
-    "的 handler 也要查前台作业。当前实现的": {
-      "en": "The handler also needs to check the foreground job. The current implementation"
+    "改变可定位文件的当前读写位置": {
+      "en": "Change the current read/write position of a seekable file"
     },
-    "临时屏蔽所有可屏蔽信号，在读写作业表时防止 handler 插入；结束后用": {
-      "en": "temporarily blocks all blockable signals to prevent the handler from being interleaved while the job table is read or written; afterward, it uses"
+    "直接对描述符循环读写。读可能因 EOF 不足，写成功时达到请求长度": {
+      "en": "Read and write the descriptor directly in a loop. A read may return short because of EOF; a successful write returns the requested length."
     },
-    "恢复保存的旧集合。": {
-      "en": "to restore the saved old mask set."
+    "VPN，虚拟页号": {
+      "en": "VPN, virtual page number"
     },
-    "原子地换上这份屏蔽集并挂起": {
-      "en": "atomically installs this mask set and suspends the process"
+    "取文件页、准备零页或恢复已换出的页，更新映射后重试": {
+      "en": "Fetch the file page, prepare a zero page, or restore a swapped-out page, then update the mapping and retry"
     },
-    "handler 中的系统调用也会改写": {
-      "en": "System calls in the handler can also overwrite"
+    "内核暂时将共享的私有页标成只读，读取仍使用原页。": {
+      "en": "The kernel temporarily marks the shared private pages as read-only; reads still use the original page."
     },
-    "复制的是对打开文件的引用，不是文件内容；若目标描述符已打开，它会在需要时先关闭目标。关闭临时": {
-      "en": "What is copied is a reference to the open file, not the file content; if the target descriptor is already open, it closes the target first if needed. Closing the temporary"
+    "调整已有块的大小，可能移动内容并返回新指针。对于非零大小，失败时原块仍有效": {
+      "en": "Adjust the size of an existing block, possibly moving its contents and returning a new pointer. For a nonzero size, the original block remains valid if the call fails."
     },
-    "孩子中、execve 前": {
-      "en": "in the child, before execve"
+    "分别通过路径和描述符查询文件大小、类型、权限等信息": {
+      "en": "Query file size, type, permissions, and other information via a path or a descriptor, respectively."
     },
-    "判断宏": {
-      "en": "Macro"
+    "这段地址允许读、写或执行等哪种操作": {
+      "en": "Which operations are allowed on this address range: read, write, or execute"
     },
-    "是八进制权限请求，表示拥有者、同组用户和其他用户均可读写，实际新文件权限还要去掉": {
-      "en": "It is an octal permission request, meaning that the owner, group, and other users can all read and write; the actual permissions of the new file still have the bits masked by"
+    "区域及访问条件": {
+      "en": "Region and access conditions"
     },
-    "屏蔽的位。例如": {
-      "en": "cleared. For example, if"
+    "内部碎片": {
+      "en": "Internal fragmentation"
     },
-    "时，新文件通常得到": {
-      "en": ", new files usually get"
+    "外部碎片": {
+      "en": "External fragmentation"
     },
-    "取得停止信号，将作业记为": {
-      "en": "obtain the stop signal and mark the job as"
+    "教材第 1 章。写下": {
+      "en": "Textbook, Chapter 1. After you write"
     },
-    "取得终止信号，报告后删除作业": {
-      "en": "obtain the termination signal, report it, and delete the job"
+    "之后，源文件要先变成机器指令，运行时还需要 CPU、内存和操作系统配合，才能在终端看到一行字。沿着这个过程，可以把后面各讲放到同一张图里。": {
+      "en": ", the source file must first be translated into machine instructions. At runtime, the CPU, memory, and operating system work together to display a line of text in the terminal. Following this process lets us place the later lectures on the same map."
     },
-    "PID，进程号": {
-      "en": "PID, process number"
+    "预处理器展开头文件和宏，编译器把 C 翻译成汇编，汇编器生成含机器码的目标文件。链接器把各模块引用的名字与定义对应起来，生成可执行文件，并记录运行时需要的共享库。": {
+      "en": "The preprocessor expands header files and macros, the compiler translates C into assembly, and the assembler generates object files containing machine code. The linker matches the names referenced by each module with their definitions, generates an executable file, and records the shared libraries needed at runtime."
     },
-    "过程调用可能存在“边带效应”的操作：外部函数调用可能修改全局状态。即使函数参数相同，返回值也可能因为全局变量或静态变量变化而不同。因此编译器不能随意删除、合并或移动函数调用。": {
-      "en": "Operations in a function call may have \"side effects\": external function calls may modify global state. Even if the function parameters are the same, the return value may differ due to changes in global variables or static variables. Therefore, the compiler cannot arbitrarily delete, merge, or move function calls."
+    "在 Shell 输入": {
+      "en": "When you type"
+    },
+    "后，Shell 通常创建子进程，由子进程调用": {
+      "en": "into a shell, the shell usually creates a child process that calls"
+    },
+    "加载程序。": {
+      "en": "to load the program."
+    },
+    "是存放在文件中的指令和数据，": {
+      "en": "consists of instructions and data stored in a file,"
+    },
+    "是运行它的一次实例，有自己的执行位置、虚拟地址空间和打开的文件。": {
+      "en": "is a running instance of the program, with its own execution position, virtual address space, and open files."
+    },
+    "编译器选择寄存器、寻址方式和控制流。第 4–8 讲从机器码读程序": {
+      "en": "The compiler selects registers, addressing modes, and control flow. Lectures 4-8 examine programs through their machine code"
+    },
+    "两段程序访问相同数量的数组元素，耗时却相差很大": {
+      "en": "Two programs access the same number of array elements but take very different amounts of time"
+    },
+    "一次越界写当时没报错，稍后却读到了错误的值": {
+      "en": "An out-of-bounds write produces no error at the time, but a later read returns an incorrect value"
+    },
+    "程序调用库函数、等待文件、与另一台机器通信": {
+      "en": "A program calls library functions, waits for a file, and communicates with another machine"
+    },
+    "的补码要先定宽度。用": {
+      "en": "'s two's complement, first determine the width. Using"
+    },
+    "位时，正数": {
+      "en": "bits, the positive number"
+    },
+    "。按 B2U 读出": {
+      "en": ". Interpreting it with B2U gives"
+    },
+    "，按 B2T 读出": {
+      "en": ", and interpreting it with B2T gives"
+    },
+    "教材 §2.4。浮点数用有限位数分别记录符号、数量级和有效数字。解码时先判断指数域属于哪一类，再决定有效数字的小数点前补什么，最后才做乘法。": {
+      "en": "Textbook §2.4. Floating-point numbers use a limited number of bits to record the sign, exponent, and significand separately. During decoding, first determine the category of the exponent field, then determine what precedes the binary point in the significand, and only then perform the multiplication."
+    },
+    "表示符号位，用": {
+      "en": "to represent the sign bit, and uses"
+    },
+    "表示把指数域、小数域各自当作无符号整数读出的值。单精度三个字段依次占": {
+      "en": "to represent the values obtained by reading the exponent and fraction fields as unsigned integers, respectively. In single precision, the three fields occupy"
+    },
+    "位，双精度依次占": {
+      "en": "bits, and in double precision they occupy"
+    },
+    "是有效数字，": {
+      "en": "is the significand, and"
+    },
+    "，取正号。指数域": {
+      "en": ", so the sign is positive. The exponent field is"
+    },
+    "，属于规格化数，实际指数": {
+      "en": ", indicating a normal number, with an actual exponent of"
+    },
+    "小数域从高到低的位权为": {
+      "en": "The positional weights of the fraction field from high to low are"
+    },
+    "贡献": {
+      "en": "contributes"
+    },
+    "。公式中除以": {
+      "en": ". In the formula, dividing by"
+    },
+    "相当于把小数点向左移": {
+      "en": "is equivalent to moving the binary point left by"
+    },
+    "位。例如小数域整数为": {
+      "en": "places. For example, if the fraction field, interpreted as an integer, is"
+    },
+    "时，它贡献": {
+      "en": ", it contributes"
+    },
+    "数值比较相等，但符号位不同。按 IEEE 754 默认规则，用正数分别除以它们会得到不同符号的无穷。": {
+      "en": "They compare equal numerically but have different sign bits. Under the default IEEE 754 rules, dividing a positive number by each of them yields infinities with different signs."
+    },
+    "判断浮点表达式能否换括号，要看": {
+      "en": "To determine whether the parentheses in a floating-point expression can be changed, we need to consider"
+    },
+    "中间结果是否精确": {
+      "en": "whether the intermediate results are exact"
+    },
+    "位整数先转成": {
+      "en": "-bit integers are first converted to"
+    },
+    "，任意部分和都在": {
+      "en": ", and every partial sum falls within the range of integers that"
+    },
+    "位精度能精确表示的整数范围内，因此三项加法换括号仍得到相同结果。乘积可能超出这个范围，三项乘法就没有同样的保证。": {
+      "en": "-bit precision can represent exactly, so changing the parentheses in a three-term addition still yields the same result. Products may exceed this range, so three-term multiplication has no such guarantee."
+    },
+    "是本次寻址算出的字节地址。对": {
+      "en": "is the byte address computed by this addressing operation. For"
+    },
+    "是常数位移，": {
+      "en": "is a constant displacement,"
+    },
+    "分别是基址和索引寄存器的内容，比例因子": {
+      "en": "are the contents of the base and index registers, respectively, and the scale factor"
+    },
+    "。省略位移或寄存器时相应项为零，省略比例时取": {
+      "en": ". If the displacement or a register is omitted, the corresponding term is zero; if the scale is omitted, it defaults to"
+    },
+    "存": {
+      "en": "holds"
+    },
+    "对应地址": {
+      "en": "corresponds to address"
+    },
+    "得到地址": {
+      "en": "obtains address"
+    },
+    "。因此": {
+      "en": ". Therefore,"
+    },
+    "位零扩展成": {
+      "en": "bits, zero-extending them to"
+    },
+    "则复制符号位，得到": {
+      "en": "then copies the sign bit, producing"
+    },
+    "解释为": {
+      "en": "is interpreted as"
+    },
+    "位都会被清零。": {
+      "en": "bits are cleared."
+    },
+    "比较两个寄存器，若相等则": {
+      "en": "compares two registers; if they are equal, then"
+    },
+    "。下面三种指令都可以读取这次比较留下的结果。": {
+      "en": ". The following three instructions can all read the result left by this comparison."
+    },
+    "紧跟在比较后的指令": {
+      "en": "The instruction immediately after the comparison"
+    },
+    "下一条从": {
+      "en": "The next instruction at"
+    },
+    "取": {
+      "en": "is fetched"
+    },
+    "代表条件后缀。": {
+      "en": "represents a condition-code suffix."
+    },
+    "只写一个字节，后接": {
+      "en": "writes only one byte; following it with"
+    },
+    "可以得到完整的": {
+      "en": "produces the full"
+    },
+    "返回值。条件传送只控制是否写入目的寄存器。若候选值来自内存，即使条件为假也可能访存，所以不能随意拿它代替保护空指针的分支。": {
+      "en": "return value. A conditional move controls only whether the destination register is written. If the candidate value comes from memory, the memory access may occur even when the condition is false, so a conditional move cannot simply replace a branch that guards against a null pointer."
+    },
+    "判断": {
+      "en": "When deciding whether"
+    },
+    "加减时，先看这条指令是往栈里放一个八字节值，还是取走一个。": {
+      "en": "adds to or subtracts from the stack pointer, first determine whether the instruction pushes an eight-byte value onto the stack or pops one off."
+    },
+    "放入时向低地址腾位置，取走时向高地址收回位置。": {
+      "en": "Pushing makes room toward lower addresses; popping reclaims space toward higher addresses."
+    },
+    "放的是操作数，": {
+      "en": "pushes an operand, while"
+    },
+    "放的是返回地址。普通": {
+      "en": "pushes a return address. An ordinary"
+    },
+    "把栈顶值写入目的操作数，普通": {
+      "en": "writes the value at the top of the stack to the destination operand, and an ordinary"
+    },
+    "把栈顶值装入指令指针。特殊的": {
+      "en": "loads the value at the top of the stack into the instruction pointer. The special case"
+    },
+    "最终以弹出的值作为新栈顶。": {
+      "en": "ultimately uses the popped value as the new stack pointer."
+    },
+    "调用约定把保存责任分给两边。函数 A 调用 B 时，A 是调用者，B 是被调用者。若 A 还要使用": {
+      "en": "The calling convention divides the responsibility for saving registers between the two sides. When function A calls B, A is the caller and B is the callee. If A still needs to use"
+    },
+    "里的旧值，就得自己处理。B 可以改写": {
+      "en": "the old value it contains, A must preserve that value itself. B may overwrite"
+    },
+    "，须在返回前恢复它们。B 还要撤销自己的栈空间，让": {
+      "en": "must restore them before returning. B must also release its own stack space so that"
+    },
+    "，可按下面的顺序保存": {
+      "en": ", and can save"
+    },
+    "这里有两份要保留的值。A 用栈保存自己收到的旧": {
+      "en": "There are two values to preserve here. A uses the stack to save the old"
+    },
+    "，再借": {
+      "en": ", and then borrows"
+    },
+    "保存": {
+      "en": "to save"
+    },
+    "教材 §3.8–3.9、§3.11。数组下标、结构体成员名都要变成相对起点的字节偏移。先确定各元素怎样排列，再算偏移，最后根据类型选择指令宽度和寄存器。": {
+      "en": "Textbook §3.8-3.9, §3.11. Array indices and struct member names must be converted into byte offsets relative to the base. First determine how each element is arranged, then calculate the offset, and finally choose instruction width and registers according to type."
+    },
+    "前面有两整行和本行的一个元素，一共": {
+      "en": "is preceded by two full rows and one element in its own row, for a total of"
+    },
+    "跨过一行，即": {
+      "en": "advances by one row, or"
+    },
+    "只跨过一个元素，即": {
+      "en": "advances by only one element, or"
+    },
+    "，每次从上一个成员结束后的第一个空字节开始，向上取到当前成员对齐量的倍数。": {
+      "en": ", each time starting from the first free byte after the previous member ends and rounding up to a multiple of the current member's alignment."
+    },
+    "开始，占": {
+      "en": "and occupies"
+    },
+    "组成的数组，大小为": {
+      "en": "elements, with a size of"
+    },
+    "字节，成员对齐量沿用": {
+      "en": "bytes, and the member alignment is inherited from"
+    },
+    "字节。把": {
+      "en": "bytes. Round"
+    },
+    "向上取到": {
+      "en": "up to"
+    },
+    "分别从": {
+      "en": "start at"
+    },
+    "开始，下一个空位置是": {
+      "en": ", respectively, and the next free position is"
+    },
+    "字节对齐，把": {
+      "en": "bytes, rounding"
+    },
+    "，存完后到": {
+      "en": ", and ends at"
+    },
+    "整体按": {
+      "en": "The structure as a whole is aligned to"
+    },
+    "体现在结构体起点和数组中相邻结构体的跨度。起点若为": {
+      "en": "This alignment determines both the structure's starting address and the stride between adjacent structures in an array. If the starting address is"
+    },
+    "就从": {
+      "en": "begins at"
+    },
+    "开始，仍符合它自己的对齐要求。": {
+      "en": "and still satisfies its own alignment requirement."
+    },
+    "程序里写": {
+      "en": "In the program, write"
+    },
+    "选定一个通用寄存器，机器码用编号": {
+      "en": "to select a general-purpose register, and the machine code represents it with the number"
+    },
+    "表示它。硬件把这些通用寄存器放在一个可以按编号读写的部件里，叫": {
+      "en": ". The hardware places these general-purpose registers in a component that can be read and written by number, called the"
+    },
+    "。给读端口送入": {
+      "en": ". Send"
+    },
+    "，端口就输出": {
+      "en": "to the read port, and the port outputs the value stored in"
+    },
+    "保存的值。PC、CC 也需要硬件保存，但有各自的更新电路，不能把它们的名字直接填到": {
+      "en": ". PC and CC also require hardware storage, but they have their own update circuits, so their names cannot be written directly in"
+    },
+    "的寄存器字段里。": {
+      "en": "'s register field."
+    },
+    "直接写寄存器，": {
+      "en": "writes directly to a register,"
+    },
+    "写数据内存，": {
+      "en": "writes to data memory,"
+    },
+    "根据条件选下一个 PC。": {
+      "en": "selects the next PC based on a condition."
+    },
+    "要把内存中的数搬到": {
+      "en": "moves a value from memory to"
+    },
+    "，而地址": {
+      "en": ", and memory at address"
+    },
+    "处存放八字节整数": {
+      "en": "contains an eight-byte integer"
+    },
+    "选寄存器。": {
+      "en": "Select a register."
+    },
+    "表示编码里写的是": {
+      "en": "indicates that the encoding specifies"
+    },
+    "读数、算地址。": {
+      "en": "Read the value and compute the address."
+    },
+    "，指令里的位移": {
+      "en": ", and the instruction supplies displacement"
+    },
+    "。ALU 相加得到": {
+      "en": ". The ALU adds them to obtain"
+    },
+    "按地址读内存。": {
+      "en": "Read memory at the address."
+    },
+    "。目的编号": {
+      "en": ". The destination register number"
+    },
+    "表示写入": {
+      "en": "specifies a write to"
+    },
+    "得到": {
+      "en": "to obtain"
+    },
+    "把上面的": {
+      "en": "Place the above"
+    },
+    "放在": {
+      "en": "in"
+    },
+    "，内存从低地址到高地址依次是": {
+      "en": ", and memory from low to high addresses contains, in order,"
+    },
+    "读哪几个字节": {
+      "en": "Which bytes to read"
+    },
+    "处的": {
+      "en": "'s"
+    },
+    "指定": {
+      "en": "specifies"
+    },
+    "选": {
+      "en": "selects"
+    },
+    "的八字节": {
+      "en": ": eight bytes"
+    },
+    "小端解释为位移": {
+      "en": "are interpreted as the little-endian displacement"
+    },
+    "，这就是": {
+      "en": ", which is"
+    },
+    "来自指令本身，访存时读出的": {
+      "en": "comes from the instruction itself, whereas the value read during memory access"
+    },
+    "来自算好的数据地址。": {
+      "en": "comes from the computed data address."
+    },
+    "访存级按地址读写数据内存。写回级把结果放进通用寄存器，": {
+      "en": "The memory access stage reads from and writes to data memory by address. The write-back stage puts results into general-purpose registers,"
+    },
+    "选择接收 ALU 结果的寄存器，": {
+      "en": "selects the register to receive the ALU result,"
+    },
+    "选择接收内存数据的寄存器。比如": {
+      "en": "selects the register to receive memory data. For example,"
+    },
+    "既要更新": {
+      "en": "must both update"
+    },
+    "，又要把旧栈顶的数据交给": {
+      "en": "and pass the old top-of-stack value to"
+    },
+    "，F 也暂停，避免下一条指令覆盖它。": {
+      "en": ", and F also stalls to prevent the next instruction from overwriting it."
+    },
+    "让 E 空一拍。": {
+      "en": "Insert a bubble into E for one cycle."
+    },
+    "如果 E 照常接收 D 的输入，": {
+      "en": "If E accepts input from D as usual,"
+    },
+    "周期，M 读出的": {
+      "en": "cycle, the value"
+    },
+    "经转发线送到 D，": {
+      "en": "read from M is sent to D via the forwarding path,"
+    },
+    "这时才拿到正确的操作数，第": {
+      "en": "only then receives the correct operand, and in cycle"
+    },
+    "周期进入 E。": {
+      "en": "it enters E."
+    },
+    "字节，一块有": {
+      "en": "bytes, and a block contains"
+    },
+    "字节。第一次读": {
+      "en": "bytes. When"
+    },
+    "时会连同": {
+      "en": "is first read, it is fetched along with"
+    },
+    "一起取来。只要这块没有被替换，接下来三个元素即使是第一次读也都会命中。": {
+      "en": ". As long as this block has not been evicted, the next three elements will hit even when they are read for the first time."
+    },
+    "字节，Cache 共": {
+      "en": "-byte block, and the cache has"
+    },
+    "行，采用两路组相联。每组放": {
+      "en": "lines in total, with two-way set associativity. Each set holds"
+    },
+    "行，所以只有": {
+      "en": "lines, so there are only"
+    },
+    "组。": {
+      "en": "sets."
+    },
+    "块大小决定地址除以几，组数决定块号对几取余，路数决定每组能同时留下几块。": {
+      "en": "The block size determines the divisor for the address, the number of sets determines the modulus for the block number, and the number of ways determines how many blocks each set can hold simultaneously."
+    },
+    "从空 Cache 依次读": {
+      "en": "Starting with an empty cache, read"
+    },
+    "命中刚取来的块": {
+      "en": "hits the newly fetched block"
+    },
+    "可以用第": {
+      "en": "can use the other line in set"
+    },
+    "组的另一行。访问": {
+      "en": ". When accessing"
+    },
+    "时第": {
+      "en": ", set"
+    },
+    "组已满，按 LRU（最近最少使用）淘汰块": {
+      "en": "is full, so LRU (least recently used) evicts block"
+    },
+    "组还是空的。容量": {
+      "en": "is still empty. A capacity of"
+    },
+    "字节只限制同时能保存多少数据，主存地址可以远大于": {
+      "en": "bytes limits only how much data can be stored simultaneously; main memory addresses can be much larger than"
+    },
+    "同属块": {
+      "en": "belong to block"
+    },
+    "属于块": {
+      "en": "belongs to block"
+    },
+    "组，现在该组只有一行。访问": {
+      "en": "set, which now has only one line. Access"
+    },
+    "依次为未命中、命中、未命中、未命中。": {
+      "en": "in sequence, producing miss, hit, miss, miss."
+    },
+    "的模型中，要分开看「这次写入的块」和「被挤掉的旧块」。假设上例第": {
+      "en": "cache, distinguish the block being written from the old block being evicted. Suppose set"
+    },
+    "组已有块": {
+      "en": "already holds blocks"
+    },
+    "，最近用过块": {
+      "en": ", and block"
+    },
+    "。现在写地址": {
+      "en": "was used most recently. Now write to address"
+    },
+    "。第": {
+      "en": ". Set"
+    },
+    "组已满，LRU 选中旧块": {
+      "en": "is full, so LRU selects the old block"
+    },
+    "，下一级已有相同数据，可直接丢弃。若为": {
+      "en": ", the next level already has the same data and the block can be discarded directly. If it is"
+    },
+    "取入块": {
+      "en": "Bring in block"
+    },
+    "标成脏。当前这次写操作不会让被淘汰的块": {
+      "en": "as dirty. The current write does not make the evicted block"
+    },
+    "变脏。": {
+      "en": "dirty."
+    },
+    "过程调用可能有副作用。": {
+      "en": "Procedure calls may have side effects."
+    },
+    "每次都会修改一个全局计数器，那么": {
+      "en": "modifies a global counter every time, then"
+    },
+    "不能直接换成": {
+      "en": "cannot be directly replaced with"
+    },
+    "。即使两次传入同一个": {
+      "en": ". Even if both calls pass the same"
+    },
+    "别名": {
+      "en": "aliasing"
+    },
+    "后执行": {
+      "en": ", then execute"
+    },
+    "。若两个指针指向不同对象，读到": {
+      "en": ". If the two pointers point to different objects, the value read is"
+    },
+    "，就读到": {
+      "en": ", the value read is"
+    },
+    "时，调用者必须遵守相应的访问约束。": {
+      "en": ", the caller must follow the corresponding access constraints."
+    },
+    "是处理": {
+      "en": "be the total number of cycles required to process"
+    },
+    "个元素的总周期数。": {
+      "en": "elements."
+    },
+    "如果处理": {
+      "en": "If processing"
+    },
+    "个元素用": {
+      "en": "elements takes"
+    },
+    "周期，处理": {
+      "en": "cycles, and processing"
+    },
+    "个用": {
+      "en": "elements takes"
+    },
+    "周期，那么每多处理一个元素平均增加": {
+      "en": "cycles, then each additional element adds an average of"
+    },
+    "周期开销。": {
+      "en": "cycles of overhead."
+    },
+    "教材第 7 章。编译某个源文件时，编译器可能只知道函数的声明。链接器要从其他模块找到定义，为代码和数据分配地址，再把这些地址或相对位移填进机器码。": {
+      "en": "Chapter 7 of the textbook. When compiling a source file, the compiler may only know the function declarations. The linker needs to find the definitions from other modules, allocate addresses for code and data, and then fill these addresses or relative offsets into the machine code."
+    },
+    "重定位条目": {
+      "en": "relocation entries"
+    },
+    "从哪里取得": {
+      "en": "Where to obtain it"
+    },
+    "RELA 条目给出的加数，允许为负数": {
+      "en": "the addend given by the RELA entry, which can be negative"
+    },
+    "填绝对值，分别要求低": {
+      "en": "fill in absolute values, respectively requiring the lower"
+    },
+    "位能零扩展或符号扩展回完整值。": {
+      "en": "bits to be zero-extended or sign-extended back to the full value."
+    },
+    "的操作码占": {
+      "en": "'s opcode occupies"
+    },
+    "字节，后面是": {
+      "en": "bytes, followed by"
+    },
+    "开始，便有": {
+      "en": ", giving"
+    },
+    "。CPU 执行调用时用的是下一条指令的地址，因此这里取": {
+      "en": ". The CPU uses the address of the next instruction when executing a call, so the value used here is"
+    },
+    "。若调用可直接绑定到本程序内的定义，链接器可写入到该定义的相对位移。": {
+      "en": ". If the call can be bound directly to a definition within this program, the linker can write the relative displacement to that definition."
+    },
+    "。调用成功时，从紧接着的语句开始有两条执行流。若子进程执行": {
+      "en": ". When the call succeeds, two flows of execution begin at the immediately following statement. If the child process executes"
+    },
+    "成功后得到什么": {
+      "en": "What is obtained after success"
+    },
+    "返回的是子进程编号。要取退出码，先检查": {
+      "en": "returns the child process number. To get the exit code, first check"
+    },
+    "，成立后再读": {
+      "en": ", and if it holds, read"
+    },
+    "成立，则用": {
+      "en": "holds, use"
+    },
+    "取得终止它的信号编号。": {
+      "en": "to obtain the signal number that terminated it."
+    },
+    "对应教材 §8.5–8.6。内核可以通过信号通知进程处理异步事件。信号的递送会打断正在运行的代码，理解这种执行顺序后，再看如何安全地等待事件和跳出深层调用栈。": {
+      "en": "Corresponds to §8.5-8.6 of the textbook. The kernel can use signals to notify processes of asynchronous events. Signal delivery interrupts the code that is currently running. After understanding this execution order, consider how to wait safely for events and jump out of deep call stacks."
+    },
+    "Shell 启动前台程序时通常直接等待它结束。命令以": {
+      "en": "When the shell starts a foreground program, it usually waits directly for it to finish. When a command ends with"
+    },
+    "结尾时，Shell 把任务放到后台，自己继续等键盘输入。此时若子进程退出，Shell 可能还阻塞在读输入的调用中。内核用": {
+      "en": ", the shell puts the job in the background and continues waiting for keyboard input. If a child process exits at this point, the shell may still be blocked in a call that reads input. The kernel uses"
+    },
+    "回收已经退出的孩子。": {
+      "en": "to reap the child that has already exited."
+    },
+    "请求内核代发。下面按课程使用的 Linux 环境列出常见编号。普通信号的编号告诉程序哪一类事件发生了，详细状态通常另行查询。": {
+      "en": "to ask the kernel to send a signal on its behalf. The common numbers in the Linux environment used in this course are listed below. The number of a standard signal tells the program what type of event occurred; detailed status is usually queried separately."
+    },
+    "事件发生时，程序可能正把新任务写进作业表。如果处理函数此时插入，就可能看到只填了一半的记录。程序可以先": {
+      "en": "When an event occurs, the program may be writing a new task into the job table. If the handler runs at this point, it may see a partially filled record. The program can first"
+    },
+    "某类信号，等记录完整后再解除屏蔽。内核需要同时记住“发生过什么”和“暂时不准递送什么”。": {
+      "en": "a certain type of signal, and then unblock it after the record is complete. The kernel needs to remember both \"what has happened\" and \"what must not be delivered for now\"."
+    },
+    "以屏蔽期间到达的": {
+      "en": "Take, as an example, the"
+    },
+    "为例，它在": {
+      "en": "that arrived while it was blocked. Its corresponding bits in"
+    },
+    "中对应的位都为": {
+      "en": "are both"
+    },
+    "。先对": {
+      "en": ". First, invert"
+    },
+    "取反，再按位与，得到": {
+      "en": ", then perform a bitwise AND to obtain"
+    },
+    "，暂时不能递送。解除屏蔽后，": {
+      "en": ", which cannot be delivered for now. After unblocking,"
+    },
+    "的这一位清零，待处理通知就能被递送。": {
+      "en": "'s bit is cleared, and the pending notification can then be delivered."
+    },
+    "例如三个孩子在父进程屏蔽": {
+      "en": "For example, if three children exit while the parent process is blocking"
+    },
+    "期间退出，解除屏蔽后可能只触发一次处理函数。三个孩子的退出状态仍分别保留，所以要循环回收。实时信号另有排队规则。": {
+      "en": ", unblocking it may invoke the handler only once. The three children's exit statuses are still retained separately, so they must be reaped in a loop. Real-time signals have different queuing rules."
+    },
+    "信号可以采用默认处理方式、被忽略，或交给程序安装的处理函数（handler）。默认动作由信号种类决定，包括终止、终止并转储内存现场、停止、继续运行和忽略。": {
+      "en": "A signal can use the default disposition, be ignored, or be handled by a handler installed by the program. The default action depends on the signal type and includes termination, termination with a core dump, stopping, continuing, and ignoring."
+    },
+    "指定某种信号的处理方式，": {
+      "en": "specify how a particular signal is handled,"
+    },
+    "表示恢复默认动作。执行处理函数时，接收信号的线程暂停原来的执行流，在同一进程中运行处理函数，正常返回后再恢复原来的现场。": {
+      "en": "means restore the default action. While the handler is executing, the thread that received the signal suspends its original execution flow and runs the handler in the same process; when the handler returns normally, the original context is restored."
+    },
+    "构造集合，再用": {
+      "en": "to construct a set, then use"
+    },
+    "后仍保留原来的信号掩码。": {
+      "en": "; afterward, the original signal mask remains unchanged."
+    },
+    "若父进程要在": {
+      "en": "If the parent process wants to send a signal to the child immediately after"
+    },
+    "后立即给孩子发送信号，孩子可能还没运行到安装处理函数的语句。这时内核会按原来的处理方式递送，甚至可能直接终止孩子。可以在": {
+      "en": ", the child may not yet have reached the statement that installs the handler. In this case, the kernel delivers the signal according to the original disposition and may even terminate the child directly. You can install the handler before"
+    },
+    "前安装好处理函数，让孩子继承，或先屏蔽该信号，待子进程准备好后再解除屏蔽。": {
+      "en": "so that the child inherits it, or block the signal first and then unblock it after the child process is ready."
+    },
+    "不适合在处理函数里调用。需要输出时，可用": {
+      "en": "are not suitable for use inside a handler. When output is needed, you can use"
+    },
+    "若处理函数只需通知主程序，可以给": {
+      "en": "If the handler only needs to notify the main program, it can assign a value of type"
+    },
+    "类型的标志赋值。": {
+      "en": "to a flag."
+    },
+    "不提供线程互斥，也不能保证": {
+      "en": "does not provide mutual exclusion between threads, nor does it guarantee that"
+    },
+    "这样的复合操作具有原子性。": {
+      "en": "and similar composite operations are atomic."
+    },
+    "假设处理函数在孩子退出后把": {
+      "en": "Suppose that after the child exits, the handler sets"
+    },
+    "。直接写": {
+      "en": ". Directly writing"
+    },
+    "并返回。主程序却仍会执行已经决定好的": {
+      "en": "and returns. However, the main program still executes the already-planned"
+    },
+    "中。这里假设原来允许递送": {
+      "en": ". Here it is assumed that delivery was originally allowed for"
+    },
+    "临时换回原掩码和挂起等待是一个原子操作": {
+      "en": "Temporarily restoring the original mask and suspending execution form a single atomic operation"
+    },
+    "自动恢复调用前的屏蔽状态。循环重新检查": {
+      "en": "automatically restores the mask state from before the call. Loop to recheck"
+    },
+    "已被标准输入、标准输出、标准错误占用，且": {
+      "en": "are already occupied by standard input, standard output, and standard error, and"
+    },
+    "空闲，成功就得到": {
+      "en": "is free, a successful call returns"
+    },
+    "从同一缓冲区开始，尽量读满": {
+      "en": "Starting from the same buffer, try to read a full"
+    },
+    "字节，遇到 EOF 时可能不足": {
+      "en": "bytes; fewer bytes may be read if EOF is encountered"
+    },
+    "，底层一次": {
+      "en": ", and one underlying"
+    },
+    "取回了四个字节。": {
+      "en": "call retrieves four bytes."
+    },
+    "只把": {
+      "en": "delivers only"
+    },
+    "交给应用，": {
+      "en": "to the application,"
+    },
+    "仍留在缓冲区里。这时内核的文件偏移已经在末尾，直接用": {
+      "en": "remains in the buffer. The kernel's file offset is now already at the end, so using"
+    },
+    "就会跳过": {
+      "en": "would skip"
+    },
+    "，就能先取到剩余的两个字节。": {
+      "en": ", the remaining two bytes can be retrieved first."
+    },
+    "网络连接也能使用这些接口。": {
+      "en": "Network connections can also use these interfaces."
+    },
+    "按行读要等行结束，按定长读要等够指定字节数或遇到 EOF。": {
+      "en": "Reading by line requires waiting for the end of the line; reading a fixed length requires waiting until the specified number of bytes has been read or EOF is encountered."
+    },
+    "如果要原样转发正在到达的数据，读到一部分就可以先发出，避免只为凑满缓冲区而等待。": {
+      "en": "If you want to forward the arriving data as-is, you can send each portion as soon as it is read, avoiding a wait merely to fill the buffer."
+    },
+    "字节表项为例，低": {
+      "en": "-byte table entries as an example, the lower"
+    },
+    "位是页内偏移，页号的": {
+      "en": "bits are the page offset, and the page number's"
+    },
+    "位索引。": {
+      "en": "-bit indices."
+    },
+    "项，恰好占": {
+      "en": "entries, occupying exactly"
+    },
+    "的虚拟区间。如果整段都没有映射，一级表只需标记该项为空，连装这": {
+      "en": "of virtual address space. If the entire range is unmapped, the first-level table need only mark the entry as empty; even the memory needed to hold these"
+    },
+    "条记录的内存都可以省掉。": {
+      "en": "entries can be saved."
+    },
+    "若只用到一级索引": {
+      "en": "If only the first-level index"
+    },
+    "所管的区间，需一张一级表、三张二级表，共": {
+      "en": "'s range is used, one first-level table and three second-level tables are needed, totaling"
+    },
+    "页表占用": {
+      "en": "page table memory usage"
+    },
+    "，用户数据页另算。": {
+      "en": ", while user data pages are counted separately."
+    },
+    "，再把剩余位按每": {
+      "en": ", then split the remaining bits into groups of"
+    },
+    "位一组拆开，从高到低得到索引": {
+      "en": "bits each, obtaining the indices from high to low"
+    },
+    "，每一级都按「本级表基址加索引乘": {
+      "en": ", with each level using the formula \"base address of the table at this level plus the index times"
+    },
+    "位就得到相应页的起点。最后保留原偏移，": {
+      "en": "bits to obtain the start of the corresponding page. Finally, retain the original offset,"
+    },
+    "。若最开始就命中有效且权限合适的 TLB 项，可以直接拿到页号": {
+      "en": ". If the initial TLB lookup hits a valid entry with appropriate permissions, it directly provides the page number"
+    },
+    "，省去这四次逐级查询。": {
+      "en": ", avoiding these four successive table lookups."
+    },
+    "记录一段虚拟地址的范围、权限和内容来源。": {
+      "en": "records a range of virtual addresses, permissions, and content sources."
+    },
+    "是分配器管理的一段连续空间。块里的": {
+      "en": "is a contiguous region managed by the allocator. Within the block,"
+    },
+    "是程序能读写的区域，": {
+      "en": "is the area that the program can read from and write to,"
+    },
+    "字节头部、两个": {
+      "en": "-byte header, two"
+    },
+    "字节链表指针和一个": {
+      "en": "-byte linked-list pointers and a"
+    },
+    "字节尾部，最少就要": {
+      "en": "-byte footer, the minimum size is"
+    },
+    "字节。即使用户只请求": {
+      "en": "bytes. Even if the user only requests"
+    },
+    "字节，分出去的块也必须能在两侧都还被占用时独立成为空闲块。换成四字节偏移量作链接，最小尺寸要按新布局重新计算。": {
+      "en": "bytes, the allocated block must still be able to become an independent free block when both neighboring blocks remain allocated. If four-byte offsets are used for linking instead, the minimum size must be recalculated for the new layout."
+    },
+    "把一个地址交给程序后，程序可能已经在很多地方复制了这个地址。分配器无法逐一找到并更新这些指针，所以通常不能搬动仍在使用的块来拼出连续空间。夹在它们之间的小空闲块即使总量足够，也可能无法满足下一次大请求。": {
+      "en": "After an address is given to a program, the program may already have copied that address in many places. The allocator cannot find and update these pointers one by one, so it usually cannot move blocks that are still in use to form contiguous space. Small free blocks squeezed between them, even if sufficient in total, may not satisfy the next large request."
+    },
+    "接入链路，操作系统中的协议栈处理通信需要的协议。网卡属于主机的 I/O 设备，操作系统通过它收发数据。": {
+      "en": "connects to a link, and the protocol stack in the operating system handles the protocols required for communication. The network card is one of the host's I/O devices, and the operating system uses it to send and receive data."
+    },
+    "是信号传播速度。例如，在": {
+      "en": "is the signal propagation speed. For example, over a"
+    },
+    "的链路上发送": {
+      "en": "link, sending"
+    },
+    "字节，要先把字节换成比特，得到": {
+      "en": "bytes requires first converting bytes to bits, giving"
+    },
+    "是设备接入一条链路的位置。IP 地址分配给接口，一台电脑的有线网卡和无线网卡可以各有一个地址。IPv4 地址占": {
+      "en": "is the point where a device connects to a link. IP addresses are assigned to interfaces, and a computer's wired and wireless NICs can each have an address. An IPv4 address has"
+    },
+    "位，通常每": {
+      "en": "bits, usually with each"
+    },
+    "位写成一个十进制数。IPv6 地址占": {
+      "en": "-bit group written as a decimal number. An IPv6 address has"
+    },
+    "是一组可以不经过中间路由器直接通信的接口。看课件的拓扑图时，把每台路由器的各个接口分开，剩下的每一片相连链路就是一个子网。两台路由器之间单独的一条链路也要算进去。": {
+      "en": "is a set of interfaces that can communicate directly without passing through an intermediate router. When examining the topology diagram in the slides, separate the interfaces of each router; each remaining connected component of links is a subnet. A dedicated link between two routers also counts."
+    },
+    "是网络前缀占的位数": {
+      "en": "is the number of bits used by the network prefix"
+    },
+    "，IPv4 剩下": {
+      "en": ", while the remaining"
+    },
+    "位是主机部分。早期 A、B、C 类网络有固定的前缀长度，现在按给出的": {
+      "en": "bits of an IPv4 address form the host portion. Early Class A, B, and C networks had fixed prefix lengths; now the prefix length is determined according to the given"
+    },
+    "判断。": {
+      "en": "value."
+    },
+    "位，还需取最后一个字节的高": {
+      "en": "bits; the number of high bits needed from the last byte is"
+    },
+    "。子网掩码的前": {
+      "en": ". The first"
+    },
+    "，后": {
+      "en": ", and the last"
+    },
+    "位是": {
+      "en": "bits are"
+    },
+    "这个地址块有": {
+      "en": "This address block has"
+    },
+    "个地址，范围从": {
+      "en": "addresses, ranging from"
+    },
+    "在同一子网内，": {
+      "en": "is within the same subnet,"
+    },
+    "属于下一个地址块。跨网发送时，主机通常先把帧交给网关路由器。": {
+      "en": "belongs to the next address block. When sending across networks, the host usually first hands the frame to the gateway router."
+    },
+    "通常解析到本机回环地址，如 IPv4 的": {
+      "en": "usually resolves to a local loopback address, such as the IPv4 address"
+    },
+    "，可以在同一台机器上同时运行客户端和服务器。": {
+      "en": ", so a client and a server can run on the same machine simultaneously."
+    },
+    "家庭和校园内部常见的 IPv4 私有地址段有": {
+      "en": "Common IPv4 private address ranges used within home and campus networks include"
+    },
+    "位。服务端通常监听约定好的端口，如 HTTP 常用": {
+      "en": "bits. Servers usually listen on well-known ports; for example, HTTP commonly uses"
+    },
+    "、HTTPS 常用": {
+      "en": ", HTTPS commonly uses"
+    },
+    "套接字（socket）": {
+      "en": "Socket"
+    },
+    "，就是另一条连接。服务器可以同时用端口": {
+      "en": ", it is another connection. The server can simultaneously use port"
+    },
+    "服务这两条连接。": {
+      "en": "to serve both connections simultaneously."
+    },
+    "端口号随网络报文传输，fd 只在本进程的描述符表里有意义。": {
+      "en": "A port number is transmitted with each network packet; an fd is meaningful only in the process's descriptor table."
+    },
+    "，也可以完全不同。": {
+      "en": ", or they can be completely different."
+    },
+    "程序读到的": {
+      "en": "The program reads"
+    },
+    "是字符串，内核的套接字接口需要按约定排好的二进制地址。以 IPv4 为例，把回环地址和端口": {
+      "en": "is a string, but the kernel's socket interface requires a binary address laid out according to a convention. For IPv4, put the loopback address and port"
+    },
+    "指定地址族。": {
+      "en": "specifies the address family."
+    },
+    "保存 IP 地址。": {
+      "en": "holds the IP address."
+    },
+    "把主机序的": {
+      "en": "converts a host-order"
+    },
+    "位整数转成网络序，": {
+      "en": "-bit integer to network byte order,"
+    },
+    "位。反向用": {
+      "en": "-bit integers. For the reverse conversion, use"
+    },
+    "，端口字段按地址从低到高存放": {
+      "en": ", the port field contains, in order from the lowest address to the highest,"
+    },
+    "把地址文本转成网络序的二进制地址，成功返回": {
+      "en": "converts address text into a binary address in network byte order and returns"
+    },
+    "做反向转换。": {
+      "en": "performs the reverse conversion."
+    },
+    "已经填好了地址字节，无需再对它做一次": {
+      "en": "already has its address bytes filled in, so there is no need to apply"
+    },
+    "和长度。写成": {
+      "en": "and a length. Writing"
+    },
+    "只是按通用接口传递这块内存的地址。": {
+      "en": "simply passes the address of this memory through the generic interface."
+    },
+    "以一台监听": {
+      "en": "Consider an echo server listening on port"
+    },
+    "端口的回显服务器为例。回显（echo）就是客户端发来什么，服务器就把相同的字节发回去。下面按默认的阻塞模式说明。": {
+      "en": ". Echo means that whatever the client sends, the server sends the same bytes back. The following description assumes the default blocking mode."
+    },
+    "阻塞": {
+      "en": "Blocking"
+    },
+    "指调用暂时无法完成，当前线程停在该调用处等待。": {
+      "en": "means that when a call cannot complete immediately, the current thread stops at that call and waits."
+    },
+    "服务器准备监听。": {
+      "en": "The server prepares to listen."
+    },
+    "关联本机地址和端口，": {
+      "en": "binds the socket to a local address and port;"
+    },
+    "让套接字进入监听状态，": {
+      "en": "puts the socket into the listening state;"
+    },
+    "影响等待应用接收的连接队列容量。": {
+      "en": "affects the capacity of the queue of connections waiting for the application to accept them."
+    },
+    "指定服务器地址。成功时": {
+      "en": "to specify the server address. On success"
+    },
+    "。若需要对方地址，调用前把": {
+      "en": ". If the peer address is needed, initialize"
+    },
+    "初始化为接收缓冲区大小，传入": {
+      "en": "to the size of the receive buffer before the call, and pass in"
+    },
+    "是实际地址长度。只需要连接时可写": {
+      "en": "is the actual address length. If only the connection is needed, pass"
+    },
+    "服务器在": {
+      "en": "The server reads and writes on"
+    },
+    "上读写。一次会话结束，关闭这个": {
+      "en": ". When a session ends, close this"
+    },
+    "仍然可以接收下一条连接。": {
+      "en": "can still accept the next connection."
+    },
+    "可以在服务器应用调用": {
+      "en": "can succeed before the server application calls"
+    },
+    "之前成功，连接的建立由两端内核完成。": {
+      "en": "; the connection is established by the kernels at both ends."
+    },
+    "，可查看": {
+      "en": ", and you can inspect"
+    },
+    "。课件中首字母大写的": {
+      "en": ". In the slides, the capitalized"
+    },
+    "将这些信息组织成一条": {
+      "en": "organizes this information into a"
+    },
+    "让函数把链表头指针写回调用者。": {
+      "en": "lets the function write the head pointer of the list back to the caller."
+    },
+    "供": {
+      "en": "are used by"
+    },
+    "使用，": {
+      "en": "; "
+    },
+    "使用。连接成功后，内核已保存连接状态，可以释放候选链表。": {
+      "en": ". After a successful connection, the kernel has saved the connection state, and the candidate list can be freed."
+    },
+    "把套接字地址转成主机和服务字符串，": {
+      "en": "converts a socket address into host and service strings;"
+    },
+    "要求输出数字形式。课件的": {
+      "en": "require numeric output. In the slides,"
+    },
+    "就是遍历链表，再逐个打印地址。": {
+      "en": "simply traverses the list and prints each address one by one."
+    },
+    "成功后拿到什么": {
+      "en": "What you get on success"
+    },
+    "解析目标地址，逐个尝试": {
+      "en": "Resolve the target address and, for each candidate, try"
+    },
+    "可直接读写的": {
+      "en": "that can be read from and written to directly"
+    },
+    "取得本地绑定候选，尝试": {
+      "en": "obtain local binding candidates and try"
+    },
+    "用于": {
+      "en": "used for"
+    },
+    "让解析器考虑本机配置的地址族。服务器常在": {
+      "en": "allows the resolver to consider the locally configured address family. Servers often call"
+    },
+    "前设置": {
+      "en": "only after setting"
+    },
+    "可靠、有序、全双工的字节流": {
+      "en": "a reliable, ordered, full-duplex byte stream"
+    },
+    "。全双工表示两端都能发也能收。字节流保留顺序，但一次": {
+      "en": ". Full-duplex means that both ends can send and receive. The byte stream preserves order, but data written in one"
+    },
+    "写出的内容可能要分几次": {
+      "en": "call may require several"
+    },
+    "才能读完。回显程序约定用换行符作为一行的结束标志。": {
+      "en": "calls to read completely. The echo program uses a newline character by convention to mark the end of a line."
+    },
+    "后等回信。服务器读到": {
+      "en": "and waits for a reply. The server reads"
+    },
+    "字节，按返回值": {
+      "en": "bytes and uses the return value"
+    },
+    "写回，随后又回到循环开头。如果客户只发": {
+      "en": "to determine how much to write back, and then returns to the top of the loop. If the client sends only"
+    },
+    "程序必须先约定消息怎样结束。": {
+      "en": "The programs must agree in advance on how a message ends."
+    },
+    "后都在原线程里执行完整个": {
+      "en": "is followed, in the original thread, by execution of the entire"
+    },
+    "HTTP 在字节流上规定了请求和响应的格式。例如浏览器请求": {
+      "en": "HTTP defines the formats of requests and responses over a byte stream. For example, a browser requests"
+    },
+    "结束，首部后还要有一个空行。": {
+      "en": "; a blank line is also required after the headers."
+    },
+    "响应以": {
+      "en": "The response starts with a status line like"
+    },
+    "这样的状态行开始，再接首部、空行和可能存在的正文。": {
+      "en": ", followed by headers, a blank line, and possibly a body."
+    },
+    "说明内容类型，": {
+      "en": "indicates the content type;"
+    },
+    "给出": {
+      "en": "gives"
+    },
+    "正文的字节数": {
+      "en": "the number of bytes in the body"
+    },
+    "映射文件，再将相应字节写入": {
+      "en": "to map the file, and then writes the corresponding bytes to"
+    },
+    "服务器": {
+      "en": "The server calls"
+    },
+    "出子进程，把问号后的参数放入环境变量": {
+      "en": "to create a child process and place the parameters after the question mark in the environment variable"
+    },
+    "重定向标准输出，再": {
+      "en": "; it then uses"
+    },
+    "运行 CGI 程序": {
+      "en": "to redirect standard output, and then runs the CGI program with"
+    },
+    "时，标准输出已经连到客户套接字，因此输出会成为响应的一部分。": {
+      "en": "; by then, standard output is already connected to the client socket, so its output becomes part of the response."
+    },
+    "HTTP 代理同时承担两个角色。": {
+      "en": "An HTTP proxy plays two roles at the same time."
+    },
+    "。它们在不同核上同时执行，叫": {
+      "en": ". If they execute simultaneously on different cores, this is called"
+    },
+    "。单核也能通过交替调度实现并发。": {
+      "en": ". A single core can also achieve concurrency through interleaved scheduling."
+    },
+    "客户 A 连接后停在键盘前，客户 B 随后连上并发出一行。在监听队列和缓冲区都有空间的条件下，按以下顺序看双方各自停在哪里。": {
+      "en": "Client A stops at the keyboard after connecting, and client B then connects and sends a line. With space available in both the listening queue and the buffers, the following sequence shows where each party blocks."
+    },
+    "服务器已经为 A 取得": {
+      "en": "The server has already obtained A's"
+    },
+    "，在": {
+      "en": ", and waits in"
+    },
+    "中等 A 的下一行。只要 A 还没有结束会话，服务器就回不到下一轮": {
+      "en": "for A's next line. As long as A has not ended the session, the server cannot return for the next"
+    },
+    "也可能成功，字节可以暂存在套接字缓冲区。": {
+      "en": "may also succeed, and the bytes can be temporarily stored in the socket buffer."
+    },
+    "B 执行": {
+      "en": "B executes"
+    },
+    "等回显时才卡住。服务器": {
+      "en": "and blocks only while waiting for the echo. The server"
+    },
+    "每次": {
+      "en": "After each"
+    },
+    "后调用": {
+      "en": ", call"
+    },
+    "。子进程处理这条连接，父进程立刻回去接下一个客户。": {
+      "en": ". The child process handles this connection, and the parent process immediately returns to accept the next client."
+    },
+    "前假设服务器有": {
+      "en": "Assume the server has the following before"
+    },
+    "子进程的描述符表": {
+      "en": "Child process descriptor table"
+    },
+    "刚": {
+      "en": "Just after"
+    },
+    "完": {
+      "en": "completes"
+    },
+    "连 A": {
+      "en": "connects to A"
+    },
+    "服务 A": {
+      "en": "serve A"
+    },
+    "可能再次分配编号": {
+      "en": "may assign descriptor number"
+    },
+    "，这次连 B": {
+      "en": ", this time for the connection to B"
+    },
+    "继续接收新连接": {
+      "en": "Continue accepting new connections"
+    },
+    "引用同一内核套接字。": {
+      "en": "refer to the same kernel socket."
+    },
+    "，子进程关闭后仍有引用，客户可能一直等不到服务器的 EOF，父进程也会不断消耗描述符。": {
+      "en": ", a reference remains even after the child process closes; the client may never receive the server's EOF, and the parent process also continually consumes descriptors."
+    },
+    "父进程还要回收退出的子进程。一个普通": {
+      "en": "The parent process must also reap exited child processes. An ordinary"
+    },
+    "可能对应多个孩子退出，所以处理函数常循环调用": {
+      "en": "may correspond to multiple child processes exiting, so the handler often makes repeated calls to"
+    },
+    "一个线程也可以管理许多连接。它把每条连接处理到一半的状态记下来，等有新数据时从上次停下的地方继续。": {
+      "en": "A single thread can also manage many connections. It records the state of each partially processed connection and resumes where it left off when new data arrives."
+    },
+    "让内核同时观察多个 fd，等其中有 fd 可处理时再把控制交还给程序。以": {
+      "en": "lets the kernel monitor multiple fds simultaneously and return control to the program when one is ready for processing. For"
+    },
+    "为例，关注的是“现在读哪个 fd 能取得进展”。": {
+      "en": ", the question is \"which fd can now be read to make progress?\""
+    },
+    "只保留就绪的描述符，所以不能把下一轮还要用的": {
+      "en": "retains only the ready descriptors, so the"
+    },
+    "直接交给它修改。": {
+      "en": "needed for the next round cannot be passed directly to it for modification."
+    },
+    "，必要时提高": {
+      "en": ", and, if necessary, increase"
+    },
+    "可读，就处理已到达的字节。读到 EOF 时用": {
+      "en": "is readable, process the bytes that have arrived. When EOF is read, use"
+    },
+    "移出集合并关闭。若只收到半行，应保存进度，等后续字节到达再继续解析。": {
+      "en": "to remove it from the set and close it. If only half a line is received, save the progress and continue parsing when the remaining bytes arrive."
+    },
+    "例如集合为": {
+      "en": "For example, suppose the set is"
+    },
+    "连 A，": {
+      "en": "is connected to A;"
+    },
+    "连 B。只有 B 发来数据时，": {
+      "en": "is connected to B. When only B has sent data,"
+    },
+    "里只剩": {
+      "en": "contains only"
+    },
+    "可读只表示一次读取有结果，结果也可能是 EOF。": {
+      "en": "Readability means only that a read will produce a result; that result may also be EOF."
+    },
+    "提供虚拟地址空间、打开的文件等资源。": {
+      "en": "Provides virtual address space, open files, and other resources."
+    },
+    "，通常用": {
+      "en": ", and is usually compiled and linked using"
+    },
+    "编译链接。": {
+      "en": "."
+    },
+    "创建一个使用默认属性的线程，成功时将线程 ID 写到": {
+      "en": "creates a thread with default attributes and, on success, writes the thread ID to"
+    },
+    "表示成功，失败时直接返回错误号。创建成功后，两个线程谁先往下执行由调度决定。": {
+      "en": "to indicate success; on failure, it directly returns an error number. After successful creation, which of the two threads continues execution first is determined by scheduling."
+    },
+    "结束当前线程，把": {
+      "en": "End the current thread, using"
+    },
+    "作为退出结果。不能让它指向已经失效的局部对象": {
+      "en": "as the exit result. It must not point to a local object that has already become invalid"
+    },
+    "将线程设为分离状态，结束时自动回收线程资源，之后不能再": {
+      "en": "Set the thread to the detached state so that its resources are automatically reclaimed when it terminates; afterward,"
+    },
+    "它": {
+      "en": "is no longer permitted on it"
+    },
+    "。若每个工作线程独立处理一条连接，可以让它自行": {
+      "en": ". If each worker thread handles a connection independently, it can"
+    },
+    "分离只解决线程结束后的回收，工作线程仍要释放自己负责的堆块并关闭连接。": {
+      "en": "detach itself. Detaching only handles resource reclamation after the thread terminates; the worker thread must still free its heap blocks and close the connection."
+    },
+    "假设主线程反复把": {
+      "en": "Suppose the main thread repeatedly writes the result of"
+    },
+    "的结果写入同一个局部变量": {
+      "en": "into the same local variable"
+    },
+    "，并把": {
+      "en": ", and passes"
+    },
+    "交给新线程。": {
+      "en": "to the new thread."
+    },
+    "主线程把": {
+      "en": "The main thread writes"
+    },
+    "，为 A 创建线程，传入": {
+      "en": ", creates a thread for A and passes in"
+    },
+    "，都去服务 B，A 的连接却无人处理。这段 C 代码还发生了未同步的读写冲突，实际行为没有保证。": {
+      "en": "; both go to serve B, leaving A's connection unhandled. This C code also has an unsynchronized read-write conflict, so its actual behavior is not guaranteed."
+    },
+    "还原指针类型，再用": {
+      "en": "to restore the pointer type, and then use"
+    },
+    "由主线程在": {
+      "en": "is called by the main thread after"
+    },
+    "成功后调用，": {
+      "en": "succeeds,"
+    },
+    "沿用上一讲的实现。": {
+      "en": "uses the implementation from the previous lecture."
+    },
+    "再通信。创建成功后，这两项清理由工作线程负责。创建失败时没有工作线程接手，由主线程处理。": {
+      "en": "before communicating. After successful creation, the worker thread is responsible for both cleanup operations. If creation fails, no worker thread takes over, so the main thread handles them."
+    },
+    "地址空间隔离，跨进程共享状态要另设机制，还要回收子进程": {
+      "en": "Address spaces are isolated; sharing state across processes requires a separate mechanism, and child processes must also be reaped"
+    },
+    "中，主线程有一个局部数组": {
+      "en": "in which the main thread has a local array"
+    },
+    "，并执行": {
+      "en": ", and executes"
+    },
+    "取出一条消息，还会更新线程函数里的": {
+      "en": "to retrieve a message and also update the thread function's"
+    },
+    "判断依据": {
+      "en": "Rationale"
+    },
+    "一份": {
+      "en": "One copy"
+    },
+    "函数内的": {
+      "en": "inside the function"
+    },
+    "整个进程一份": {
+      "en": "One copy per process"
+    },
+    "使对象跨调用保留，每个线程执行到这里都碰到同一个计数器": {
+      "en": "allows the object to persist across calls; every thread that reaches this point encounters the same counter"
+    },
+    "共享和存活是两个问题。": {
+      "en": "Sharing and lifetime are two separate issues."
+    },
+    "放在主线程栈上，主线程应在数组离开作用域前": {
+      "en": "is placed on the main thread's stack, the main thread should, before the array goes out of scope,"
+    },
+    "所有使用者，或改用寿命足够长的存储。仅让主线程": {
+      "en": "all users, or switch to storage with a sufficiently long lifetime. Simply having the main thread"
+    },
+    "不能保证它的栈对象继续有效。": {
+      "en": "cannot guarantee that its stack object remains valid."
+    },
+    "给一批线程传编号时，可以准备": {
+      "en": "When assigning IDs to a batch of threads, you can prepare"
+    },
+    "，在循环的第": {
+      "en": ", in iteration"
+    },
+    "轮写好": {
+      "en": "of the loop, write"
+    },
+    "，再把": {
+      "en": ", then pass"
+    },
+    "交给第": {
+      "en": "to thread"
+    },
+    "个线程，等所有线程结束后再离开数组所在作用域。与传": {
+      "en": ", and leave the array's scope only after all threads have finished. The difference from passing"
+    },
+    "的区别在于": {
+      "en": "is that"
+    },
+    "。课件还给出了每次": {
+      "en": ". The courseware also shows how to use"
+    },
+    "一份参数，以及在本课 Linux 环境下经": {
+      "en": "to allocate one set of parameters each time, and how, in this lesson's Linux environment, to pass a single small integer through"
+    },
+    "传单个小整数的写法。按值传时将": {
+      "en": ". When passing by value, convert"
+    },
+    "转为": {
+      "en": "to"
+    },
+    "，接收时用": {
+      "en": ", and on reception use"
+    },
+    "取回，不能解引用这个值。": {
+      "en": "to retrieve it; do not dereference this value."
+    },
+    "设共享计数器": {
+      "en": "Suppose the shared counter"
+    },
+    "初值为": {
+      "en": "has an initial value of"
+    },
+    "表示线程": {
+      "en": "represents thread"
+    },
+    "从内存读入自己的寄存器，": {
+      "en": "reading from memory into its own register,"
+    },
+    "把寄存器加一，": {
+      "en": "increments the register,"
+    },
+    "把结果存回内存。": {
+      "en": "stores the result back in memory."
+    },
+    "线程 1 最后用的仍是它先前读出的": {
+      "en": "Thread 1 ultimately still used its previously read value"
+    },
+    "，最终得到": {
+      "en": ", and the final result is"
+    },
+    "在课件给定的机器指令模型中，可以枚举这些交错。回到 C 语言，两个线程访问同一内存位置，至少一次写入、至少一次为非原子访问，且两次访问之间没有同步建立的先后关系，就会发生": {
+      "en": "In the machine-instruction model given in the courseware, these interleavings can be enumerated. Returning to C, if two threads access the same memory location, at least one access is a write, at least one is non-atomic, and synchronization establishes no ordering between the two accesses, a"
+    },
+    "不能把读、改、写合成一次原子操作。": {
+      "en": "does not combine the read, modify, and write into a single atomic operation."
+    },
+    "表示线程 1 刚读完共享变量，线程 2 已在自己的寄存器里完成加一，两者都还没有写回。一条从左下到右上的路径代表一种调度。画图时先固定横轴为线程 1，纵轴为线程 2。": {
+      "en": "indicates that thread 1 has just read the shared variable and thread 2 has completed the increment in its own register, with neither having written back. A path from the bottom left to the top right represents a possible schedule. When drawing the diagram, fix the horizontal axis for thread 1 and the vertical axis for thread 2 first."
+    },
+    "两个轴都按程序顺序标上": {
+      "en": "Both axes are labeled in program order with"
+    },
+    "分别代表进入和离开计数循环的其余指令。向右一步表示线程 1 执行下一条，向上一步表示线程 2 执行下一条。": {
+      "en": "respectively represent the remaining instructions for entering and exiting the counting loop. A step to the right indicates that thread 1 executes the next instruction, and a step upward indicates that thread 2 executes the next instruction."
+    },
+    "而言，从读入旧值到存回新值的整段操作需要保护，这段代码叫": {
+      "en": ", the entire operation from reading the old value to writing back the new value needs protection; this code is called a"
+    },
+    "临界区": {
+      "en": "critical section"
+    },
+    "两段范围交叉形成": {
+      "en": "The intersection of the two ranges forms an"
+    },
+    "不安全区": {
+      "en": "unsafe region"
+    },
+    "。例如先右移到": {
+      "en": ". For example, first move right to"
+    },
+    "，两个线程就都拿到了同一个旧值。让其中一个先完成": {
+      "en": ", both threads get the same old value. Let one thread complete"
+    },
+    "、另一个再执行": {
+      "en": ", and then let the other execute"
+    },
+    "，两次自增都能生效。若路径已经进入中间四格，后来即使走出了该区域，也可能已经丢失更新。因此判断结果时要看整条路径。表中横线表示仍需结合先前的路径判断。": {
+      "en": ", and both increments will take effect. If a path has entered the four middle squares, an update may already have been lost even if the path later leaves that region. Therefore, the entire path must be considered when determining the result. A horizontal line in the table indicates that the result still depends on the preceding path."
+    },
+    "互斥": {
+      "en": "Mutual exclusion"
+    },
+    "是对这些接口的封装。": {
+      "en": "are wrappers for these interfaces."
+    },
+    "。所有访问者要约定用同一把锁，成功加锁的线程负责解锁。": {
+      "en": ". All accessing threads must agree to use the same lock, and the thread that successfully acquires the lock is responsible for releasing it."
+    },
+    "把并发服务器改成线程池时，主线程负责": {
+      "en": "When converting a concurrent server into a thread pool, the main thread is responsible for"
+    },
+    "，把新的": {
+      "en": ", placing the new"
+    },
+    "放入队列。固定数目的工作线程从队列取走一个 fd，处理并关闭它。主线程是": {
+      "en": "into the queue. A fixed number of worker threads take an fd from the queue, process it, and close it. The main thread is"
+    },
+    "消费者": {
+      "en": "consumers"
+    },
+    "现在能不能操作队列": {
+      "en": "Whether the queue can be operated on now"
+    },
+    "只有一个槽位时": {
+      "en": "When there is only one slot"
+    },
+    "表示还没有数据。生产者执行": {
+      "en": "indicates that there is no data yet. The producer executes"
+    },
+    "，消费者执行": {
+      "en": ", and the consumer executes"
+    },
+    "所代表的条件": {
+      "en": "Condition represented"
+    },
+    "是否可以独占队列，修改下标和对应槽位": {
+      "en": "Whether a thread can exclusively access the queue and modify its index and corresponding slot"
+    },
+    "课件约定": {
+      "en": "The courseware stipulates that"
+    },
+    "指向上一次插入的位置，初始都为": {
+      "en": "points to the last inserted position, with both initially"
+    },
+    "，依次放入 A、B、C，写入下标为": {
+      "en": ", insert A, B, and C in sequence, at write indices"
+    },
+    "，但队列已满。取出 A 后": {
+      "en": ", but the queue is full. After removing A,"
+    },
+    "，下次可在槽位": {
+      "en": ", next time you can use slot"
+    },
+    "写入 D。": {
+      "en": "to write D."
+    },
+    "仅凭两个下标相等无法区分满和空。": {
+      "en": "Equal indices alone cannot distinguish a full queue from an empty one."
+    },
+    "先等资源，再锁队列。": {
+      "en": "Wait for resources before locking the queue."
+    },
+    "假如队列已经满了，生产者先拿": {
+      "en": "If the queue is already full, the producer first acquires"
+    },
+    "再等": {
+      "en": ", then wait for"
+    },
+    "，消费者就拿不到": {
+      "en": ", so the consumer cannot acquire"
+    },
+    "去取走元素，双方都会卡住。消费者取到 fd 后应先释放队列锁，再去执行可能耗时的": {
+      "en": "to remove an element, leaving both sides stuck. After acquiring an fd, the consumer should release the queue lock before performing the potentially time-consuming"
+    },
+    "教材 §12.5、§12.7。上一讲用一把锁保护计数器，因为每次自增都会修改它。换成多人查询的缓存，两个查询可以同时读，淘汰缓存项时却必须独占。先看怎样安排读写顺序，再检查线程是否可能无限等待，以及调用的库函数有没有隐藏的共享状态。": {
+      "en": "Textbook §12.5 and §12.7. In the previous lecture, a single lock protected a counter because every increment modifies it. Now consider a cache with multiple concurrent queries: two queries can read it simultaneously, but evicting a cache entry requires exclusive access. First consider how to order reads and writes, then check whether threads can wait indefinitely and whether any library functions called have hidden shared state."
+    },
+    "写者": {
+      "en": "Writer"
+    },
+    "已经在访问的线程": {
+      "en": "Threads already accessing the object"
+    },
+    "新写者": {
+      "en": "New writer"
+    },
+    "初值均为": {
+      "en": "both have an initial value of"
+    },
+    "保护计数和首尾判断，": {
+      "en": "protects the count and the first/last-reader checks,"
+    },
+    "保护共享对象本身。": {
+      "en": "protects the shared object itself."
+    },
+    "把同时读的人作为一个整体，第一位负责取得访问权，最后一位负责归还。": {
+      "en": "Concurrent readers are treated as a group: the first acquires access, and the last releases it."
+    },
+    "代表实际读写操作。按": {
+      "en": "represent the actual read and write operations. Follow"
+    },
+    "的到达顺序走一遍，假设": {
+      "en": "in arrival order, assuming"
+    },
+    "读得足够久。": {
+      "en": "reads for a sufficiently long time."
+    },
+    "，此时没有许可，只能等。": {
+      "en": "; no permit is available, so it must wait."
+    },
+    "。计数从": {
+      "en": ". The count changes from"
+    },
+    "比已经等待的": {
+      "en": "starts accessing earlier than the already waiting"
+    },
+    "更早开始访问。": {
+      "en": "does."
+    },
+    "先走，计数从": {
+      "en": "leaves first, and the count changes from"
+    },
+    "才能写。": {
+      "en": "can write."
+    },
+    "拿着": {
+      "en": "hold"
+    },
+    "真正的读取放在两段": {
+      "en": "The actual read is placed between the two"
+    },
+    "临界区之间，读者才能同时读。第一位和最后一位读者可能是两个不同线程，所以这里的": {
+      "en": "critical sections, allowing readers to read concurrently. The first and last readers may be different threads, so the"
+    },
+    "用允许跨线程交还许可的信号量。直接换成要求持有者解锁的普通互斥锁会出问题。": {
+      "en": "uses a semaphore that allows permits to be released by a different thread. Replacing it directly with an ordinary mutex that must be unlocked by its holder would cause problems."
+    },
+    "可能长期不归零，写者就一直拿不到": {
+      "en": "may fail to return to zero for a long time, leaving the writer unable to acquire"
+    },
+    "初值和用途": {
+      "en": "Initial values and purposes"
+    },
+    "按课件的写者优先算法，下面每格里的动作从左向右执行。": {
+      "en": "According to the courseware's writer-preference algorithm, the actions in each cell below are executed from left to right."
+    },
+    "省略了 C 代码中的取地址符。": {
+      "en": "omit the address-of operator used in the C code."
+    },
+    "，写共享对象，": {
+      "en": ", write to the shared object,"
+    },
+    "依次到达的情形。": {
+      "en": "arriving in sequence."
+    },
+    "先取得": {
+      "en": "first acquires"
+    },
+    "，等": {
+      "en": ", and waits for"
+    },
+    "读完。": {
+      "en": "to finish reading."
+    },
+    "不用再申请": {
+      "en": "does not need to reacquire"
+    },
+    "，所以可以归还": {
+      "en": ", so it can release"
+    },
+    "继续由写者这一组占用，直到最后一位写者退出。连续到来的写者也可能让读者饥饿。": {
+      "en": "continues to be held by the writer group until the last writer exits. A continuous stream of writers can also starve readers."
+    },
+    "信号量，轮到谁就唤醒谁。": {
+      "en": "semaphore, waking each thread when its turn comes."
+    },
+    "在它读完前依次到达。每个请求都已经执行到可以进入或必须等待的位置。": {
+      "en": "arrive in sequence before it finishes reading. Each request has already reached the point where it can either enter or must wait."
+    },
+    "可加入": {
+      "en": "can join"
+    },
+    "两名已登记的写者都完成后才放行": {
+      "en": "Both registered writers must finish before"
+    },
+    "。两名写者之间的顺序还取决于谁先取得访问权": {
+      "en": "can proceed. The order between the two writers still depends on which acquires access first."
+    },
+    "完成后依次是": {
+      "en": ", followed in order by"
+    },
+    "，后来登记的写者也不能越过前面排队的读者": {
+      "en": ", and writers who register later cannot overtake readers already queued ahead of them"
+    },
+    "指程序的正确性依赖执行先后。第 25 讲的两个线程同时自增属于其中一种。即使每次单独访问都加锁，若线程先检查“队列非空”，解锁后再回来取元素，中间仍可能被别人取空。因此要把需要一起成立的检查与操作放在同一保护范围内。": {
+      "en": "means that a program's correctness depends on the order of execution. The two threads incrementing simultaneously in Lecture 25 are one such case. Even if each access is locked separately, another thread may empty the queue after a thread checks that it is nonempty and unlocks but before it returns to remove an element. Therefore, checks and operations that must hold as a unit need to be placed within the same protected scope."
+    },
+    "。线程 0 按": {
+      "en": ". Thread 0 acquires them in the order"
+    },
+    "获取，线程 1 按": {
+      "en": ", while thread 1 acquires them in the order"
+    },
+    "取得": {
+      "en": "Acquire"
+    },
+    "操作挡住。若某线程一开始就拿到两把锁，它可以顺利结束，所以程序偶尔跑通也不能排除死锁。": {
+      "en": "operation. If a thread acquires both locks at the outset, it can finish successfully, so occasional successful runs do not rule out deadlock."
+    },
+    "让所有需要两把锁的线程都先取": {
+      "en": "Have every thread that needs both locks acquire"
+    },
+    "，等不到": {
+      "en": ", and threads that cannot acquire"
+    },
+    "的线程就不会先占着": {
+      "en": "do not first hold"
+    },
+    "读同步代码时，可以先给每个信号量写出初值和用途，再顺着每个线程依次标记已经持有的资源。碰到无法完成的": {
+      "en": "When reading synchronization code, first write down each semaphore's initial value and purpose, then follow each thread and mark the resources it already holds. When encountering an"
+    },
+    "，以及它在到达": {
+      "en": ", and what it still needs before reaching"
+    },
+    "之前还需要什么。如果所有可能的释放者都在互相等，便找到了死锁路径。": {
+      "en": ". If all possible releasing threads are waiting for one another, a deadlock path has been found."
+    },
+    "指多个线程同时调用时，函数仍按约定工作。读函数代码时，除了参数和局部变量，还要看它调用的函数以及返回指针所指的存储。": {
+      "en": "means that a function still works as specified when multiple threads call it concurrently. When reading function code, besides parameters and local variables, examine the functions it calls and the storage referenced by returned pointers."
+    },
+    "，每个线程都在进入临界区前执行": {
+      "en": ", and before entering the critical section, each thread executes"
+    },
+    "，退出后执行": {
+      "en": ", and executes after exiting"
+    },
+    "，同一时刻就只有一个线程能进入。线程 1 把": {
+      "en": ", so only one thread can enter at a time. Thread 1 reduces"
+    },
+    "减到": {
+      "en": "to"
+    },
+    "。某个线程已领许可、尚未发布结果时，两者之和可以暂时小于": {
+      "en": ". When a thread has acquired a permit but has not yet published its result, the sum of the two can temporarily be less than"
+    },
+    "记录登记的读者数，初值为": {
+      "en": "to record the number of registered readers, with an initial value of"
+    },
+    "，归还": {
+      "en": ", and releases"
+    },
+    "，控制": {
+      "en": ", controlling"
+    },
+    "再看": {
+      "en": "Next, consider"
+    },
+    "申请写锁，": {
+      "en": "acquire a write lock,"
+    },
+    "只在函数调用期间加锁，解锁后再复制仍可能太晚": {
+      "en": "Locking only during the function call, then copying after unlocking, may still be too late"
+    },
+    "。从取得指针到完成复制都要受保护。结果内还有指针时，还要考虑它们指向的内容是否也需复制。": {
+      "en": ". The entire interval from obtaining the pointer to completing the copy must be protected. When the result contains pointers, you also need to consider whether the data they point to needs to be copied."
+    },
+    "标志，把": {
+      "en": "flag, leaving"
+    },
+    "等工作留给正常执行流。": {
+      "en": "and other work to the normal execution flow."
+    },
+    "反选": {
+      "en": "Invert the selection"
+    },
+    "，第一位表示普通文件，后三组依次属于所有者、同组用户、其他用户。每组内读、写、执行的权值是": {
+      "en": ", the first character indicates a regular file, and the next three groups belong to the owner, users in the same group, and other users, respectively. Within each group, the weights for read, write, and execute are"
+    },
+    "在原权限基础上添加执行权限，受省略用户类别时的": {
+      "en": "adds execute permission to the original permissions, subject to the"
+    },
+    "规则影响。目录的执行权限表示可穿过目录访问里面的路径。": {
+      "en": "rules when the user class is omitted. Execute permission for a directory allows traversal through it to access paths inside."
+    },
+    "表示保留时间和权限等属性。": {
+      "en": "preserves attributes such as timestamps and permissions."
+    },
+    "展开宏和头文件的预处理结果": {
+      "en": "Preprocessed output with macros and header files expanded"
+    },
+    "也会停在目标文件这一步": {
+      "en": "also stops at the object file step"
+    },
+    "查看 ELF 动态依赖中的": {
+      "en": "View the"
+    },
+    "项，主要反映直接依赖": {
+      "en": "entries in ELF dynamic dependencies, mainly reflecting direct dependencies"
+    },
+    "这里用": {
+      "en": "Here,"
+    },
+    "匹配同一段文件名。例如要生成": {
+      "en": "matches the same portion of the filename. For example, to generate"
+    },
+    "代表当前目标，": {
+      "en": "represents the current target,"
+    },
+    "通常选择第一个合格的普通目标。它沿依赖关系向下检查，依赖准备好后再决定是否重建目标。如果只修改": {
+      "en": "usually selects the first eligible ordinary target. It checks down the dependency chain and decides whether to rebuild the target after the dependencies are ready. If only"
+    },
+    "，则重编": {
+      "en": "is modified, recompile"
+    },
+    "实验把整数视为": {
+      "en": "The experiment treats integers as"
+    },
+    "位补码，带符号右移采用算术右移。下面的代码按 Data Lab 的位级模型理解。计算某个表达式时，先判定它需要产生的是": {
+      "en": "-bit two's complement, and signed right shifts use arithmetic right shifts. The following code should be understood according to Data Lab's bit-level model. When evaluating an expression, first determine whether it needs to produce"
+    },
+    "整数题限制可用常量、运算符和运算次数，各题以": {
+      "en": "Integer problems restrict the available constants, operators, and number of operations; each problem follows"
+    },
+    "为准。浮点题可以用条件和循环，处理的仍是": {
+      "en": ". Floating-point problems may use conditionals and loops, but still manipulate"
+    },
+    "里的编码。": {
+      "en": "the encoding within."
+    },
+    "核对写法与操作次数，": {
+      "en": "checks the syntax and operation count,"
+    },
+    "对照输出。表达式能算对和它符合题目的编码限制是两件事。": {
+      "en": "checks the output. Computing the expression correctly and complying with the problem's coding restrictions are two different things."
+    },
+    "。取负时先取反再加一，最低的": {
+      "en": ". To negate a value, first invert it and then add one; the lowest"
+    },
+    "位，更高位全部反转。只看低八位，": {
+      "en": "bit, and all higher bits are inverted. Considering only the low eight bits,"
+    },
+    "。这也解释了为什么输入全零时，": {
+      "en": ". This also explains why, when the input is all zeros,"
+    },
+    "阶码原来大于": {
+      "en": "When the original exponent is greater than"
+    },
+    "且小于": {
+      "en": "and less than"
+    },
+    "时，减半只需阶码减一。最容易错的是原阶码等于": {
+      "en": ", halving only requires subtracting one from the exponent. The most error-prone case is when the original exponent equals"
+    },
+    "把有效数字看成": {
+      "en": "Treat the significand as"
+    },
+    "位整数": {
+      "en": "-bit integer"
+    },
+    "。右移一位后，隐含位的贡献变成": {
+      "en": ". After shifting right by one bit, the hidden bit's contribution becomes"
+    },
+    "时不用舍入。为": {
+      "en": ", no rounding is needed. When it is"
+    },
+    "时正好在中点，只有保留部分的最低位也为": {
+      "en": ", the value is exactly at the midpoint; round up to even only if the least significant bit of the retained part is also"
+    },
+    "才向上取偶，所以检查": {
+      "en": ", so check"
+    },
+    "时直接对小数域右移并舍入。阶码全一时保留原位模式。重新组装时，符号左移": {
+      "en": ", directly right-shift the fraction field and round. When the exponent is all ones, preserve the original bit pattern. During reassembly, shift the sign left by"
+    },
+    "位，阶码左移": {
+      "en": "bits, and shift the exponent left by"
+    },
+    "。原字节再异或一次": {
+      "en": ". XOR each original byte again with"
+    },
+    "，便有": {
+      "en": ", yielding"
+    },
+    "。因此可以先把第": {
+      "en": ". Therefore, first right-shift the bytes at positions"
+    },
+    "个字节分别右移": {
+      "en": "by"
+    },
+    "位，异或并取低八位，再把差异掩码分别移回去异或。若两个下标相等，差异为零，原数保持不变。": {
+      "en": "bits, respectively, XOR them, and take the low eight bits; then shift the difference masks back into position and XOR them with the results. If the two indices are equal, the difference is zero, and the original value remains unchanged."
+    },
+    "异或还可以统计奇偶性。": {
+      "en": "XOR can also compute parity."
+    },
+    "把原来的第": {
+      "en": "pairs the original"
+    },
+    "位和第": {
+      "en": "th bit with the"
+    },
+    "位配成一对。再按": {
+      "en": "th bit. Then fold according to"
+    },
+    "折叠，最低位就包含全部": {
+      "en": ", and the least significant bit contains the XOR of all"
+    },
+    "位的异或。因为": {
+      "en": " bits. Because"
+    },
+    "是偶数，零的个数与一的个数奇偶性相同。": {
+      "en": " is even, so the numbers of zeros and ones have the same parity."
+    },
+    "需要具体数量，就要分组": {
+      "en": "requires an exact count, group the bits and "
+    },
+    "相加": {
+      "en": "add them"
+    },
+    "，仅做异或会丢掉成对出现的两个": {
+      "en": "; XOR alone loses pairs of"
+    },
+    "观察对象": {
+      "en": "What to Inspect"
+    },
+    "分别在函数或指令地址暂停。软件断点通常用": {
+      "en": "Pause at a function or instruction address, respectively. Software breakpoints usually use"
+    },
+    "触发陷阱，继续时仍会执行原指令": {
+      "en": "to trigger a trap; the original instruction is still executed when execution resumes"
+    },
+    "看常用寄存器、以十六进制看寄存器值、按有符号": {
+      "en": "Inspect commonly used registers, view register values in hexadecimal, and interpret the lower half as a signed"
+    },
+    "位解释低半部分": {
+      "en": "-bit value"
+    },
+    "中": {
+      "en": "format:"
+    },
+    "给内存位置起变量名。若": {
+      "en": "Give memory locations variable names. If"
+    },
+    "数组，": {
+      "en": "array,"
+    },
+    "就是": {
+      "en": "is"
+    },
+    "只算表达式，": {
+      "en": "only evaluates the expression,"
+    },
+    "才去读相应内存。": {
+      "en": "actually reads the corresponding memory."
+    },
+    "，再加表基址并间接跳转，表项就是带符号的四字节相对位移。读出小端整数、符号扩展、加回表基址，再从落点沿实际路径计算。": {
+      "en": ", followed by adding the table base address and an indirect jump; the table entries are signed four-byte relative offsets. Read the little-endian integer, sign-extend it, add the table base address, and then follow the actual path from the landing point."
+    },
+    "在 x86-64 中，栈向低地址增长。把某个函数刚入口时的栈指针记为": {
+      "en": "In x86-64, the stack grows toward lower addresses. Let the stack pointer on entry to a function be"
+    },
+    "，按顺序记录每步的变化。以下假设没有其他保存寄存器的操作。": {
+      "en": ", and record each change in order. The following assumes no other register-saving operations."
+    },
+    "再调用子函数，刚进入子函数": {
+      "en": "Then call a subroutine; on entry to the subroutine"
+    },
+    "子函数的": {
+      "en": "The callee's"
+    },
+    "已经取走刚才的返回地址": {
+      "en": "has already removed the return address"
+    },
+    "撤销局部空间": {
+      "en": "Deallocate the local space"
+    },
+    "字节对齐，进入被调函数时因压入返回地址通常余": {
+      "en": "-byte aligned; on entry to the callee, pushing the return address usually leaves a remainder of"
+    },
+    "同一串数字的三种表示": {
+      "en": "Three Representations of the Same Sequence of Digits"
+    },
+    "将十六进制文本转换为原始字节。文本中的两个字符和它们表示的一个字节占用的空间不同。整数按小端存储时低字节在前，字符数组仍按书写顺序存放。": {
+      "en": "Convert hexadecimal text to raw bytes. The two characters in the text and the one byte they represent occupy different amounts of space. When integers are stored in little-endian order, the low byte comes first; character arrays are still stored in written order."
+    },
+    "时第一个参数是数值，常看": {
+      "en": ", the first argument is a numeric value, so usually inspect"
+    },
+    "。调用": {
+      "en": ". When calling"
+    },
+    "时第一个参数是地址，要看完整的": {
+      "en": ", the first argument is an address, so inspect the full"
+    },
+    "以及它指向的内容。八个可见字符组成的 C 字符串至少需要九个字节，若": {
+      "en": "and the data it points to. A C string with eight visible characters requires at least nine bytes; if"
+    },
+    "的上限为": {
+      "en": "has an upper limit of"
+    },
+    "用于观察越界写对调用现场的影响，": {
+      "en": "used to observe the effects of out-of-bounds writes on the call state,"
+    },
+    "程序若把局部数组的指针返回给调用者，函数返回后该数组的生命周期已经结束。即使地址中的旧字节暂时还在，后续函数调用也可能复用这片栈空间。": {
+      "en": "If the program returns a pointer to a local array to the caller, the array's lifetime ends when the function returns. Even if the old bytes at that address remain temporarily, subsequent function calls may reuse that stack space."
+    },
+    "先写出一条指令对寄存器、内存、条件码和 PC 的影响，再决定每个阶段要读写什么。最后把相邻两条指令放到同一张周期表中，才看得出能不能转发，需不需要暂停。": {
+      "en": "First, write down the instruction's effects on registers, memory, condition codes, and the PC, then decide what each stage must read and write. Finally, place two adjacent instructions in the same cycle table to determine whether forwarding is possible and whether a stall is needed."
+    },
+    "执行前": {
+      "en": "has not yet executed;"
+    },
+    "。A 端直接取立即数": {
+      "en": ". The A input directly takes the immediate value"
+    },
+    "，B 端经": {
+      "en": ", while the B input uses"
+    },
+    "读出": {
+      "en": "to read"
+    },
+    "。ALU 按": {
+      "en": ". The ALU applies"
+    },
+    "同时覆盖 OPQ、IOPQ。": {
+      "en": "both cover OPQ and IOPQ."
+    },
+    "遗漏": {
+      "en": "Omitting"
+    },
+    "会让取指逻辑低估指令长度，下一次取指可能落在当前指令内部；只写回结果而不更新 CC，则会让紧接着的条件跳转出错。": {
+      "en": "causes the instruction fetch logic to underestimate the instruction length, so the next fetch may land inside the current instruction; writing back only the result without updating the CC causes the immediately following conditional jump to take the wrong path."
+    },
+    "把顺序地址并入": {
+      "en": "merges the sequential address into"
+    },
+    "，恢复项也应取": {
+      "en": ", and the restored value should also come from"
+    },
+    "条指令从内存加载到": {
+      "en": "th instruction loads from memory into"
+    },
+    "条把": {
+      "en": "th instruction writes"
+    },
+    "写入另一个地址。标准五级 PIPE 在译码时要为后一条指令备好待写数据。加载指令还在 E 时，算出来的只有地址，数据要等到 M 才能转发。": {
+      "en": "to another address. In a standard five-stage PIPE, the decode stage must prepare the store data for the later instruction. While the load instruction is still in E, only the address has been computed; the data cannot be forwarded until M."
+    },
+    "加载在 E，使用者在 D 等待": {
+      "en": "The load is in E; the consumer waits in D"
+    },
+    "加载在 M，E 为空，D 收到转发值": {
+      "en": "The load is in M, E is empty, and D receives the forwarded value"
+    },
+    "使用者进入 E": {
+      "en": "The consumer enters E"
+    },
+    "加载在 M，独立指令在 E，使用者在 D 收到转发值": {
+      "en": "The load is in M, the independent instruction is in E, and the consumer in D receives the forwarded value"
+    },
+    "小班课示例用十二路展开，自己的": {
+      "en": "The recitation example uses 12-way unrolling; my"
+    },
+    "用八路展开，两者都要单独处理不足一组的尾部。比如长度为": {
+      "en": "uses eight-way unrolling; both handle tails shorter than a full group separately. For example, if the length is"
+    },
+    "，八路主循环处理": {
+      "en": ", the eight-way main loop processes"
+    },
+    "项按": {
+      "en": "elements are handled by"
+    },
+    "指针前进的单位是字节，长度减掉的单位是元素。": {
+      "en": "The pointer advances in bytes, while the length is decremented in elements."
+    },
+    "每个长度的 CPE 都占同样权重。若先加总周期再除以总元素数，较长数组会得到更大权重。架构成本 AC 用同一周期内最长的组合依赖链衡量。": {
+      "en": "CPE at each length carries equal weight. If you first sum the cycles and then divide by the total number of elements, longer arrays receive greater weight. The architecture cost AC is measured by the longest combinational dependency chain within the same cycle."
+    },
+    "若平均 CPE 从": {
+      "en": "If the average CPE changes from"
+    },
+    "，而 AC 从": {
+      "en": ", while AC drops from"
+    },
+    "降到": {
+      "en": "to"
+    },
+    "，则综合指标从": {
+      "en": ", the combined metric drops from"
+    },
+    "，改动就有收益。本版 Part C 的满分线是": {
+      "en": ", the change is beneficial. The full-credit threshold for this version of Part C is"
+    },
+    "等命令行选项。": {
+      "en": "and other command-line options."
+    },
+    "，有两组，每组两行，每块": {
+      "en": ", there are two sets, each with two lines, and each block is"
+    },
+    "轨迹": {
+      "en": "Trace"
+    },
+    "操作后的组内次序": {
+      "en": "Order within the set after the operation"
+    },
+    "miss，淘汰块": {
+      "en": "miss, evict block"
+    },
+    "次 hit、": {
+      "en": "hits,"
+    },
+    "次 miss、": {
+      "en": "misses,"
+    },
+    "次 eviction。最后一次缺失同时伴随淘汰。": {
+      "en": "evictions. The last miss also causes an eviction."
+    },
+    "的两次访问之间没有插入其他操作，所以第二次一定命中。该模拟器统计淘汰次数，若另有题目要求统计写回次数，还要看": {
+      "en": "No other operations occur between the two accesses, so the second must hit. This simulator counts evictions; if the assignment also requires write-backs to be counted, you must also check"
+    },
+    "为例，处理相邻两行时，": {
+      "en": "For example, when processing two adjacent rows,"
+    },
+    "只差一个整数，通常能共用一条缓存行。但朴素代码必须先走完很多别的": {
+      "en": "differ by only one integer and can usually share a cache line. However, naive code must first go through many other"
+    },
+    "才回来。分块缩短了再次访问同一行的间隔。若相隔四行的两块仍映射到同一组，就要进一步调整象限的读写顺序。": {
+      "en": "before coming back. Blocking shortens the interval before the same line is accessed again. If two blocks four rows apart still map to the same set, the quadrant read/write order must be adjusted further."
+    },
+    "，Shell 会创建孩子、登记后台作业，然后继续读命令。执行": {
+      "en": ", the Shell will create a child, register a background job, and then continue reading commands. Execute"
+    },
+    "拆出程序名、参数、重定向和后台标记。": {
+      "en": "parses out the program name, arguments, redirections, and background flag."
+    },
+    "先判断是不是内建命令。": {
+      "en": "first checks whether it is a built-in command."
+    },
+    "要读写当前 Shell 的状态，由 Shell 自己处理。外部程序通过": {
+      "en": "must read and modify the current Shell state, so the Shell handles them itself. External programs use"
+    },
+    "启动。本版不搜索": {
+      "en": "to start. This version does not search"
+    },
+    "，要给可用的绝对或相对路径。支持同时用": {
+      "en": ", so a valid absolute or relative path must be provided. Simultaneous use of"
+    },
+    "，没有实现一般管道。": {
+      "en": ", but general pipelines are not implemented."
+    },
+    "由谁分配": {
+      "en": "Who allocates it"
+    },
+    "，要先查表换成 PID": {
+      "en": ", so the table must first be consulted to convert it to a PID"
+    },
+    "内核按进程组规则维护": {
+      "en": "The kernel maintains it according to process-group rules"
+    },
+    "本实验让组长的 PID 等于 PGID，向负的组号发信号可以通知整个作业": {
+      "en": "In this lab, the group leader's PID equals the PGID, and sending a signal to the negative PGID signals the entire job"
+    },
+    "父进程登记作业。": {
+      "en": "The parent registers the job."
+    },
+    "，缩小父子调度顺序带来的时间窗口。后台作业登记为 BG，前台作业登记为 FG。前台等待期间，只有临时放开信号，处理函数才有机会更新状态。": {
+      "en": ", reducing the race window caused by parent-child scheduling order. Background jobs are registered as BG, and foreground jobs as FG. During a foreground wait, the handler can update state only when signals are temporarily unblocked."
+    },
+    "恢复原来的掩码。": {
+      "en": "Restore the original mask."
+    },
+    "保存并恢复的是进入临界区之前的状态，不能顺带解除调用者原来就设置的屏蔽。": {
+      "en": "The state saved and restored is the state from before entering the critical section; signals already blocked by the caller must not be unblocked as a side effect."
+    },
+    "收到 Ctrl-C 对应的": {
+      "en": "receives the signal associated with Ctrl-C"
+    },
+    "或 Ctrl-Z 对应的": {
+      "en": "or the signal associated with Ctrl-Z"
+    },
+    "后，先查前台作业，再用": {
+      "en": "; afterward, it first looks up the foreground job and then uses"
+    },
+    "转发给它的进程组。普通支持作业控制的交互式 Shell 通常还会用": {
+      "en": "to forward the signal to its process group. A typical interactive Shell with job control also usually uses"
+    },
+    "切换终端前台进程组，键盘信号可由终端驱动直接发给该组。": {
+      "en": "to switch the terminal's foreground process group; the terminal driver can then send keyboard signals directly to that group."
+    },
+    "报告停止": {
+      "en": "Reports that the child stopped"
+    },
+    "可能抢在": {
+      "en": "may be handled before"
+    },
+    "孩子建立新进程组。": {
+      "en": "The child creates a new process group."
+    },
+    "本版分别给进程、进程组发送": {
+      "en": "In this version, it is sent separately to the process and the process group"
+    },
+    "正常退出或被信号终止": {
+      "en": "Exits normally or is terminated by a signal"
+    },
+    "父进程回收": {
+      "en": "The parent reaps the child"
+    },
+    "让后续命令不受通常的挂断动作影响，本版在子进程执行": {
+      "en": "allows subsequent commands to ignore the usual hangup action; in this version, the child executes"
+    },
+    "决定 Shell 是否等待，可以独立于": {
+      "en": "determines whether the Shell waits and can be used independently of"
+    },
+    "使用。": {
+      "en": "use."
+    },
+    "普通信号可能合并。三个孩子先后退出，父进程可能只收到一次": {
+      "en": "Standard signals may be coalesced. If three children exit in succession, the parent may receive only one"
+    },
+    "，但仍有三份退出状态。处理函数循环调用": {
+      "en": ", but three exit statuses remain. The handler repeatedly calls"
+    },
+    "。没有可等待的孩子时返回": {
+      "en": ". When no children can be waited for, it returns"
+    },
+    "可用": {
+      "en": "can be used"
+    },
+    "被信号终止": {
+      "en": "terminated by a signal"
+    },
+    "题目使用": {
+      "en": "When the assignment uses"
+    },
+    "时可收到，不能把已经设成 FG 的作业覆盖成 BG": {
+      "en": ", it can be received; do not change a job already marked FG to BG"
+    },
+    "命令中主动更新状态，等待选项没有加": {
+      "en": "actively updates state in the command; the wait options do not include"
+    },
+    "。看到试卷提供另一版处理函数，要以它实际传给": {
+      "en": ". If the exam provides another version of the handler, use the options it actually passes to"
+    },
+    "的选项为准。": {
+      "en": "as authoritative."
+    },
+    "若先检查作业仍在前台，再单独调用": {
+      "en": "If you check that the job is still in the foreground and then separately call"
+    },
+    "检查时保持屏蔽，放开信号和睡眠原子完成": {
+      "en": "Keep signals blocked during the check, then atomically unblock them and sleep"
+    },
+    "是之前保存的掩码，允许递送": {
+      "en": "is the previously saved mask, allowing delivery of"
+    },
+    "临时换上它并睡眠。处理函数返回后，原来的保护自动恢复，程序重新查表。唤醒也可能来自后台作业，因此必须用循环。若处理函数已经负责回收，等待函数只检查状态，避免两处争抢同一个孩子。": {
+      "en": "temporarily installs it and sleeps. After the handler returns, the original protection is automatically restored, and the program rechecks the table. Wake-ups may also come from background jobs, so a loop is required. If the handler already reaps children, the wait function only checks status to avoid both locations competing for the same child."
+    },
+    "。输出可用": {
+      "en": ". For output, use"
+    },
+    "等可能访问正被打断的库状态，不适合在这里调用。": {
+      "en": "and similar functions may access library state in an interrupted context, so they should not be called here."
+    },
+    "替换标准输入，再打开输出文件并用": {
+      "en": "to replace standard input, then open the output file and use"
+    },
+    "输出文件用": {
+      "en": "The output file is opened with"
+    },
+    "打开，新建时若请求": {
+      "en": "open. When creating a new file, if the request includes"
+    },
+    "，实际得到": {
+      "en": ", the actual result is"
+    },
+    "在父进程中执行，本版把打开的输出 fd 传给": {
+      "en": "executes in the parent process; this version passes the opened output fd to"
+    },
+    "的是想放多少字节数据。分配器还要知道这块空间有多大、现在是否有人用、释放后能否和邻居合并。实验的目标是在满足对齐、互不重叠和内容保留的前提下，减少浪费和查找时间。": {
+      "en": "specifies how many bytes of data the user wants to store. The allocator also needs to know how large the block is, whether it is currently in use, and whether it can be coalesced with its neighbors after being freed. The goal of the lab is to reduce waste and search time while ensuring alignment, non-overlap, and content preservation."
+    },
+    "每轮测试重新初始化堆起点、链表头和位图，成功返回": {
+      "en": "For each test, reinitialize the heap start, list head, and bitmap; on success, return"
+    },
+    "，失败返回": {
+      "en": ", and on failure return"
+    },
+    "返回至少能放": {
+      "en": "Return the starting address of a payload that can hold at least"
+    },
+    "字节的有效载荷首地址，本 Lab 要求": {
+      "en": "bytes; this lab requires"
+    },
+    "直接返回。释放后原指针和它的别名都不能再访问旧对象": {
+      "en": "returns immediately. After freeing, neither the original pointer nor its aliases may be used to access the old object"
+    },
+    "字节并清零。先检查乘积会不会溢出，否则可能分到过小的空间": {
+      "en": "bytes and zero them. First check whether the multiplication overflows; otherwise, the allocated space may be too small"
+    },
+    "时等价于": {
+      "en": " makes this equivalent to"
+    },
+    "。按本实验规定，非空指针配": {
+      "en": ". Under this lab's rules, when a non-null pointer is paired with"
+    },
+    "时释放并返回": {
+      "en": ", the block is freed and the function returns"
+    },
+    "实验用": {
+      "en": "The lab uses"
+    },
+    "模拟堆。": {
+      "en": "to simulate the heap."
+    },
+    "成功时给出新增加的": {
+      "en": "On success, it returns the start of the newly added"
+    },
+    "字节区域的起点，失败返回": {
+      "en": "-byte region; on failure, it returns"
+    },
+    "。释放一块内存通常只是让后续请求可以复用它，模拟堆的总大小不会随": {
+      "en": ". Freeing a block usually only makes it available for reuse by later requests; the total size of the simulated heap does not shrink when"
+    },
+    "缩小。": {
+      "en": "is called."
+    },
+    "本实验要求返回地址按": {
+      "en": "This lab requires returned addresses to be aligned to"
+    },
+    "。若前块空闲，它的尾部就在": {
+      "en": ". If the previous block is free, its footer is at"
+    },
+    "，从中读出前块大小就能向前定位。": {
+      "en": "; reading the previous block's size there lets you locate it."
+    },
+    "的倍数，低三位可放标志。最低位": {
+      "en": "a multiple of that value; the low three bits can hold flags. The least significant bit"
+    },
+    "字节、自己和前块都已分配。": {
+      "en": "bytes, with both the block itself and the previous block allocated."
+    },
+    "字节，堆的起始地址却可能很高。": {
+      "en": "bytes, yet the heap's starting address may be very high."
+    },
+    "位足够。取出后加回完整的": {
+      "en": "bits are sufficient. After retrieving it, add back the full"
+    },
+    "，不能直接截取指针的低": {
+      "en": ", rather than simply taking the low"
+    },
+    "位。偏移": {
+      "en": "bits of the pointer. Offset"
+    },
+    "在本实现里留作空链接，堆前部存放分离链表的表头。": {
+      "en": "is reserved as the null link in this implementation; the start of the heap holds the segregated free-list heads."
+    },
+    "空闲块最少容纳头部、前驱偏移、后继偏移、尾部，一共": {
+      "en": "A free block must hold at least the header, predecessor offset, successor offset, and footer, totaling"
+    },
+    "字节。即使块现在已分配，也得保证将来能单独释放。因此对正请求": {
+      "en": "bytes. Even if a block is currently allocated, it must still be possible to free it independently later. Therefore, for a positive request of"
+    },
+    "例如申请": {
+      "en": "For example, requesting"
+    },
+    "字节需要": {
+      "en": "bytes requires a"
+    },
+    "字节块。若选中": {
+      "en": "-byte block. If a"
+    },
+    "字节空闲块，余下": {
+      "en": "-byte free block is selected, the remaining"
+    },
+    "字节正好可以单独挂链。若选中": {
+      "en": "bytes can then form a separate free-list entry. If a"
+    },
+    "字节块，余下": {
+      "en": "-byte block is selected, the remaining"
+    },
+    "字节放不下最小空闲块，只能整块分出。多给的": {
+      "en": "bytes cannot hold the minimum free block, so the entire block must be allocated. The extra"
+    },
+    "字节成为内部碎片。": {
+      "en": "bytes become internal fragmentation."
+    },
+    "分离空闲链表按块大小分组。当前实现用": {
+      "en": "Segregated free lists are grouped by block size. The current implementation uses"
+    },
+    "从空闲表中移除选中的块。若余量足够，设置两块的新头部和空闲块尾部，更新后块的前驱标志，再把余块按新大小入链。当前实现对堆尾块从高地址端分出新对象，便于它随后向堆尾扩展。": {
+      "en": "Remove the selected block from the free list. If the remainder is large enough, set the two blocks' new headers and the free block's footer, update the following block's previous-block flag, and insert the remainder into the appropriate list for its new size. For a block at the heap tail, the current implementation splits the new object from the high-address end so that the block can subsequently extend toward the heap tail."
+    },
+    "是实际向模拟堆申请到的末端。两者之间的字节已经申请，尚未分成块。先用这部分余量，再按需成批调用": {
+      "en": "is the actual end of the region obtained from the simulated heap. The bytes between them have been requested but not yet divided into blocks. Use this surplus first, then make batch calls as needed to"
+    },
+    "前后块均已分配时，直接挂入当前块。一侧空闲时合并两块，两侧空闲时合并三块。先把要合并的旧空闲块从各自链表摘掉，再写新区间的头尾，修改新区间之后那个块的": {
+      "en": "When both neighboring blocks are allocated, insert the current block directly into the free list. If one neighbor is free, coalesce two blocks; if both are free, coalesce three. First unlink the old free blocks to be coalesced from their respective lists, then write the new range's header and footer, and update the following block's"
+    },
+    "走，找合并对象按块大小和边界标记走。前块已分配时没有空闲尾部，不能把用户数据误认成块大小。": {
+      "en": "and locate coalescing candidates using block sizes and boundary tags. If the previous block is allocated, it has no free-block footer; do not mistake user data for a block size."
+    },
+    "。若先申请": {
+      "en": ". First request"
+    },
+    "，释放第一块，再申请": {
+      "en": ", free the first block, then request"
+    },
+    "。分子是": {
+      "en": ". The numerator is"
+    },
+    "。若模拟堆最终占": {
+      "en": ". If the simulated heap ultimately occupies"
+    },
+    "字节，利用率就是": {
+      "en": "bytes, utilization is"
+    },
+    "首次适配遇到够大的块就停，最佳适配找够用的最小块。扫描更多候选可能减少浪费，也增加查找时间。分离链表缩小候选范围，让两者有折中余地。": {
+      "en": "First-fit stops when it encounters a large enough block, while best-fit looks for the smallest sufficient block. Scanning more candidates may reduce waste but also increases search time. Segregated free lists narrow the candidate range, allowing a trade-off between the two."
+    },
+    "要从两个角度核对同一批块。按物理地址遍历时检查首尾哨兵、大小、对齐、边界、前驱标志、空闲头尾和相邻空闲块。沿各条空闲链表遍历时检查偏移、双向链接和尺寸类别。": {
+      "en": "The same set of blocks must be verified from two perspectives. When traversing by physical address, check the prologue and epilogue sentinels, sizes, alignment, boundaries, predecessor flags, free-block headers and footers, and adjacent free blocks. When traversing each free list, check offsets, doubly linked pointers, and size classes."
+    },
+    "位，IPv6 长": {
+      "en": "bits long, and IPv6 addresses are"
+    },
+    "表示网络前缀位数，普通 IPv4 子网共有": {
+      "en": "indicates the number of network prefix bits; a typical IPv4 subnet has"
+    },
+    "个常规主机地址。这个减二规则有适用范围，不能机械套到": {
+      "en": "regular host addresses remain. This minus-two rule has a limited scope and must not be applied mechanically to"
+    },
+    "主机路由上。": {
+      "en": "host routes."
+    },
+    "IPv4 私有地址段有": {
+      "en": "The IPv4 private address ranges are"
+    },
+    "把主机、服务转换为候选地址链表，逐个尝试后用": {
+      "en": "converts a host and service into a linked list of candidate addresses; after trying each one, use"
+    },
+    "一直保留，反复调用": {
+      "en": "Keep it open; repeatedly call"
+    },
+    "保留并转交源站。各行以": {
+      "en": "Preserve and forward them to the origin server. Each line ends with"
+    },
+    "，所以要用读取返回的字节数作为写入和复制长度。用": {
+      "en": ", so the byte count returned by the read must be used as the length for writes and copies. Using"
+    },
+    "主线程接收连接后把 fd 值交给独立的工作线程，自己继续": {
+      "en": "After accepting a connection, the main thread passes the fd value to a separate worker thread and then continues"
+    },
+    "。工作线程分离并负责关闭连接。同一进程的线程共享描述符表，主线程不能像多进程版本那样在创建线程后立即关闭客户 fd。也不能反复传同一个会被下一轮改写的局部变量地址。": {
+      "en": ". The worker thread is detached and responsible for closing the connection. Threads in the same process share the descriptor table, so the main thread cannot close the client fd immediately after creating the thread as it would in the multi-process version. Nor can it repeatedly pass the address of the same local variable, which will be overwritten on the next iteration."
+    },
+    "字节，比较的是含响应头在内的整个响应长度。超出时继续转发、放弃缓存。若响应头声明的": {
+      "en": "bytes; the comparison uses the entire response length, including response headers. If the limit is exceeded, continue forwarding but do not cache the response. If the response header declares"
+    },
+    "与实际": {
+      "en": "differs from the actual"
+    },
+    "长度不符，也不缓存。": {
+      "en": "length, do not cache the response."
+    },
+    "取得写锁后再查一次，避免两个线程同时未命中后插入两份。总对象容量按": {
+      "en": "After acquiring the write lock, check again to prevent two threads that both missed from inserting duplicate entries. The total object capacity is calculated using"
+    },
+    "计算，元数据另计。空间不足就反复淘汰最久没有使用的对象，直到放得下。读取和写入都会更新最近使用时间。": {
+      "en": "; metadata is counted separately. If space is insufficient, repeatedly evict the least recently used objects until the new object fits. Both reads and writes update the last-used time."
+    },
+    "。代理忽略": {
+      "en": ". The proxy ignores"
+    },
+    "，检查读写返回值，结束出错的连接并释放资源。其他连接应继续服务。": {
+      "en": ", check read and write return values, close connections that fail, and release their resources. The proxy should continue serving other connections."
+    },
+    "。最终": {
+      "en": ". Finally, the load causes"
+    },
+    "第 9–14 讲讨论流水线、数据依赖、缓存和访问顺序": {
+      "en": "Lectures 9-14 discuss pipelines, data dependencies, caches, and access order."
+    },
+    "对象边界、栈布局和页权限属于不同层次。第 8、19–21 讲分别解释": {
+      "en": "Object boundaries, stack layout, and page permissions belong to different levels. Lectures 8, 19-21 explain them respectively."
+    },
+    "第 15–18 讲介绍链接、控制流和 I/O，第 22–26 讲把这些机制用到网络与并发": {
+      "en": "Lectures 15-18 introduce linking, control flow, and I/O; lectures 22-26 apply these mechanisms to networking and concurrency."
+    },
+    "教材 §2.1–2.3。内存只保存位。先确定用多少位、按什么类型解释，再考虑运算会保留哪些位，才能判断一次转换或算术操作的结果。": {
+      "en": "Textbook §2.1-2.3. Memory only stores bits. First determine how many bits to use and how to interpret them by type, then consider which bits will be preserved in operations to judge the result of a conversion or arithmetic operation."
+    },
+    "单精度约 6～7 位十进制有效数字，双精度约 15～16 位。浮点加法、乘法一般可交换，却未必结合：": {
+      "en": "Single precision has about 6-7 significant decimal digits, double precision about 15-16. Floating-point addition and multiplication are generally commutative but not necessarily associative:"
+    },
+    "教材 §3.1–3.5。读一条汇编时，先用指令名和后缀确定操作及宽度，再区分立即数、寄存器值和内存地址，最后只更新指令实际写入的位置。": {
+      "en": "Textbook §3.1-3.5. When reading an assembly instruction, first use the instruction name and suffix to determine the operation and width, then distinguish between immediate values, register values, and memory addresses, and finally update only the positions actually written by the instruction."
+    },
+    "教材 §9.1–9.6。虚拟内存为每个进程提供一套自己的内存地址。硬件通过页表把这些地址转换到物理内存，内核负责设置映射、检查故障并按需准备页面。": {
+      "en": "Textbook §9.1-9.6. Virtual memory provides each process with its own set of memory addresses. The hardware translates these addresses to physical memory through page tables, while the kernel is responsible for setting up mappings, checking faults, and preparing pages on demand."
+    },
+    "教材 §9.6.4、§9.7–9.8。硬件先查地址映射，再用翻译结果访问数据。无法完成访问时，Linux 根据虚拟内存区域的定义处理缺页、权限或写时复制。": {
+      "en": "Textbook §9.6.4, §9.7-9.8. Hardware first checks the address mapping, then uses the translation result to access data. If access cannot be completed, Linux handles page faults, permissions, or copy-on-write based on virtual memory region definitions."
+    },
+    "课件第 20–28 页的模型中，每页": {
+      "en": "In the model on slides 20-28, each page has"
+    },
+    "父进程和子进程谁先写，谁就可能触发写时复制": {
+      "en": "Whoever-parent or child process-writes first may trigger copy-on-write."
+    },
+    "教材 §9.9–9.11。": {
+      "en": "Textbook §9.9-9.11."
+    },
+    "教材 §11.1–11.6。第 22 讲介绍了分组怎样到达对方主机。这一讲从进程的角度看通信。先确定对方的 IP 地址和端口，再请内核建立连接。建立连接后，程序就可以沿用第 18 讲的文件描述符读写数据。": {
+      "en": "Textbook §11.1-11.6. Lecture 22 introduces how packets reach the other host. This lecture looks at communication from the process's perspective. First, determine the other party's IP address and port, then ask the kernel to establish the connection. After the connection is established, the program can use the file descriptor to read and write data as in Lecture 18."
+    },
+    "教材 §12.1–12.3。上一讲的服务器处理完一个客户才接下一个。为了让某个客户等待输入时其他客户仍能得到服务，可以让不同进程或线程分别处理连接，也可以让一个线程轮流处理已经就绪的连接。三种做法的区别在于谁负责切换，以及各条执行流共享什么。": {
+      "en": "Textbook §12.1-12.3. In the previous lecture, the server handled one client before attending to the next. To allow other clients to still get service while one client is waiting for input, different processes or threads can handle connections separately, or one thread can rotate through connections that are ready. The difference among the three approaches is who is responsible for switching and what each execution stream shares."
+    },
+    "教材 §12.4–12.5。上一讲让工作线程各自处理连接。如果还要统计所有客户共发送了多少字节，各线程就要更新同一个计数器。先找出哪些对象被共享，再看一次更新怎样被打断，才能确定应当保护哪段代码。多个线程还可能需要等待彼此完成某件事，这就要用到同步。": {
+      "en": "Textbook §12.4-12.5. The previous lecture let worker threads handle connections individually. If you also want to count how many bytes all clients have sent, each thread must update the same counter. First identify which objects are shared, then see how a single update could be interrupted, in order to determine which code should be protected. Multiple threads may also need to wait for each other to finish something, which requires synchronization."
+    },
+    "第六关先检查输入是 1～6 的排列，再按原链表位置选节点，按输入顺序重接 next，最后要求当前 value 大于等于下一 value。链表地址不一定连续，不能用节点地址大小替代 value 排序；本次版本直接使用输入编号，没有额外的": {
+      "en": "In level six, first check that the input is a permutation of 1-6, then select nodes based on the original linked list position, reconnect next pointers according to the input order, and finally require that the current value is greater than or equal to the next value. Linked list addresses may not be contiguous, so you cannot use node addresses to sort; in this version, the input numbers are used directly, no extras"
     }
   },
   "blog/insightface/index.html": {

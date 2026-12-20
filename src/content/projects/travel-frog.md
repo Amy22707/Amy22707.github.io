@@ -1,7 +1,7 @@
 ---
 title: "Travel Frog: A Journey to China — Local Reverse-Engineered Edition"
 publishedAt: 2026-10-23
-updatedAt: 2026-11-08
+updatedAt: 2026-12-08
 description: "An unofficial offline edition of Travel Frog: A Journey to China for Windows, macOS, Android, and the web, with separate Normal and Gallery saves."
 repository: https://github.com/Amy22707/Travel-Frog
 kind: project

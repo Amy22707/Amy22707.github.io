@@ -1,4 +1,49 @@
 {
+  "算法": {
+    "en": "Algorithm"
+  },
+  "随机化": {
+    "en": "Randomization"
+  },
+  "数据结构": {
+    "en": "Data Structures"
+  },
+  "游戏": {
+    "en": "Games"
+  },
+  "前端": {
+    "en": "Frontend"
+  },
+  "杂文": {
+    "en": "Essay"
+  },
+  "计算机系统": {
+    "en": "Computer Systems"
+  },
+  "逆向工程": {
+    "en": "Reverse Engineering"
+  },
+  "本地服务器": {
+    "en": "Local Server"
+  },
+  "InsightFace": {
+    "en": "InsightFace"
+  },
+  "深度学习": {
+    "en": "Deep Learning"
+  },
+  "计算机视觉": {
+    "en": "Computer Vision"
+  },
+  "26fall数算做题记录 - December": {
+    "en": "26fall Data Structures and Algorithms Problem-Solving Record - December"
+  },
+  "26fall数算做题记录 - December | Amy": {
+    "en": "26fall Data Structures and Algorithms Problem-Solving Record - December | Amy"
+  },
+  "2026.12做题记录": {
+    "en": "2026.12 Problem-Solving Record"
+  },
   "A focus and study planner for Windows and macOS, with customizable app restrictions, task and planning lists, and offline focus history.": {
     "zh": "面向 Windows 和 macOS 的专注与学习规划软件，支持自定义应用限制、待办与计划清单，以及离线专注记录。"
   },

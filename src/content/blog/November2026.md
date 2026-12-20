@@ -394,3 +394,163 @@ int main(){
 }
 ```
 
+## [拓扑排序](http://dsa.openjudge.cn/2026dsachapter7/C/)
+
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+const int MAXN=1005;
+vector<int> g[MAXN];
+int indegree[MAXN];
+int main() {
+    int v,a;
+    cin>>v>>a;
+    for(int i=0;i<a;i++) {
+        int u,w;
+        cin>>u>>w;
+        g[u].push_back(w);
+        indegree[w]++;
+    }
+    priority_queue<int,vector<int>,greater<int>> q;
+    for(int i=1;i<=v;i++) {
+        if(indegree[i]==0) {
+            q.push(i);
+        }
+    }
+    int cnt=0;
+    while(!q.empty()) {
+        int u=q.top();
+        q.pop();
+
+        if(cnt>0) cout<<" ";
+        cout<<"v"<<u;
+        cnt++;
+        for(int i=0;i<g[u].size();i++) {
+            int w=g[u][i];
+            indegree[w]--;
+            if(indegree[w]==0) {
+                q.push(w);
+            }
+        }
+    }
+    return 0;
+}
+```
+
+## [树的转换](http://dsa.openjudge.cn/2026dsachapter6/A/)
+
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+int main() {
+    string s;
+    int t=0;
+    while(cin>>s && s!="#") {
+        vector<int> depth(1,0); //节点深度
+        vector<int> cnt(1,0); //孩子数量
+        vector<int> last(1,0); //最后一个孩子深度
+        stack<int> st;
+        st.push(0);
+        int h1=0,h2=0;
+        for(int i=0;i<s.length();i++) {
+            if(s[i]=='d') {
+                int parent=st.top();
+                int id=depth.size();
+                depth.push_back(0);
+                cnt.push_back(0);
+                last.push_back(0);
+                if(cnt[parent]==0)
+                    depth[id]=depth[parent]+1;
+                else
+                    depth[id]=last[parent]+1;
+                last[parent]=depth[id];
+                cnt[parent]++;
+                st.push(id);
+                h1=max(h1,(int)st.size()-1);
+                h2=max(h2,depth[id]);
+
+            }
+            else {
+                st.pop();
+            }
+        }
+
+        t++;
+        cout<<"Tree "<<t<<": "<<h1<<" => "<<h2<<endl;
+    }
+    return 0;
+}
+```
+
+## [发现它，抓住它](http://dsa.openjudge.cn/2026dsachapter6/B/)
+种类并查集。开一个数组记录是否和根节点是同一团体，是的话为0，不是为1。只要有关系就合并，每次合并时异或一下。查找时路径压缩也通过异或维持关系。
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+
+const int MAXN=100005;
+
+int fa[MAXN];
+int sz[MAXN];
+int rel[MAXN];
+int findRoot(int x) {
+    if(fa[x]!=x) {
+        int t=fa[x];
+        fa[x]=findRoot(fa[x]);
+        rel[x]^=rel[t];
+    }
+
+    return fa[x];
+}
+void merge(int a,int b) {
+    int ra=findRoot(a);
+    int rb=findRoot(b);
+    if(ra==rb) return;
+    if(sz[ra]<sz[rb]) {
+        fa[ra]=rb;
+        rel[ra]=rel[a]^rel[b]^1;
+        sz[rb]+=sz[ra];
+    }
+    else {
+        fa[rb]=ra;
+        rel[rb]=rel[a]^rel[b]^1;
+        sz[ra]+=sz[rb];
+    }
+}
+int main() {
+    int T;
+    cin>>T;
+    while(T--) {
+        int n,m;
+        cin>>n>>m;
+        for(int i=1;i<=n;i++) {
+            fa[i]=i;
+            sz[i]=1;
+            rel[i]=0;
+        }
+        for(int i=0;i<m;i++) {
+            char op;
+            int a,b;
+            cin>>op>>a>>b;
+            int ra=findRoot(a);
+            int rb=findRoot(b);
+            if(op=='D') {
+                merge(a,b);
+            }
+            else {
+                if(ra!=rb) {
+                    cout<<"Not sure yet."<<endl;
+                }
+                else if(rel[a]==rel[b]) {
+                    cout<<"In the same gang."<<endl;
+                }
+                else {
+                    cout<<"In different gangs."<<endl;
+                }
+            }
+        }
+    }
+    return 0;
+}
+```
+
