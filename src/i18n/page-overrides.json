@@ -87,8 +87,8 @@
     }
   },
   "studio/travel-frog/index.html": {
-    "网盘中的文件对应 v0.2.5。": {
-      "en": "The files on Baidu Netdisk are for v0.2.5."
+    "网盘中的文件对应 v0.2.6。": {
+      "en": "The files on Baidu Netdisk are for v0.2.6."
     },
     "普通版和图鉴版的庭院会在北京时间的立春、立夏、立秋和立冬换季。": {
       "en": "In both the Normal and Gallery editions, the courtyard changes seasons at the Start of Spring, Summer, Autumn, and Winter, following Beijing time."
@@ -112,19 +112,19 @@
       "en": "; for the Gallery Edition, double-click"
     },
     "窗口左下角“存档”可打开管理窗口并导出备份。要导入另一份进度，先关闭游戏，再双击文件夹中的": {
-      "en": "Click “Save” at the bottom left to open save management and export a backup. To import another save, close the game, then double-click the following file in the application folder:"
+      "en": "Click \"Save\" at the bottom left to open save management and export a backup. To import another save, close the game, then double-click the following file in the application folder:"
     },
     "，点击“导入存档”。": {
-      "en": ", then click “Import Save.”"
+      "en": ", then click \"Import Save.\""
     },
     "存档位于程序旁的": {
       "en": "Saves are stored beside the application in"
     },
     "等待本地运行环境启动，选择“导入存档”，在系统文件选择器中选中": {
-      "en": "Wait for the local runtime to start, choose “Import Save,” and use the system file picker to select a"
+      "en": "Wait for the local runtime to start, choose \"Import Save,\" and use the system file picker to select a"
     },
     "、兼容 JSON 或完整初始化协议 JSONL；没有备份则点击“开始新的旅程”。": {
-      "en": ", compatible JSON, or protocol JSONL file containing complete initialization data. If you have no backup, choose “Start a New Journey.”"
+      "en": ", compatible JSON, or protocol JSONL file containing complete initialization data. If you have no backup, choose \"Start a New Journey.\""
     },
     "在新设备打开": {
       "en": "On the new device, open the"
@@ -181,7 +181,7 @@
       "en": "Copy"
     },
     "复制到目标设备，在": {
-      "en": "to the target device, then choose “Import Save” in the"
+      "en": "to the target device, then choose \"Import Save\" in the"
     },
     "中“导入存档”。核对青蛙、库存、照片与日记后，导出一份": {
       "en": ". After checking the frog, inventory, photos, and diary, export a"
@@ -390,6 +390,15 @@
     }
   },
   "blog/travel-frog/index.html": {
+    "Stage46.节气料理与当月补领": {
+      "en": "Stage46. Seasonal Dishes and How to Claim Missed Rewards Within the Month"
+    },
+    "日历改用节气名称查找料理，日期沿用每年的节气表。修正了二月、三月、八月、十一月和十二月各两道料理的先后顺序。同月旧档只校正尚未领取的料理，保留任务进度和已领取记录。": {
+      "en": "The calendar now looks up each dish by the name of its solar term. Dates still come from the solar-term calendar for each year. The two dishes for each of February, March, August, November, and December are now in the correct order. For older saves from the same month, only unclaimed dishes are corrected. Task progress and records of previous claims are preserved."
+    },
+    "已到期的节气料理使用整格点击区域。新手奖励与节气料理在同一天时，领完一份后格子会显示剩余奖励。任务未完成时，点击料理可以查看三项进度，完成后可在当月补领。": {
+      "en": "Once a seasonal dish is due, you can tap anywhere in its calendar cell. If a beginner reward and a seasonal dish fall on the same day, claiming one reveals the other. If you haven't finished the tasks, tap the dish to see your progress on all three. Once they're complete, you can claim the dish until the end of that month."
+    },
     "Stage45.导入后庭院空白": {
       "en": "Stage45. Blank Courtyard After Import"
     },
@@ -682,13 +691,205 @@
       "en": "The start of winter in 2026 falls on November 7 and corresponds to brown-sugar ciba. Seasonal dishes can still be claimed later in the same month, but the tasks for earning 30 clovers in total and exchanging prizes in the shop lottery must still be completed; the ad or share conditions are completed automatically by the offline rules. Clicking a locked dish opens the original seasonal detail panel, which shows the current progress and completion marks of the three tasks. The task panel also opens normally when there is no calendar note for that day. When a seasonal dish and a beginner gift fall on the same day, the unlocked seasonal dish is shown first."
     },
     "日历的日期格和领取判断统一按北京时间处理。跨月时客户端重新读取奖励和任务，旧页面发出的领奖请求会核对月份，避免领错同一天的奖励。": {
-      "en": "Calendar date cells and claim checks are handled uniformly in Beijing time. When the month changes, the client re-reads rewards and tasks, and claim requests sent from an old page verify the month so that the wrong day’s reward is not claimed."
+      "en": "Calendar date cells and claim checks are handled uniformly in Beijing time. When the month changes, the client re-reads rewards and tasks, and claim requests sent from an old page verify the month so that the wrong day's reward is not claimed."
     },
     "隔离测试覆盖普通版和图鉴版的11月7日补领、任务未完成、提前领取、重复领取及跨月请求。两版生成的客户端脚本也核对了返程存相册和相册导出各自的调用。本地网页版和 Windows 两版运行文件已覆盖。庭院入口与红点分开判断：当月有到期且未领的节气料理时显示日历，满足领取条件才点亮红点。修复了已到期格子的点击命中，并在独立无头浏览器中实际点击11月7日格子，确认首页显示日历但没有红点，原版面板展示三项进度。": {
       "en": "Isolated tests cover the November 7 late claim in both the standard and encyclopedia editions, incomplete tasks, early claims, duplicate claims, and cross-month requests. The client scripts generated for both editions were also checked for their respective calls to save return photos and export from the album. The local web version and both Windows builds have been regenerated. The courtyard entrance and the red dot are judged separately: the calendar is shown when there is an expired, unclaimed seasonal dish for the month, and the red dot lights up only when the claim conditions are met. The click target on expired cells was fixed, and the November 7 cell was actually clicked in an isolated headless browser, confirming that the home page shows the calendar but no red dot and that the original panel lists three task progress entries."
     }
   },
   "blog/ics/index.html": {
+    "分开计时。能常数时间合并邻居，不保证能常数时间找到一个合适的空闲块。若还要求按地址有序插入链表，找插入点也可能需要遍历。": {
+      "en": "Measure these costs separately. Coalescing adjacent blocks in constant time does not guarantee that finding a suitable free block takes constant time. If the list must stay in address order, locating the insertion point may also require a traversal."
+    },
+    "有些写者优先实现把当前正在读、正在写、已经等待的线程数分别记为": {
+      "en": "Some writer-preference implementations track the numbers of active and waiting readers and writers as"
+    },
+    "最后一个读者离开": {
+      "en": "When the last reader leaves"
+    },
+    "若有写者等待，通知一个写者": {
+      "en": "If any writers are waiting, notify one of them"
+    },
+    "优先通知一个等待的写者。没有写者等待时，可通知全部等待的读者": {
+      "en": "Notify one waiting writer first. If no writers are waiting, all waiting readers may be notified."
+    },
+    "。静态库通常放在引用它的目标文件后面": {
+      "en": ". A static library normally follows the object files that reference it."
+    },
+    "目标文件不存在，或有普通依赖的修改时间晚于它时，通常需要重建。": {
+      "en": "A target generally needs to be rebuilt if it is missing or if any normal prerequisite is newer than the target."
+    },
+    "检查每个空闲块是否都被正确记录。": {
+      "en": "Check that every free block is accounted for."
+    },
+    "保留原地址。若末尾多出的空间足够形成合法的空闲块，就把它切下来。": {
+      "en": "Keep the original address. If the excess space at the end is large enough for a valid free block, split it off."
+    },
+    "晶体管数量、功耗与工作负载": {
+      "en": "Transistor Counts, Power Consumption, and Workloads"
+    },
+    "逻辑深度与实际连线延迟": {
+      "en": "Logic Depth and Actual Interconnect Delay"
+    },
+    "给 SEQ 增加指令的推导顺序": {
+      "en": "Working Out How to Add an Instruction to SEQ"
+    },
+    "每元素的资源下限与并行加速": {
+      "en": "Per-Element Resource Bounds and Parallel Speedup"
+    },
+    "当前目标文件中的条目与最终定义位置": {
+      "en": "Entries in the Current Object File and Where Symbols Are Ultimately Defined"
+    },
+    "重定位的反向核对": {
+      "en": "Checking Relocations in Reverse"
+    },
+    "动态链接中的 PLT 和 GOT": {
+      "en": "The PLT and GOT in Dynamic Linking"
+    },
+    "异常处理期间再次出错": {
+      "en": "When Another Fault Occurs During Exception Handling"
+    },
+    "多次 fork 与同一文件的覆盖范围": {
+      "en": "Multiple Calls to fork and Which Parts of a File Get Overwritten"
+    },
+    "页表占用的计算": {
+      "en": "Calculating Page Table Size"
+    },
+    "TLB 命中、页表遍历与实际访存次数": {
+      "en": "TLB Hits, Page Table Walks, and Actual Memory Access Counts"
+    },
+    "合并策略与时间复杂度": {
+      "en": "Coalescing Policies and Time Complexity"
+    },
+    "单个块的最低利用率": {
+      "en": "Minimum Utilization of a Single Block"
+    },
+    "短连接循环与资源耗尽": {
+      "en": "Short-Lived Connections in a Loop and Resource Exhaustion"
+    },
+    "进程与线程中的同一个 fd": {
+      "en": "The Same File Descriptor in Processes and Threads"
+    },
+    "共享对象与冲突访问的区别": {
+      "en": "Shared Objects vs. Conflicting Accesses"
+    },
+    "资源计数与互斥的操作顺序": {
+      "en": "Ordering Resource Counting and Mutual Exclusion"
+    },
+    "使用等待人数和通知信号量的变式": {
+      "en": "A Variant Using Waiter Counts and Notification Semaphores"
+    },
+    "Lightswitch 与读写线程的时序推导": {
+      "en": "Tracing Reader and Writer Timing with a Lightswitch"
+    },
+    "沿时间线判断阻塞位置": {
+      "en": "Identifying Blocking Points on a Timeline"
+    },
+    "交换登记和释放入口的顺序": {
+      "en": "Swapping Registration and Release of the Entry Permit"
+    },
+    "同步填空中的等待人数与唤醒对象": {
+      "en": "Synchronization Exercises: Counting Waiters and Choosing Whom to Wake"
+    },
+    "多线程程序中的信号去向": {
+      "en": "Signal Delivery in Multithreaded Programs"
+    },
+    "文件操作、查找与文本统计": {
+      "en": "File Operations, Search, and Text Statistics"
+    },
+    "重定向从左到右生效": {
+      "en": "Redirections Take Effect from Left to Right"
+    },
+    "编译选项与文件分析工具": {
+      "en": "Compiler Options and File Analysis Tools"
+    },
+    "代码合法性与结果正确性": {
+      "en": "Checking Code Restrictions and Result Correctness"
+    },
+    "从目标位置反推移位量": {
+      "en": "Deriving the Shift Amount from the Target Bit Position"
+    },
+    "饱和乘二与最高两位": {
+      "en": "Saturating Doubling and the Two Most Significant Bits"
+    },
+    "按观察目的选择 GDB 命令": {
+      "en": "Choosing GDB Commands Based on What You Want to Inspect"
+    },
+    "输入文件、符号与调试窗口": {
+      "en": "Input Files, Symbols, and Debugger Windows"
+    },
+    "相对跳转表中的三个地址": {
+      "en": "Three Addresses in a Relative Jump Table"
+    },
+    "栈顶、栈帧与对齐填充": {
+      "en": "Stack Top, Stack Frames, and Alignment Padding"
+    },
+    "字符串的结束位置与比较长度": {
+      "en": "String Terminators and Comparison Lengths"
+    },
+    "文本表示、输入流与字符串长度（说明书第 4–5 页、附录 A）": {
+      "en": "Text Representation, Input Streams, and String Length (Handout, pp. 4-5 and Appendix A)"
+    },
+    "汇编器、模拟器与检查工具（说明书第 2、5–8 页）": {
+      "en": "Assembler, Simulator, and Checking Tools (Handout, pp. 2 and 5-8)"
+    },
+    "取指地址的选择顺序": {
+      "en": "Priority Order for Selecting the Fetch Address"
+    },
+    "从依赖图读 AC": {
+      "en": "Reading AC from a Dependency Graph"
+    },
+    "模拟器和转置函数的规则不同（说明书第 4–8 页）": {
+      "en": "Different Rules for the Simulator and the Transpose Function (Handout, pp. 4-8)"
+    },
+    "参数字符串与轨迹解析": {
+      "en": "Argument Strings and Trace Parsing"
+    },
+    "同一块、同一组与真正发生冲突": {
+      "en": "Same Block, Same Set, or an Actual Conflict?"
+    },
+    "从行跨度算组号重复周期": {
+      "en": "Deriving the Set Index Repetition Period from Row Stride"
+    },
+    "交互行为与参考程序（说明书第 4–6、9–10 页）": {
+      "en": "Interactive Behavior and the Reference Program (Handout, pp. 4-6 and 9-10)"
+    },
+    "kill 的目标与信号的默认动作": {
+      "en": "Targets of kill and Default Signal Actions"
+    },
+    "屏蔽集的修改与错误返回": {
+      "en": "Changing the Signal Mask and Handling Error Returns"
+    },
+    "模拟堆边界与检查方式（说明书第 2–8 页）": {
+      "en": "Simulated Heap Boundaries and How to Check Them (Handout, pp. 2-8)"
+    },
+    "先定位物理邻居，再维护空闲链表": {
+      "en": "Identify Physical Neighbors Before Updating the Free List"
+    },
+    "不同组织方式的搜索成本": {
+      "en": "Search Costs for Different Data Structures"
+    },
+    "复制范围与清零长度": {
+      "en": "How Much to Copy and How Much to Zero"
+    },
+    "性能指标的两个分母（说明书第 7 页）": {
+      "en": "The Two Denominators in the Performance Metrics (Handout, p. 7)"
+    },
+    "从主机名和端口到套接字": {
+      "en": "From Hostname and Port to Socket"
+    },
+    "HTTP 消息边界与读写接口": {
+      "en": "HTTP Message Boundaries and I/O Interfaces"
+    },
+    "线程资源与缓存对象的寿命": {
+      "en": "Lifetimes of Thread Resources and Cached Objects"
+    },
+    "正常关闭、复位和写入失败": {
+      "en": "Orderly Shutdown, Connection Reset, and Write Failure"
+    },
+    "从测试现象判断代理功能（说明书第 3–8、10–13 页）": {
+      "en": "Inferring Proxy Behavior from Test Results (Handout, pp. 3-8 and 10-13)"
+    },
     "16～128 KB": {
       "en": "16-128 KB"
     },
@@ -847,9 +1048,6 @@
     },
     "成立，说明有连接可接收。调用": {
       "en": "is true, a connection is ready to accept. Call"
-    },
-    "前被处理。先回收再登记，就会留下一个不存在的前台作业。": {
-      "en": ". Reaping the child before recording it leaves a nonexistent foreground job in the table."
     },
     "第 22 讲：计算机网络基础": {
       "en": "Lecture 22: Computer Networking Fundamentals"
@@ -2042,33 +2240,6 @@
     "。时间为零表示无效，每次模拟访问先推进计数器。": {
       "en": ". A time of zero means invalid, and each simulated access first advances the counter."
     },
-    "函数参数": {
-      "en": "The function parameters are"
-    },
-    "是源矩阵列数，": {
-      "en": "for the source matrix's column count and"
-    },
-    "是源矩阵行数。原矩阵为": {
-      "en": "for its row count. The original matrix is"
-    },
-    "，结果是": {
-      "en": "and the result is"
-    },
-    "。正确性要求": {
-      "en": ". Correctness requires"
-    },
-    "。C 数组按行优先存放，对固定的": {
-      "en": ". C arrays are stored in row-major order; for fixed"
-    },
-    "连续读，": {
-      "en": "reads consecutively while"
-    },
-    "则按": {
-      "en": "writes with a stride of"
-    },
-    "字节的步长写。": {
-      "en": "bytes."
-    },
     "评分用": {
       "en": "Grading uses a direct-mapped cache of"
     },
@@ -2263,9 +2434,6 @@
     },
     "。另外还要算功能部件和 load 的吞吐下限，取各种限制中较大的那个。内积每元素要读两个输入，课件的两路 load 即给出 1 CPE 下限。double 乘积可以提前算，内积的单累加器却仍被浮点加法的 3 周期延迟限制。展开 6×1 保留该链，6×6 或 6×1a 才能把依赖限制压到接近吞吐限制。": {
       "en": ". Also compute the throughput bounds of the functional units and of loads, and take the largest bound. A dot product reads two inputs per element, and the two load ports in the courseware give a 1 CPE lower bound. Double products can be computed ahead of time, but a single-accumulator dot product is still limited by the 3-cycle latency of floating-point addition. A 6×1 unrolling keeps that chain; only 6×6 or 6×1a can push the dependency bound close to the throughput bound."
-    },
-    "是浮点数的位表示，不能按普通整数乘除来计算浮点值。先提取字段：": {
-      "en": "is the bit representation of a floating-point number, which cannot be multiplied or divided as an ordinary integer to obtain its float value. First extract the fields:"
     },
     "按小班课的四步处理：先排除 NaN；再处理两种符号的零；异号时正数更大；同号时比较位模式，正数方向相同，负数方向相反。例如负数编码更大，可能表示绝对值更大、数值更小。": {
       "en": "Use the four steps from recitation: first rule out NaN; then handle zeros of both signs; with different signs the positive number is larger; with the same sign compare the bit patterns, where the direction is the same for positive numbers and reversed for negative numbers. For example, a larger encoding of a negative number may mean a larger magnitude, that is, a smaller value."
@@ -4094,27 +4262,6 @@
     "，则重编": {
       "en": "is modified, recompile"
     },
-    "实验把整数视为": {
-      "en": "The experiment treats integers as"
-    },
-    "位补码，带符号右移采用算术右移。下面的代码按 Data Lab 的位级模型理解。计算某个表达式时，先判定它需要产生的是": {
-      "en": "-bit two's complement, and signed right shifts use arithmetic right shifts. The following code should be understood according to Data Lab's bit-level model. When evaluating an expression, first determine whether it needs to produce"
-    },
-    "整数题限制可用常量、运算符和运算次数，各题以": {
-      "en": "Integer problems restrict the available constants, operators, and number of operations; each problem follows"
-    },
-    "为准。浮点题可以用条件和循环，处理的仍是": {
-      "en": ". Floating-point problems may use conditionals and loops, but still manipulate"
-    },
-    "里的编码。": {
-      "en": "the encoding within."
-    },
-    "核对写法与操作次数，": {
-      "en": "checks the syntax and operation count,"
-    },
-    "对照输出。表达式能算对和它符合题目的编码限制是两件事。": {
-      "en": "checks the output. Computing the expression correctly and complying with the problem's coding restrictions are two different things."
-    },
     "。取负时先取反再加一，最低的": {
       "en": ". To negate a value, first invert it and then add one; the lowest"
     },
@@ -4220,23 +4367,8 @@
     "中": {
       "en": "format:"
     },
-    "给内存位置起变量名。若": {
-      "en": "Give memory locations variable names. If"
-    },
     "数组，": {
       "en": "array,"
-    },
-    "就是": {
-      "en": "is"
-    },
-    "只算表达式，": {
-      "en": "only evaluates the expression,"
-    },
-    "才去读相应内存。": {
-      "en": "actually reads the corresponding memory."
-    },
-    "，再加表基址并间接跳转，表项就是带符号的四字节相对位移。读出小端整数、符号扩展、加回表基址，再从落点沿实际路径计算。": {
-      "en": ", followed by adding the table base address and an indirect jump; the table entries are signed four-byte relative offsets. Read the little-endian integer, sign-extend it, add the table base address, and then follow the actual path from the landing point."
     },
     "在 x86-64 中，栈向低地址增长。把某个函数刚入口时的栈指针记为": {
       "en": "In x86-64, the stack grows toward lower addresses. Let the stack pointer on entry to a function be"
@@ -4280,14 +4412,8 @@
     "的上限为": {
       "en": "has an upper limit of"
     },
-    "用于观察越界写对调用现场的影响，": {
-      "en": "used to observe the effects of out-of-bounds writes on the call state,"
-    },
     "程序若把局部数组的指针返回给调用者，函数返回后该数组的生命周期已经结束。即使地址中的旧字节暂时还在，后续函数调用也可能复用这片栈空间。": {
       "en": "If the program returns a pointer to a local array to the caller, the array's lifetime ends when the function returns. Even if the old bytes at that address remain temporarily, subsequent function calls may reuse that stack space."
-    },
-    "先写出一条指令对寄存器、内存、条件码和 PC 的影响，再决定每个阶段要读写什么。最后把相邻两条指令放到同一张周期表中，才看得出能不能转发，需不需要暂停。": {
-      "en": "First, write down the instruction's effects on registers, memory, condition codes, and the PC, then decide what each stage must read and write. Finally, place two adjacent instructions in the same cycle table to determine whether forwarding is possible and whether a stall is needed."
     },
     "执行前": {
       "en": "has not yet executed;"
@@ -4373,9 +4499,6 @@
     "，改动就有收益。本版 Part C 的满分线是": {
       "en": ", the change is beneficial. The full-credit threshold for this version of Part C is"
     },
-    "等命令行选项。": {
-      "en": "and other command-line options."
-    },
     "，有两组，每组两行，每块": {
       "en": ", there are two sets, each with two lines, and each block is"
     },
@@ -4408,24 +4531,6 @@
     },
     "才回来。分块缩短了再次访问同一行的间隔。若相隔四行的两块仍映射到同一组，就要进一步调整象限的读写顺序。": {
       "en": "before coming back. Blocking shortens the interval before the same line is accessed again. If two blocks four rows apart still map to the same set, the quadrant read/write order must be adjusted further."
-    },
-    "，Shell 会创建孩子、登记后台作业，然后继续读命令。执行": {
-      "en": ", the Shell will create a child, register a background job, and then continue reading commands. Execute"
-    },
-    "拆出程序名、参数、重定向和后台标记。": {
-      "en": "parses out the program name, arguments, redirections, and background flag."
-    },
-    "先判断是不是内建命令。": {
-      "en": "first checks whether it is a built-in command."
-    },
-    "要读写当前 Shell 的状态，由 Shell 自己处理。外部程序通过": {
-      "en": "must read and modify the current Shell state, so the Shell handles them itself. External programs use"
-    },
-    "启动。本版不搜索": {
-      "en": "to start. This version does not search"
-    },
-    "，要给可用的绝对或相对路径。支持同时用": {
-      "en": ", so a valid absolute or relative path must be provided. Simultaneous use of"
     },
     "，没有实现一般管道。": {
       "en": ", but general pipelines are not implemented."
@@ -4472,9 +4577,6 @@
     "报告停止": {
       "en": "Reports that the child stopped"
     },
-    "可能抢在": {
-      "en": "may be handled before"
-    },
     "孩子建立新进程组。": {
       "en": "The child creates a new process group."
     },
@@ -4495,15 +4597,6 @@
     },
     "使用。": {
       "en": "use."
-    },
-    "普通信号可能合并。三个孩子先后退出，父进程可能只收到一次": {
-      "en": "Standard signals may be coalesced. If three children exit in succession, the parent may receive only one"
-    },
-    "，但仍有三份退出状态。处理函数循环调用": {
-      "en": ", but three exit statuses remain. The handler repeatedly calls"
-    },
-    "。没有可等待的孩子时返回": {
-      "en": ". When no children can be waited for, it returns"
     },
     "可用": {
       "en": "can be used"
@@ -4558,9 +4651,6 @@
     },
     "在父进程中执行，本版把打开的输出 fd 传给": {
       "en": "executes in the parent process; this version passes the opened output fd to"
-    },
-    "的是想放多少字节数据。分配器还要知道这块空间有多大、现在是否有人用、释放后能否和邻居合并。实验的目标是在满足对齐、互不重叠和内容保留的前提下，减少浪费和查找时间。": {
-      "en": "specifies how many bytes of data the user wants to store. The allocator also needs to know how large the block is, whether it is currently in use, and whether it can be coalesced with its neighbors after being freed. The goal of the lab is to reduce waste and search time while ensuring alignment, non-overlap, and content preservation."
     },
     "每轮测试重新初始化堆起点、链表头和位图，成功返回": {
       "en": "For each test, reinitialize the heap start, list head, and bitmap; on success, return"
@@ -4730,12 +4820,6 @@
     "，所以要用读取返回的字节数作为写入和复制长度。用": {
       "en": ", so the byte count returned by the read must be used as the length for writes and copies. Using"
     },
-    "主线程接收连接后把 fd 值交给独立的工作线程，自己继续": {
-      "en": "After accepting a connection, the main thread passes the fd value to a separate worker thread and then continues"
-    },
-    "。工作线程分离并负责关闭连接。同一进程的线程共享描述符表，主线程不能像多进程版本那样在创建线程后立即关闭客户 fd。也不能反复传同一个会被下一轮改写的局部变量地址。": {
-      "en": ". The worker thread is detached and responsible for closing the connection. Threads in the same process share the descriptor table, so the main thread cannot close the client fd immediately after creating the thread as it would in the multi-process version. Nor can it repeatedly pass the address of the same local variable, which will be overwritten on the next iteration."
-    },
     "字节，比较的是含响应头在内的整个响应长度。超出时继续转发、放弃缓存。若响应头声明的": {
       "en": "bytes; the comparison uses the entire response length, including response headers. If the limit is exceeded, continue forwarding but do not cache the response. If the response header declares"
     },
@@ -4750,12 +4834,6 @@
     },
     "计算，元数据另计。空间不足就反复淘汰最久没有使用的对象，直到放得下。读取和写入都会更新最近使用时间。": {
       "en": "; metadata is counted separately. If space is insufficient, repeatedly evict the least recently used objects until the new object fits. Both reads and writes update the last-used time."
-    },
-    "。代理忽略": {
-      "en": ". The proxy ignores"
-    },
-    "，检查读写返回值，结束出错的连接并释放资源。其他连接应继续服务。": {
-      "en": ", check read and write return values, close connections that fail, and release their resources. The proxy should continue serving other connections."
     },
     "。最终": {
       "en": ". Finally, the load causes"
@@ -4804,6 +4882,90 @@
     },
     "第六关先检查输入是 1～6 的排列，再按原链表位置选节点，按输入顺序重接 next，最后要求当前 value 大于等于下一 value。链表地址不一定连续，不能用节点地址大小替代 value 排序；本次版本直接使用输入编号，没有额外的": {
       "en": "In level six, first check that the input is a permutation of 1-6, then select nodes based on the original linked list position, reconnect next pointers according to the input order, and finally require that the current value is greater than or equal to the next value. Linked list addresses may not be contiguous, so you cannot use node addresses to sort; in this version, the input numbers are used directly, no extras"
+    },
+    "移到 PIPE 时还要检查新指令的源编号能否触发暂停、结果在哪一级可转发，以及条件失败或较老指令发生异常时，哪些结果必须取消。": {
+      "en": "When adapting the instruction to PIPE, also check whether its source register IDs can trigger stalls, at which stage its result can be forwarded, and which results must be canceled if its condition fails or an older instruction raises an exception."
+    },
+    "不填": {
+      "en": "Leave blank"
+    },
+    "例如，处理器准备进入缺页处理程序，需要在内核栈上保存现场，访问该栈又触发缺页，连第一次异常的入口都无法正常建立。双重故障归入 abort，不能照普通缺页那样假设修好一页后直接重试原指令。": {
+      "en": "For example, when the processor prepares to enter a page-fault handler, it must save state on the kernel stack. If accessing that stack triggers another page fault, even entry to the first exception handler cannot be established. A double fault is an abort; unlike an ordinary page fault, you cannot assume that fixing one page will allow the original instruction to be retried directly."
+    },
+    "只有头部的单向隐式表": {
+      "en": "A header-only implicit list traversed forward"
+    },
+    "检查左右两个物理邻居，重写合并区间的头尾": {
+      "en": "Check the physical neighbors on both sides and rewrite the header and footer of the coalesced region"
+    },
+    "判断同步代码是否等价时，要分别检查互斥、能否继续执行和排队顺序。": {
+      "en": "When determining whether two synchronization algorithms are equivalent, check mutual exclusion, progress, and queueing order separately."
+    },
+    "已有读者或写者在使用对象，必须等到空闲": {
+      "en": "Existing readers or a writer are using the object, so the incoming writer must wait until it is free."
+    },
+    "写者要求独占，唤醒一个即可": {
+      "en": "Writers require exclusive access, so waking one is sufficient."
+    },
+    "主线程先屏蔽两种信号，再创建两个线程。这样新线程刚启动时也都屏蔽它们，避免初始化途中由错误的线程接收。": {
+      "en": "The main thread blocks both signals before creating the two threads. The new threads therefore start with both signals blocked, preventing the wrong thread from receiving them during initialization."
+    },
+    "拿到一段题目材料，先找什么": {
+      "en": "What to Look for First in the Lab Materials"
+    },
+    "栈的变化、参数类型、字节表示和内存保护各自管什么": {
+      "en": "What to check about stack changes, parameter types, byte representation, and memory protection"
+    },
+    "首个不同字节，或两边同时结束": {
+      "en": "The first differing byte, or both strings ending simultaneously"
+    },
+    "表示": {
+      "en": "Representation"
+    },
+    "转发也要看顺序。标准 PIPE 中，D 需要的某个源寄存器若被多条前序指令写入，先找程序顺序中离它最近的有效写入者，再判断所需数据是否已经产生。若最近一次是尚未读到数据的加载，就必须等，不能改用更早但已经算好的旧值。": {
+      "en": "Forwarding must also respect order. In standard PIPE, if the instruction in D needs a source register written by multiple earlier instructions, first find the nearest valid writer in program order, then determine whether the required data is available. If the nearest writer is a load whose data has not yet been read, the consumer must stall; it cannot substitute an older value that has already been computed."
+    },
+    "行跨度": {
+      "en": "Row stride"
+    },
+    "对八行分块的影响": {
+      "en": "Impact of eight-row blocking"
+    },
+    "八行分属八组。仍要留意 A 与 B 互相冲突": {
+      "en": "The eight rows belong to eight distinct sets. Still watch for conflicts between A and B."
+    },
+    "调用者所在进程组中有权发送信号的进程": {
+      "en": "Processes in the caller's process group that the caller has permission to signal"
+    },
+    "Linux 中具有特殊的广泛发送语义，受权限和系统保留进程等限制，不能按普通负组号解释": {
+      "en": "On Linux, this has special broadcast semantics, subject to permissions and restrictions involving system-reserved processes; it cannot be interpreted as an ordinary negative process-group ID"
+    },
+    "没有符合条件的可等待孩子。与“孩子还在运行”不同": {
+      "en": "There are no matching children that can be waited for. This differs from \"a child is still running\""
+    },
+    "等待被信号中断。按调用目的重试或重新检查条件": {
+      "en": "The wait was interrupted by a signal. Retry or recheck the condition, depending on the purpose of the call"
+    },
+    "分别计入两项、只计空间、只计吞吐、只查正确性": {
+      "en": "Respectively: count both metrics, count only space utilization, count only throughput, and check only correctness"
+    },
+    "把缓冲读状态绑定到一个 fd。同一连接连续读多行只初始化一次": {
+      "en": "Binds the buffered read state to an fd. When reading multiple lines consecutively on the same connection, initialize it only once"
+    },
+    "有数据时可以只返回一部分。适合收到多少就转发多少的响应流": {
+      "en": "May return only some of the available data. Suitable for response streams that forward however many bytes each read returns"
+    },
+    "内部处理短写，成功写满指定字节数。转发时传实际读取长度": {
+      "en": "Handles short writes internally and, on success, writes the full specified number of bytes. Pass the actual number of bytes read when forwarding"
+    },
+    "缓存命中时，读锁保护条目在复制期间不会被淘汰。若先取到数据指针就放锁，再去发送，写线程可能已经释放这块内存。先在锁内复制到工作线程的私有缓冲区，再解锁发送，既保证数据有效，也避免一个慢客户让其他线程长期无法写入缓存。读锁允许多个读者一起进入，因而它们修改共享时间戳时还要用互斥锁。": {
+      "en": "On a cache hit, the read lock prevents the entry from being evicted while it is copied. If the lock were released after obtaining the data pointer but before sending, a writer could already have freed the memory. Copy the data into the worker thread's private buffer while holding the lock, then unlock and send. This keeps the data valid and prevents a slow client from blocking cache writes for a long time. Because the read lock admits multiple readers, they still need a mutex when updating the shared timestamp."
+    },
+    "向已经不能写的连接发送数据，可能收到信号并出现写错误": {
+      "en": "Sending data on a connection that can no longer be written to may generate a signal and a write error"
+    },
+    "第二次仍能得到原内容，才能证明代理能用本地副本应答。浏览器自身缓存可能掩盖真实行为": {
+      "en": "The second request must still return the original content; only then does this prove that the proxy can respond from its local copy. The browser's own cache may mask the actual behavior"
     }
   },
   "blog/insightface/index.html": {

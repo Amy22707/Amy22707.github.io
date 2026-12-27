@@ -1,4 +1,85 @@
 {
+  "[[O0]]对象被共享，不等于已经发生数据竞争。[[C0]] 还要找出访问是否落在同一内存位置、是否有写入、是否有同步。两个线程分别写同一数组的奇偶下标，可以没有数据竞争。如果写的是同一缓存行上的不同元素，缓存行仍可能在核心间反复传递，影响性能，这叫伪共享。": {
+    "en": "[[O0]]Sharing an object does not necessarily mean that a data race has occurred.[[C0]] You must also check whether accesses target the same memory location, whether either access writes, and whether synchronization is present. Two threads writing to even and odd indices of the same array may avoid a data race. If they write to different elements on the same cache line, the line may still shuttle between cores and hurt performance; this is called false sharing."
+  },
+  "转置的 [[A0]] 个局部 [[A1]] 限制按[[O2]]同时在栈上的调用链[[C2]]计算。主函数用 [[A3]] 个、辅助函数用 [[A4]] 个，此时已到上限。辅助函数若再调用一个使用 [[A5]] 个局部整数的函数，峰值就是 [[A6]]。不能用长整数打包、内联汇编等手段绕过这一限制。": {
+    "en": "The transpose limit of [[A0]] local variables of type [[A1]] applies across [[O2]]all calls on the stack at the same time[[C2]]. If the main function uses [[A3]] and its helper uses [[A4]], they have already reached the limit. If that helper calls another function with [[A5]] local integers, the peak rises to [[A6]]. Packing values into long integers, using inline assembly, or otherwise circumventing the limit is prohibited."
+  },
+  "[[A0]] 中的 [[A1]] 出现在[[O2]]第二个参数[[C2]]，只检查目标与权限，不实际递送信号。它与 [[A3]] 的含义不同。": {
+    "en": "In [[A0]], [[A1]] is the [[O2]]second argument[[C2]]. This checks the target and permissions without actually delivering a signal. It differs from [[A3]]."
+  },
+  "[[A0]] 是堆首字节地址，[[A1]] 是[[O2]]最后一个有效字节[[C2]]的地址。非空时堆大小为 [[A3]] 字节。扩堆成功后，[[A4]] 返回的是原来最后一个有效字节之后的位置。[[A5]] 给出当前堆大小，[[A6]] 给出系统页大小，二者含义不同。": {
+    "en": "[[A0]] is the address of the first byte of the heap, and [[A1]] is the address of its [[O2]]last valid byte[[C2]]. A nonempty heap therefore contains [[A3]] bytes. After a successful heap extension, [[A4]] returns the position just past the previous last valid byte. [[A5]] gives the current heap size, whereas [[A6]] gives the system page size."
+  },
+  "合并结果的头部继承最左块的前驱标志，尾部在最右块原来的末端。[[O0]]结果后面那一块[[C0]]的 [[A1]] 要清零，哪怕它是堆尾哨兵。找到新尺寸所属的链表后只插入一次。若分配操作把整块用完，则后块的 [[A2]] 要置一。": {
+    "en": "The coalesced block inherits the predecessor flag from the leftmost block's header. Its footer goes at the original end of the rightmost block. Clear [[A1]] in [[O0]]the block immediately after the coalesced block[[C0]], even if it is the epilogue sentinel. Insert the result just once, into the list for its new size. If an allocation uses the entire block, set [[A2]] in the next block to one."
+  },
+  "摩尔定律描述集成电路上晶体管数量长期增长的经验趋势。登纳德缩放讨论尺寸、电压等随工艺缩小而变化时，功率密度能否大致保持不变。[[O0]]晶体管更多、频率更高、程序更快是三个不同的判断。[[C0]] 电压难以继续按相同比例降低后，功耗会限制提频，处理器仍可借助更多核心、更大的缓存和专用单元提升部分任务的性能。": {
+    "en": "Moore's law describes the observed long-term growth in transistor counts on integrated circuits. Dennard scaling concerns whether power density can remain roughly constant as dimensions, voltages, and other parameters change with process scaling. [[O0]]More transistors, a higher clock frequency, and a faster program are three different claims.[[C0]] Once voltage can no longer be reduced proportionally, power limits further increases in clock frequency. Additional cores, larger caches, and specialized units can still improve performance on some workloads."
+  },
+  "[[O0]]Part C，优化程序和硬件。[[C0]] [[A1]] 要把源数组中的[[O2]]全部元素[[C2]]复制到目标数组，同时返回严格大于零的元素个数。可以调整汇编的指令顺序、展开循环，也可以修改流水线，让一个时钟周期内必须串行完成的工作更少。": {
+    "en": "[[O0]]Part C: Optimizing software and hardware.[[C0]] [[A1]] must copy [[O2]]every element[[C2]] from the source array to the destination array and return the number of elements strictly greater than zero. You can reorder assembly instructions, unroll loops, or modify the pipeline to reduce the amount of work that must be done sequentially within one clock cycle."
+  },
+  "本实验每行缓存装八个 [[A0]]。当矩阵每行恰好占整数个缓存块时，设一行跨 [[A1]] 个块，同一列每向下走一行，组号就增加 [[A2]] 再对 [[A3]] 取余。回到原组最少需要 [[A4]] 行，因为这是使 [[A5]] 能被 [[A6]] 整除的最小正整数 [[A7]]。": {
+    "en": "In this lab, each cache line holds eight elements of type [[A0]]. Suppose each matrix row spans exactly [[A1]] whole cache blocks. Moving down one row in the same column adds [[A2]] to the set index, modulo [[A3]]. The first return to the original set comes after [[A4]] rows, since this is the smallest positive integer [[A7]] for which [[A5]] is divisible by [[A6]]."
+  },
+  "若一行跨的块数不是整数，就从实际字节地址重新求块号。比如源矩阵每行 [[A0]] 个 [[A1]]，跨度 [[A2]] 字节，不能把 [[A3]] 直接截成 [[A4]] 当作每次组号增量。": {
+    "en": "If a row does not span a whole number of blocks, recompute the block number from the actual byte address. For example, if each source row contains [[A0]] elements of type [[A1]] with a stride of [[A2]] bytes, you cannot simply truncate [[A3]] to [[A4]] and use that as a constant increment for the set index."
+  },
+  "理解代理代码时，先分清两条连接。[[O0]]面对浏览器，代理是服务器。面对源站，代理是客户端。[[C0]] 一条连接断开时，代理还得清理这次请求占用的资源，让其他连接继续工作。": {
+    "en": "To follow the proxy code, first distinguish the two connections. [[O0]]To the browser, the proxy is a server. To the origin server, it is a client.[[C0]] When one connection closes, the proxy must release the resources used by that request while keeping the other connections running."
+  },
+  "如果先用缓冲 RIO 读了某个套接字的响应头，再直接对[[O0]]同一个 fd[[C0]] 调 [[A1]]，就可能漏掉已经被 RIO 预读的正文。本实验在客户 fd 上用 RIO 读请求，在源站 fd 上从一开始就用 [[A2]] 接收响应，因此两者不会争用同一份输入。": {
+    "en": "If you use buffered RIO to read response headers from a socket and then call [[A1]] directly on [[O0]]the same fd[[C0]], you may miss body bytes that RIO has already read ahead. In this lab, RIO reads the request on the client fd, while [[A2]] receives the response on the origin server fd from the start. The two therefore never compete for the same input."
+  },
+  "[[O0]]先屏蔽相关信号，再 [[A1]]。[[C0]] 假如子进程刚创建就退出，[[A2]] 的处理函数可能先把它回收。父进程随后才执行 [[A3]]，表里就多了一个已经不存在的作业。屏蔽信号可以把处理推迟到登记完成之后。": {
+    "en": "[[O0]]Block the relevant signals before calling [[A1]].[[C0]] If the child exits as soon as it is created, the [[A2]] handler may reap it before the parent calls [[A3]]. The job table would then contain a job that no longer exists. Blocking the signal defers handling until registration is complete."
+  },
+  "[[A0]] 在调用报告失败时才有解释意义。信号处理函数里的系统调用也会修改它，所以进入时要保存，返回前恢复。本版 [[A1]] 用 [[A2]] 安装处理函数，并设置 [[A3]]，使部分被中断的阻塞调用自动重启。[[O4]][[A5]] 在处理函数正常返回后仍会返回 [[A6]]，并设置 [[A7]]。[[C4]] 这正是前台等待循环醒来重新检查的时机。": {
+    "en": "[[A0]] is meaningful only when a call reports failure. System calls in a signal handler can also change it, so save it on entry and restore it before returning. In this version, [[A1]] uses [[A2]] to install handlers and sets [[A3]] so that some interrupted blocking calls restart automatically. [[O4]]Even when the handler returns normally, [[A5]] still returns [[A6]] and sets [[A7]].[[C4]] This is when the foreground wait loop wakes up and rechecks the condition."
+  },
+  "[[O0]]写状态变化。[[C0]] 按题意列出读取的旧值、产生的新值和不应改变的状态。遇到条件执行时，把条件成立和不成立两种情况分开。": {
+    "en": "[[O0]]Write down the state changes.[[C0]] List the old values read, the new values produced, and the state that should remain unchanged, as specified in the problem. For conditional execution, consider the true and false cases separately."
+  },
+  "[[O0]]画文件表。[[C0]] 在 [[A1]] 前打开并继承的 fd 共享偏移，父子分别 [[A2]] 则各有偏移。从同一打开记录逐字节读时，每个进程只能拿到原字节序列中顺序递增的一部分。打印顺序不一定等于读的顺序。": {
+    "en": "[[O0]]Draw the open file table.[[C0]] Descriptors opened before [[A1]] and inherited by the child share an offset. If parent and child each call [[A2]] separately, they have independent offsets. When they read one byte at a time from the same open file description, each process gets a subsequence of the original bytes in order. The order in which bytes are printed need not match the order in which they were read."
+  },
+  "[[O0]]TLB 未命中与缺页之间没有必然关系。[[C0]] 页表项有效，补入 TLB 即可继续。TLB 命中只表示翻译记录可用，写一个缓存了只读权限的页面仍可触发保护型页故障。若在第 [[A1]] 级就发现表项不存在，本轮只读了 [[A2]] 个表项。内核处理故障和重试指令的代价另计。": {
+    "en": "[[O0]]A TLB miss does not necessarily imply a page fault.[[C0]] If the page table entry is valid, execution can continue after the translation is loaded into the TLB. A TLB hit only means that the translation is available. Writing to a page with cached read-only permissions can still trigger a protection fault. If an entry is found to be absent at level [[A1]], this walk reads only [[A2]] entries. The cost of handling the fault in the kernel and retrying the instruction is separate."
+  },
+  "若客户端每发一行都重新 [[A0]]，每轮都会取得一个新描述符。把新编号赋给 [[A1]] 只会覆盖变量的旧值，内核仍然保留先前未关闭的描述符。循环次数少时程序可能正常结束，次数一多就可能触及进程的描述符上限，使 [[A2]] 失败并报告 [[A3]]。": {
+    "en": "If the client calls [[A0]] again for every line it sends, it gets a new descriptor each time. Assigning the new number to [[A1]] overwrites only the variable. The kernel still holds any earlier descriptors that were never closed. The program may finish normally after a few iterations, but a longer run can hit the process's descriptor limit, causing [[A2]] to fail with [[A3]]."
+  },
+  "先登记再解锁，生产者才能知道有人在等。解锁后再睡眠，生产者才能取得锁并放入元素。被唤醒后还得重新拿锁、重新检查，因为另一个消费者可能先取走了刚放入的元素。[[O0]]这里的通知只表示条件可能改变。[[C0]] 上一种算法中的 [[A1]] 成功则已为当前消费者保留了一份元素，两种信号量的含义不同。": {
+    "en": "Register before unlocking so the producer knows someone is waiting. Unlock before sleeping so the producer can acquire the lock and insert an item. On waking, reacquire the lock and check again: another consumer may already have taken the new item. [[O0]]A notification here means only that the condition may have changed.[[C0]] In the preceding algorithm, a successful [[A1]] reserves an item for the current consumer. The semaphores serve different purposes."
+  },
+  "读者登记完就归还入口许可，因此更多读者可以加入。写者一旦占住入口，直到写完才归还。若它正在等老读者退出，后来的读者也得在入口外等。老读者离开时只调用 [[A0]]，因此能正常释放资源。": {
+    "en": "A reader returns the entry permit as soon as it registers, so more readers can join. Once a writer holds the permit, it keeps it until it finishes writing. If it is waiting for existing readers to leave, new readers must wait at the entrance too. Departing readers only call [[A0]], so they can still release the resource."
+  },
+  "[[O0]]死锁。[[C0]] 若写者抢先拿到入口和对象，读者可能等对象。不过写者完成后可以直接释放对象，既不需要读者组的计数锁，也不需要等待这个读者。这里没有产生新的循环等待。": {
+    "en": "[[O0]]Deadlock.[[C0]] If a writer acquires both the entry permit and the object first, a reader may have to wait for the object. But the writer can release it directly when done, without acquiring the reader count lock or waiting for that reader. This introduces no new circular wait."
+  },
+  "有些写者优先实现把当前正在读、正在写、已经等待的线程数分别记为 [[A0]]、[[A1]]、[[A2]]、[[A3]]。再用两个初值为 [[A4]] 的信号量 [[A5]]、[[A6]] 发送通知。计数和条件都在同一把 [[A7]] 下访问。": {
+    "en": "Some writer-preference implementations use [[A0]], [[A1]], [[A2]], and [[A3]] to count active readers, active writers, waiting readers, and waiting writers, respectively. Two semaphores, [[A5]] and [[A6]], both initialized to [[A4]], provide notifications. All accesses to the counts and conditions use the same [[A7]]."
+  },
+  "[[A0]] 把这个作业转到前台。Shell 等它退出或暂停后才继续读命令。此时按 Ctrl-Z 可以请求暂停，再用 [[A1]] 让它在后台继续运行。": {
+    "en": "[[A0]] brings this job to the foreground. The shell resumes reading commands only after the job exits or stops. Press Ctrl-Z to request a stop, then use [[A1]] to resume the job in the background."
+  },
+  "没有前台作业时，转发函数应直接返回。若查不到前台 PID 得到 [[A0]]，贸然执行 [[A1]] 就等价于 [[A2]]，目标会变成调用者自己的进程组。": {
+    "en": "If there is no foreground job, the forwarding function should return immediately. If the foreground PID lookup returns [[A0]], calling [[A1]] without checking would be equivalent to [[A2]] and would target the caller's own process group."
+  },
+  "[[O0]]相邻空间仍然不够。[[C0]] 如果这片区域已经到达堆尾，先尝试扩堆。仍然无法满足请求时，另找新块，复制成功后才释放旧块。": {
+    "en": "[[O0]]Adjacent space is still insufficient.[[C0]] If the region reaches the end of the heap, try extending the heap first. If the request still cannot be satisfied, find a new block and free the old one only after the copy succeeds."
+  },
+  "[[A0]] 允许重叠。与左侧空闲块合并后，数据要向低地址移动，目标区可能覆盖原区的一部分。必须在改写会覆盖源数据的元数据之前完成复制。": {
+    "en": "[[A0]] allows overlap. After coalescing with the free block on the left, the data must move to a lower address, so the destination may overlap part of the source. Finish copying before writing any metadata that would overwrite the source data."
+  },
+  "当 [[A0]] 和 [[A1]] 分别达到 [[A2]] 时，对应分项封顶。空间项超过上限的部分不能补偿吞吐损失。低于 [[A3]] 分的性能指数还会触发本版自动评分门槛。禁止根据轨迹身份切换策略。": {
+    "en": "The scores for [[A0]] and [[A1]] each reach their cap at [[A2]]. Utilization above the cap cannot offset a loss in throughput. A performance index below [[A3]] points also triggers the autograding cutoff for this version. Switching strategies based on the identity of the trace is prohibited."
+  },
+  "本实验要求接受 HTTP/1.0 和 HTTP/1.1 的 GET 请求，转发到源站时使用 HTTP/1.0。POST 属于可选功能。即使不支持某种请求，也必须让代理继续接受后续连接。基础、并发、缓存和真实页面分别占 [[A0]] 分。真实页面共十项，每项三分。": {
+    "en": "The lab requires the proxy to accept HTTP/1.0 and HTTP/1.1 GET requests and forward them to the origin server using HTTP/1.0. POST support is optional. Even when a request is unsupported, the proxy must keep accepting new connections. Basic functionality, concurrency, caching, and real web pages are worth [[A0]] points, respectively. The real-page tests comprise ten cases worth three points each."
+  },
   "查看[[O0]]块 [[A1]] 自己的脏位[[C0]]。若为 [[A2]]，下一级已有相同数据，可直接丢弃。若为 [[A3]]，最新内容只在这一行中，须先把旧块写回下一级。": {
     "en": "Check the [[O0]]dirty bit of block [[A1]][[C0]]. If it is [[A2]], the next lower level already has the same data, so the block can simply be discarded. If it is [[A3]], this line holds the latest contents, so the evicted block must first be written back to the next lower level."
   },
@@ -61,12 +142,6 @@
   },
   "合计 [[A0]] 次 hit、[[A1]] 次 miss、[[A2]] 次 eviction。最后一次缺失同时伴随淘汰。[[A3]] 的两次访问之间没有插入其他操作，所以第二次一定命中。该模拟器统计淘汰次数，若另有题目要求统计写回次数，还要看[[O4]]受害行的脏位[[C4]]。": {
     "en": "There are [[A0]] hits, [[A1]] misses, and [[A2]] evictions in total. The last miss also causes an eviction. No other operations occur between the two accesses to [[A3]], so the second access must hit. This simulator counts evictions. If another problem asks for the number of writebacks, you must also check the [[O4]]dirty bit of the victim line[[C4]]."
-  },
-  "[[O0]]先屏蔽相关信号，再 [[A1]]。[[C0]] 若孩子刚启动就退出，[[A2]] 可能抢在 [[A3]] 前被处理。先回收再登记，就会留下一个不存在的前台作业。": {
-    "en": "[[O0]]Block the relevant signals before calling [[A1]].[[C0]] If the child exits as soon as it starts, [[A2]] may be handled before [[A3]]. Reaping the child before recording it leaves a nonexistent foreground job in the table."
-  },
-  "若客户端提前断开，继续写可能产生 [[A0]] 或返回 [[A1]]。代理忽略 [[A2]]，检查读写返回值，结束出错的连接并释放资源。其他连接应继续服务。": {
-    "en": "If the client disconnects early, a subsequent write may raise [[A0]] or return [[A1]]. The proxy ignores [[A2]], checks the return values of reads and writes, closes the affected connection, and releases its resources. It should continue serving the other connections."
   },
   "两连通块大小分别为a和b，合并后增加的路径数为[[A0]]。": {
     "en": "Merging two connected components of sizes a and b increases the number of paths by [[A0]]."
@@ -320,9 +395,6 @@
   "[\"[[A0]] 可写 [[A1]]：负数的全一掩码与 [[A2]] 做或仍为 [[A3]]；零得到 [[A4]]；正数得到 [[A5]]。\",[[\"code\",\"sign(x)\",\"\"],[\"code\",\"(x >> 31) | !!x\",\"\"],[\"span\",\"111\",\"\"],[\"span\",\"−1-1−1\",\"\"],[\"span\",\"000\",\"\"],[\"span\",\"111\",\"\"]]]": {
     "en": "[[A0]] can be written as [[A1]]: the bitwise OR of a negative number's all-ones mask with [[A2]] is still [[A3]]; zero gives [[A4]]; a positive number gives [[A5]]."
   },
-  "[\"小班课的 [[A0]] 写法是：\",[[\"code\",\"absVal\",\"\"]]]": {
-    "en": "The recitation version of [[A0]] is:"
-  },
   "[\"[[A0]] 不改变原数，但产生用于判断正负和零的 CC。[[A1]] 跳过非正数；[[A2]] 在需要时增加计数。每八项结束后，两个指针各增加 [[A3]] 字节。\",[[\"code\",\"andq\",\"\"],[\"code\",\"jle\",\"\"],[\"code\",\"iaddq\",\"\"],[\"span\",\"8×8=648\\\\times8=648×8=64\",\"\"]]]": {
     "en": "[[A0]] leaves the original number unchanged but produces CC for judging positive, negative, and zero. [[A1]] skips non-positive numbers; [[A2]] increments the count when needed. After every eight items, both pointers advance by [[A3]] bytes."
   },
@@ -340,9 +412,6 @@
   },
   "[\"平均旋转等待半圈，是基于目标位置与当前角度无特别关联的模型；它不是完整一圈。课件例子为 [[A0]]、[[A1]]、平均寻道 [[A2]] ms，按统一单位计算：\",[[\"span\",\"R=7200R=7200R=7200\",\"\"],[\"span\",\"S=400S=400S=400\",\"\"],[\"span\",\"999\",\"\"]]]": {
     "en": "The average rotational wait of half a turn assumes the target position has no particular relation to the current angle; it is not a full rotation. The courseware example uses [[A0]], [[A1]], and an average seek time of [[A2]] ms; converting to consistent units:"
-  },
-  "[\"参数 [[A0]] 是浮点数的位表示，不能按普通整数乘除来计算浮点值。先提取字段：\",[[\"code\",\"uf\",\"\"]]]": {
-    "en": "The parameter [[A0]] is the bit representation of a floating-point number and cannot be multiplied or divided as an ordinary integer to obtain its float value. First, extract the fields:"
   },
   "[\"看分级计算的题目时要区分两种量。按固定周期的时钟沿计算，无冒险的单条指令经过 [[A0]] 级要 [[A1]]。如果题目采用逐级传播开销相加的口径，则计算 [[A2]]。各级均衡时两式一致，各级不均衡时，短阶段在固定时钟下仍要等到下一个沿。重新分级时应按题设允许的切分方式重算级数、每一级的组合延迟和寄存器开销，再分别计算延迟与稳态完成间隔。\",[[\"span\",\"kkk\",\"\"],[\"span\",\"kTclkkT_{\\\\mathrm{clk}}kTclk​\",\"\"],[\"span\",\"∑i(ti+r)\\\\sum_i(t_i+r)∑i​(ti​+r)\",\"\"]]]": {
     "en": "When working on stage-timing problems, distinguish two quantities. With a fixed clock period, an instruction without hazards passes through [[A0]] stages, taking [[A1]]. If the problem instead adds up per-stage propagation costs, compute [[A2]]. The two expressions agree when the stages are balanced; when they are not, a short stage under a fixed clock still waits for the next edge. When repartitioning, recompute the number of stages, each stage's combinational delay, and register overhead using the cuts allowed by the problem, then calculate the latency and the steady-state completion interval separately."
@@ -766,9 +835,6 @@
   },
   "[\"每条缓存行记录 tag 和最近使用时间 [[A0]]。时间为零表示无效，每次模拟访问先推进计数器。\",[[\"code\",\"last_used\",\"\"]]]": {
     "en": "Each cache line records a tag and the most recent use time [[A0]]. A time of zero means invalid, and each simulated access first advances the counter."
-  },
-  "[\"函数参数 [[A0]] 是源矩阵列数，[[A1]] 是源矩阵行数。原矩阵为 [[A2]]，结果是 [[A3]]。正确性要求 [[A4]]。C 数组按行优先存放，对固定的 [[A5]] 递增 [[A6]] 时，[[A7]] 连续读，[[A8]] 则按 [[A9]] 字节的步长写。\",[[\"code\",\"M\",\"\"],[\"code\",\"N\",\"\"],[\"code\",\"A[N][M]\",\"\"],[\"code\",\"B[M][N]\",\"\"],[\"span\",\"B[j][i]=A[i][j]B[j][i]=A[i][j]B[j][i]=A[i][j]\",\"\"],[\"span\",\"iii\",\"\"],[\"span\",\"jjj\",\"\"],[\"code\",\"A[i][j]\",\"\"],[\"code\",\"B[j][i]\",\"\"],[\"span\",\"4N4N4N\",\"\"]]]": {
-    "en": "The function parameters are [[A0]] for the source matrix's column count and [[A1]] for its row count. The original matrix is [[A2]] and the result is [[A3]]. Correctness requires [[A4]]. C arrays are stored in row-major order; for fixed [[A5]] and increasing [[A6]], [[A7]] reads consecutively while [[A8]] writes with a stride of [[A9]] bytes."
   },
   "[\"评分用 [[A0]] 的直接映射缓存，即 [[A1]] 组、每组一行、每行 [[A2]] 字节，容量为 [[A3]] KiB。一行可容纳 [[A4]] 个 [[A5]]。分块把访问限制在几行几列内，让刚带入的行尽早被用完。直接映射还要考虑 A 与 B 的行会不会落在同一组。\",[[\"span\",\"s=5,E=1,b=5s=5,E=1,b=5s=5,E=1,b=5\",\"\"],[\"span\",\"323232\",\"\"],[\"span\",\"323232\",\"\"],[\"span\",\"111\",\"\"],[\"span\",\"32/4=832/4=832/4=8\",\"\"],[\"code\",\"int\",\"\"]]]": {
     "en": "Grading uses a direct-mapped cache of [[A0]]: [[A1]] sets, one line per set, [[A2]] bytes per line, and a capacity of [[A3]] KiB. One line holds [[A4]] [[A5]]s. Blocking confines accesses to a few rows and columns so that lines just brought in are used up quickly. With direct mapping, also consider whether rows of A and B land in the same set."
@@ -1430,20 +1496,11 @@
   "Shell 在当前工作目录解释相对路径。[[A0]] 显示当前位置，[[A1]] 是当前目录，[[A2]] 是父目录，[[A3]] 是用户主目录，[[A4]] 是根目录。[[A5]] 切回上次所在目录。比如从 [[A6]] 进入 [[A7]] 后，[[A8]] 去 [[A9]]，直接执行 [[A10]] 则回到 [[A11]]。": {
     "en": "The shell interprets relative paths in the current working directory. [[A0]] displays the current location, [[A1]] is the current directory, [[A2]] is the parent directory, [[A3]] is the user's home directory, and [[A4]] is the root directory. [[A5]] switches back to the previous directory. For example, starting from [[A6]], enter [[A7]], then use [[A8]] to go to [[A9]]; executing [[A10]] directly returns to [[A11]]."
   },
-  "前者解包，后者仅列出 gzip 压缩包中的文件。[[A0]] 创建、[[A1]] 解开、[[A2]] 列表、[[A3]] 处理 gzip、[[A4]] 后接文件名": {
-    "en": "The former extracts archives, while the latter only lists files in a gzip archive. [[A0]] creates, [[A1]] extracts, [[A2]] lists, [[A3]] handles gzip, and [[A4]] is followed by the file name"
-  },
-  "在课程 Linux 环境中均可删除空目录。[[A0]] 会递归处理目录内容": {
-    "en": "Both commands can delete empty directories in the course Linux environment. [[A0]] recursively processes directory contents"
-  },
   "[[A0]] 中的 [[A1]]，第一位表示普通文件，后三组依次属于所有者、同组用户、其他用户。每组内读、写、执行的权值是 [[A2]]。[[A3]] 令三组权限分别为 [[A4]]、[[A5]]、[[A6]]。[[A7]] 在原权限基础上添加执行权限，受省略用户类别时的 [[A8]] 规则影响。目录的执行权限表示可穿过目录访问里面的路径。": {
     "en": "In [[A0]], [[A1]], the first character represents a regular file, and the following three groups correspond to the owner, users in the same group, and other users, respectively. Within each group, the weights for read, write, and execute are [[A2]]. [[A3]] sets the three permission groups to [[A4]], [[A5]], and [[A6]], respectively. [[A7]] adds execute permission to the original permissions and is affected by the [[A8]] rules when the user class is omitted. Execute permission for a directory allows traversal through it to access paths inside."
   },
   "后两行分别表示上传和下载。[[O0]]先读源，再读目的。[[C0]] 冒号后的路径在远端，最后一行的点是本地当前目录。[[A1]] 用小写 [[A2]] 指定端口，[[A3]] 用大写 [[A4]]，它的小写 [[A5]] 表示保留时间和权限等属性。": {
     "en": "The last two lines represent upload and download, respectively. [[O0]]Read the source first, then the destination.[[C0]] The path after the colon is on the remote side, and the dot in the last line is the current local directory. [[A1]] uses lowercase [[A2]] to specify the port; [[A3]] uses uppercase [[A4]], while its lowercase [[A5]] preserves attributes such as timestamps and permissions."
-  },
-  "整数题限制可用常量、运算符和运算次数，各题以 [[A0]] 为准。浮点题可以用条件和循环，处理的仍是 [[A1]] 里的编码。[[A2]] 核对写法与操作次数，[[A3]] 对照输出。表达式能算对和它符合题目的编码限制是两件事。": {
-    "en": "Integer problems restrict the available constants, operators, and number of operations, with [[A0]] governing each problem. Floating-point problems may use conditionals and loops, but still manipulate the encoding in [[A1]]. [[A2]] checks the syntax and operation count, while [[A3]] checks the output. Computing an expression correctly and complying with the problem's coding restrictions are two different things."
   },
   "以 [[A0]] 为例，它的低四位是 [[A1]]。取负时先取反再加一，最低的 [[A2]] 仍在第 [[A3]] 位，更高位全部反转。只看低八位，[[A4]]。这也解释了为什么输入全零时，[[A5]] 返回 [[A6]]。": {
     "en": "Take [[A0]] as an example; its lower four bits are [[A1]]. To negate a value, first invert it and then add one; the lowest [[A2]] remains at bit [[A3]], and all higher bits are inverted. Considering only the low eight bits, [[A4]]. This also explains why [[A5]] returns [[A6]] when the input is all zeros."
@@ -1475,12 +1532,6 @@
   "看常用寄存器、以十六进制看寄存器值、按有符号 [[A0]] 位解释低半部分": {
     "en": "Inspect commonly used registers, view register values in hexadecimal, and interpret the lower half as a signed [[A0]]-bit value"
   },
-  "给内存位置起变量名。若 [[A0]] 指向 [[A1]] 数组，[[A2]] 就是 [[A3]]。[[A4]] 只算表达式，[[A5]] 才去读相应内存。": {
-    "en": "Give memory locations variable names. If [[A0]] points to an [[A1]] array, [[A2]] is [[A3]]. [[A4]] only evaluates the expression, while [[A5]] actually reads the corresponding memory."
-  },
-  "若看到 [[A0]]，再加表基址并间接跳转，表项就是带符号的四字节相对位移。读出小端整数、符号扩展、加回表基址，再从落点沿实际路径计算。": {
-    "en": "If you see [[A0]], followed by adding the table base address and an indirect jump, the table entries are signed four-byte relative displacements. Read the little-endian integer, sign-extend it, add the table base address, and then follow the actual path from the landing point."
-  },
   "子函数的 [[A0]] 已经取走刚才的返回地址": {
     "en": "The callee's [[A0]] has already removed the return address"
   },
@@ -1511,12 +1562,6 @@
   "例如 [[A0]]，有两组，每组两行，每块 [[A1]] 字节。轨迹中的地址按十六进制读取，[[A2]] 表示十进制 [[A3]]。下面只列出被访问的第 [[A4]] 组，[[O5]]左边是最久未使用的块[[C5]]。": {
     "en": "For example, with [[A0]], there are two sets, each with two lines, and each block is [[A1]] bytes. Addresses in the trace are read in hexadecimal, and [[A2]] represents decimal [[A3]]. Below, only the accessed [[A4]]th set is shown; [[O5]]the leftmost block is the least recently used[[C5]]."
   },
-  "在 [[A0]] 中输入 [[A1]]，Shell 会创建孩子、登记后台作业，然后继续读命令。执行 [[A2]] 后，Shell 等它退出或暂停。整个实验的难点在于[[O3]]内核改变进程状态，Shell 还要让自己的作业表与之相符[[C3]]。": {
-    "en": "In [[A0]], entering [[A1]] causes the Shell to create a child, register a background job, and then continue reading commands. After [[A2]] is executed, the Shell waits for it to exit or stop. The challenge of this lab is that [[O3]]the kernel changes process state, and the Shell must keep its job table consistent with it[[C3]]."
-  },
-  "[[A0]] 拆出程序名、参数、重定向和后台标记。[[A1]] 先判断是不是内建命令。[[A2]]、[[A3]]、[[A4]]、[[A5]]、[[A6]] 要读写当前 Shell 的状态，由 Shell 自己处理。外部程序通过 [[A7]] 和 [[A8]] 启动。本版不搜索 [[A9]]，要给可用的绝对或相对路径。支持同时用 [[A10]] 和 [[A11]]，没有实现一般管道。": {
-    "en": "[[A0]] parses out the program name, arguments, redirections, and background flag. [[A1]] first checks whether it is a built-in command. [[A2]], [[A3]], [[A4]], [[A5]], and [[A6]] must read and modify the current Shell state, so the Shell handles them itself. External programs are started via [[A7]] and [[A8]]. This version does not search [[A9]], so a valid absolute or relative path must be provided. Simultaneous use of [[A10]] and [[A11]] is supported, but general pipelines are not implemented."
-  },
   "[[O0]]父进程登记作业。[[C0]] 本版父进程也尝试 [[A1]]，缩小父子调度顺序带来的时间窗口。后台作业登记为 BG，前台作业登记为 FG。前台等待期间，只有临时放开信号，处理函数才有机会更新状态。": {
     "en": "[[O0]]The parent registers the job.[[C0]] In this version, the parent also tries [[A1]] to reduce the race window caused by parent-child scheduling order. Background jobs are registered as BG, and foreground jobs as FG. During a foreground wait, the handler can update state only when signals are temporarily unblocked."
   },
@@ -1528,9 +1573,6 @@
   },
   "[[A0]] 读取作业表时同样需要保护。否则刚查到的一项可能被另一个处理函数删除。[[A1]] 让后续命令不受通常的挂断动作影响，本版在子进程执行 [[A2]] 前设置 [[A3]] 为 [[A4]]。[[A5]] 决定 Shell 是否等待，可以独立于 [[A6]] 使用。": {
     "en": "Reading the job table with [[A0]] also requires protection. Otherwise, an entry just found may be deleted by another handler. [[A1]] allows subsequent commands to ignore the usual hangup action. In this version, before the child executes [[A2]], it sets [[A3]] to [[A4]]. [[A5]] determines whether the Shell waits and can be used independently of [[A6]]."
-  },
-  "普通信号可能合并。三个孩子先后退出，父进程可能只收到一次 [[A0]]，但仍有三份退出状态。处理函数循环调用 [[A1]]。[[A2]] 表示任意孩子，[[A3]] 让它在仍有孩子但没有可报告事件时返回 [[A4]]，[[A5]] 还报告停止。返回正 PID 才能处理本次的 [[A6]]。没有可等待的孩子时返回 [[A7]]，[[A8]] 为 [[A9]]。": {
-    "en": "Standard signals may be coalesced. If three children exit in succession, the parent may receive [[A0]] only once, but three exit statuses remain. The handler calls [[A1]] in a loop. [[A2]] represents any child, [[A3]] makes it return [[A4]] when children remain but no events can be reported, and [[A5]] also reports stopped children. A positive PID must be returned before the current [[A6]] can be handled. It returns [[A7]] when no children can be waited for, and [[A8]] is [[A9]]."
   },
   "题目使用 [[A0]] 时可收到，不能把已经设成 FG 的作业覆盖成 BG": {
     "en": "This can be received when the assignment uses [[A0]]; a job already marked FG must not be changed to BG."
@@ -1609,5 +1651,269 @@
   },
   "第六关先检查输入是 1～6 的排列，再按原链表位置选节点，按输入顺序重接 next，最后要求当前 value 大于等于下一 value。链表地址不一定连续，不能用节点地址大小替代 value 排序；本次版本直接使用输入编号，没有额外的 [[A0]] 变换。": {
     "en": "In stage six, first check that the input is a permutation of 1-6, then select nodes according to the original linked list positions, reconnect the next pointers in the order of the input, and finally require that the current value is greater than or equal to the next value. The linked list addresses are not necessarily contiguous, so you cannot use node address size instead of value sorting; in this version, the input number is used directly without additional [[A0]] transformation."
+  },
+  "计算条件码时先根据指令后缀截取参与运算的位数，再分别判断无符号进位、截断后的零值和符号、有符号溢出。最后才处理寄存器写回。例如 [[A0]] 写 [[A1]] 会把 [[A2]] 高半部清零，[[O3]]原高半部不参与这次加法，也不影响这次的条件码[[C3]]。": {
+    "en": "When determining condition codes, first use the instruction suffix to select the operand width, then separately determine unsigned carry, whether the truncated result is zero, its sign, and signed overflow. Handle the register write-back last. For example, [[A0]] writes [[A1]] and clears the upper half of [[A2]]; [[O3]]the original upper half neither participates in this addition nor affects these condition codes[[C3]]."
+  },
+  "[[O0]]由数据来源推译码和 ALU。[[C0]] 读取寄存器要选 [[A1]]，立即数走 [[A2]]，固定增量可以由硬件直接提供。减法按 [[A3]] 选两个输入。": {
+    "en": "[[O0]]Derive decoding and ALU behavior from the data sources.[[C0]] Register reads select [[A1]], immediates use [[A2]], and fixed increments can be supplied directly by hardware. For subtraction, choose the two inputs to compute [[A3]]."
+  },
+  "[[O0]]确定下一条 PC。[[C0]] 条件改变寄存器的值未必改变控制流。只有题意要求转移时，才需要在顺序地址以外再选目标。": {
+    "en": "[[O0]]Determine the next PC.[[C0]] Conditionally changing a register's value does not necessarily change control flow. Only select a target other than the sequential address when the problem requires a transfer of control."
+  },
+  "例如把“条件成立时让 [[A0]] 减一”编码成首字节和 [[A1]]。取指长度为 [[A2]]，只读 [[A3]]。ALU 用寄存器旧值减常数 [[A4]]，[[A5]] 指定判断条件。[[O6]]用旧 CC 判断是否执行，再按指令规定决定是否写新 CC。[[C6]] 条件失败时应禁止寄存器写回，不能把零写进去。": {
+    "en": "For example, encode \"decrement [[A0]] when the condition holds\" as a first byte followed by [[A1]]. The instruction length is [[A2]] bytes, and only [[A3]] is read. The ALU subtracts the constant [[A4]] from the old register value, and [[A5]] specifies the condition. [[O6]]Use the old CC to determine whether to execute, then follow the instruction definition to decide whether to write new CC.[[C6]] If the condition fails, register write-back must be disabled; do not write zero."
+  },
+  "设每个元素需要 [[A0]] 次第 [[A1]] 类操作，处理器每周期最多发出 [[A2]] 次该类操作。跨迭代依赖的延迟为 [[A3]]，均匀分给 [[A4]] 个独立累加器。若不同部件可并行工作，理想稳态下有": {
+    "en": "Suppose each element requires [[A0]] operations of type [[A1]], and the processor can issue at most [[A2]] operations of that type per cycle. The loop-carried dependency has latency [[A3]], divided evenly among [[A4]] independent accumulators. If different units can operate in parallel, the ideal steady state gives"
+  },
+  "对整个程序，若原时间中比例 [[A0]] 的工作能由 [[A1]] 个核心理想均分，剩余部分串行，阿姆达尔定律给出加速比 [[A2]]。只要仍有串行部分，增加核心数的收益就有上限。": {
+    "en": "For the whole program, if a fraction [[A0]] of the original work can be divided evenly among [[A1]] cores, with the remainder serial, Amdahl's law gives a speedup of [[A2]]. As long as a serial portion remains, additional cores provide bounded benefit."
+  },
+  "共享库的装载地址可以随运行变化。典型的 x86-64 ELF 程序在本模块里保留一段可跳转的代码和一张可填写地址的表。[[O0]]PLT（过程链接表）里放跳转指令，GOT（全局偏移表）里放地址等数据。[[C0]]": {
+    "en": "The load address of a shared library can vary from run to run. A typical x86-64 ELF program contains a short sequence of jump instructions and a table whose address entries can be filled in within this module. [[O0]]The PLT (Procedure Linkage Table) contains jump instructions, while the GOT (Global Offset Table) contains addresses and other data.[[C0]]"
+  },
+  "读反汇编时先定位 [[A0]]，再看间接跳转后的 [[A1]]。[[O2]]下一条指令地址加有符号位移，得到 GOT 槽位的地址[[C2]]，再读这个槽位才得到跳转目标。若给出表基址和表项大小，用 [[A3]] 求下标。传统布局常见 PLT 项为 [[A4]] 字节，GOT 项为 [[A5]] 字节，保留项也占位置，应按题图给出的基址计算。动态链接器路径可在 [[A6]] 的 [[A7]] 信息中查看。": {
+    "en": "When reading disassembly, first locate [[A0]], then inspect the [[A1]] following the indirect jump. [[O2]]Add the signed displacement to the address of the next instruction to obtain the GOT slot's address[[C2]], then read that slot to obtain the jump target. If the table base and entry size are given, use [[A3]] to calculate the index. Traditional layouts commonly use [[A4]]-byte PLT entries and [[A5]]-byte GOT entries. Reserved entries also occupy space, so calculate from the base addresses given in the problem figure. The dynamic linker path is shown in the [[A7]] information from [[A6]]."
+  },
+  "缺页处理程序自己也要取指、访问数据和使用内核栈。处理异常时若又遇到一个可独立解决的故障，处理器可以先处理后一个，再回来继续。[[O0]]出现两次异常并不自动构成双重故障（double fault）。[[C0]] 在 x86 上，处理器试图递送前一个异常时又发生某些无法按顺序处理的异常组合，才会报告双重故障。": {
+    "en": "The page-fault handler itself must fetch instructions, access data, and use the kernel stack. If another independently resolvable fault occurs while handling an exception, the processor can handle the newer fault first and then resume. [[O0]]Two exceptions do not automatically constitute a double fault.[[C0]] On x86, a double fault is reported only for certain exception combinations in which a second exception occurs while the processor is attempting to deliver the first and they cannot be handled sequentially."
+  },
+  "判断次数时，把信号产生次数、处理函数进入次数、[[A0]] 成功次数和总调用次数分别记下来。屏蔽期间产生的同种普通信号会合并，已经递送完再产生则能再次递送。处理函数中的计数器若在循环外，通常数的是通知次数。若放在 [[A1]] 返回正 PID 的循环体里，数的是成功处理的子进程状态数。": {
+    "en": "When counting, separately record the number of signals generated, handler invocations, successful [[A0]] calls, and total calls. Ordinary signals of the same type generated while blocked coalesce; another signal generated after delivery can be delivered again. A handler counter outside the loop normally counts notifications. A counter inside the loop that runs when [[A1]] returns a positive PID counts successfully processed child-state changes."
+  },
+  "[[O0]]画进程树。[[C0]] 每次成功 [[A1]] 都复制当时的私有变量和用户态缓冲区。只沿实际执行到下一次 [[A2]] 的分支继续分叉。": {
+    "en": "[[O0]]Draw the process tree.[[C0]] Each successful [[A1]] copies the private variables and user-space buffers as they are at that time. Continue branching only along paths that actually execute another [[A2]]."
+  },
+  "[[O0]]按字节区间覆盖。[[C0]] 若父子分别打开同一文件，都从偏移 [[A1]] 写，假设没有截断和追加，先写 [[A2]]、后写 [[A3]]，最终得到 [[A4]]。较短的一次写只覆盖开头，不能删除旧的尾部。": {
+    "en": "[[O0]]Track overwrites by byte range.[[C0]] If parent and child open the same file separately and both write from offset [[A1]], assuming no truncation or appending, writing [[A2]] followed by [[A3]] leaves [[A4]]. The shorter write overwrites only the beginning; it does not remove the old tail."
+  },
+  "以下只算一次不跨页的读数据操作，页面已驻留、权限允许，不计取指、硬件页表遍历缓存、写回和状态位更新。若用了 [[A0]] 级页表，命中时已有 PPN，未命中时要依次读 [[A1]] 个页表项。": {
+    "en": "Consider only one data read that does not cross a page boundary, with the page resident and access permitted. Do not count instruction fetches, hardware page-walk cache accesses, write-backs, or status-bit updates. With an [[A0]]-level page table, a TLB hit already provides the PPN; a TLB miss requires reading [[A1]] page-table entries in sequence."
+  },
+  "例如四级页表遍历中，前三个表项在 Cache 命中，第四个表项和目标数据都必须到 DRAM 才能取到，则上表仍计 [[A0]] 次，但真正读 DRAM 只有 [[A1]] 次。若只是查出物理地址，尚未访问目标数据，还要去掉最后那一次。": {
+    "en": "For example, during a four-level page-table walk, suppose the first three entries hit in the cache, while the fourth entry and target data must both be fetched from DRAM. The table still records [[A0]] memory-hierarchy accesses, but only [[A1]] accesses read from DRAM. If only the physical address is obtained and the target data is not accessed, omit the final access."
+  },
+  "若题目直接给页号，左移 [[A0]] 位得到页起点。若题目给出含标志的完整页表项，要按题设取出地址字段。在普通 [[A1]] 小页模型下，低 [[A2]] 位标志要先清掉，再用[[O3]]下一段索引乘表项字节数[[C3]]定位下一级表项。只有最后取得数据页基址时才加页内偏移。": {
+    "en": "If the problem gives the page number directly, shift it left by [[A0]] bits to obtain the page start. If it gives a complete page-table entry containing flags, extract the address field as specified. In the ordinary [[A1]] small-page model, first clear the low [[A2]] flag bits, then locate the next-level entry using [[O3]]the next index field multiplied by the size of a page-table entry[[C3]]. Add the page offset only after the final data-page base address has been obtained."
+  },
+  "设堆里共有 [[A0]] 个物理块。释放某块时，头部大小足以向后找下一块。向前走却需要前块大小，因为前块可能很长，也可能很短。": {
+    "en": "Suppose the heap contains [[A0]] physical blocks. When a block is freed, the size stored in its header is sufficient to find the next block. Finding the previous block requires that block's size, since it may be long or short."
+  },
+  "只有空闲块有尾部时，先查当前头部的 [[A0]]。前块已分配时，它末尾的字节属于用户，恰好长得像一个大小字段也不能用。前块确实空闲时，才根据它的尾部向前定位。": {
+    "en": "In a design where only free blocks have footers, first check [[A0]] in the current block's header. If the previous block is allocated, the bytes at its end belong to the user and cannot be used even if they happen to look like a size field. Only if the previous block is actually free should its footer be used to locate it."
+  },
+  "设正请求为 [[A0]] 字节，头尾总开销为 [[A1]]，对齐量为 [[A2]]，最小块为 [[A3]]。若按最小合规尺寸分配，则": {
+    "en": "Let a positive request have size [[A0]] bytes, with total header and footer overhead [[A1]], alignment [[A2]], and minimum block size [[A3]]. If the smallest valid block size is used, then"
+  },
+  "同一档的块大小固定，利用率随请求增大而上升。因此只需比较每一档的最小正请求。比如对齐量为 [[A0]]、头尾各 [[A1]] 字节、最小块为 [[A2]] 字节，则前两档的起点是 [[A3]] 和 [[A4]]，以后各档起点继续增大，最低为 [[A5]]。若分割余量不足而整块分出，分母要改用实际得到的块大小。": {
+    "en": "Within each size class, the block size is fixed and utilization increases with request size. Therefore, compare only the smallest positive request in each class. For example, with alignment [[A0]], header and footer sizes of [[A1]] bytes each, and minimum block size [[A2]] bytes, the smallest requests in the first two classes give utilizations [[A3]] and [[A4]]. Later classes start at higher utilizations, so the minimum is [[A5]]. If the remainder is too small to split and the entire block is allocated, use the actual allocated block size in the denominator."
+  },
+  "即使每轮都正确关闭，大量短连接仍可能受临时端口和 [[A0]] 影响。主动关闭的一端通常会保留一段时间的 TCP 状态。[[O1]]描述符已经释放和内核还保留连接状态可以同时成立。[[C1]] 排查时，先数一轮循环中新建和关闭的描述符，检查每条退出路径是否都释放了它负责的资源。": {
+    "en": "Even if every iteration closes its descriptor correctly, many short-lived connections can still be affected by ephemeral ports and [[A0]]. The side that initiates the close normally retains TCP state for some time. [[O1]]A released descriptor and retained kernel connection state can coexist.[[C1]] When troubleshooting, first count descriptors created and closed in one iteration, then check that every exit path releases the resources for which it is responsible."
+  },
+  "进程版与线程版都可以把整数 [[A0]] 交给另一个执行者。能否在主循环里立刻 [[A1]]，要看描述符表有几张。": {
+    "en": "Both the process and thread versions can pass the integer [[A0]] to another execution context. Whether the main loop can immediately call [[A1]] depends on how many descriptor tables exist."
+  },
+  "[[A0]] 能解决整数数组第一次累加前未清零的问题，不能保护并发自增。[[A1]] 保证主线程汇总时工作线程已经完成，也不能阻止两个工作线程在运行中相互覆盖。": {
+    "en": "[[A0]] can initialize the integer array to zero before the first accumulation, but it cannot make concurrent increments safe. [[A1]] ensures that worker threads have finished before the main thread aggregates the results, but it cannot prevent workers from overwriting each other while running."
+  },
+  "[[O0]]交换两条操作时，先检查有没有新的等待。[[C0]] 满队列时，生产者若持锁等空位，消费者也无法取走元素。若已完成写入，只交换 [[A1]] 与 [[A2]]，简单队列仍能保持互斥。消费者即使被提前唤醒，也得等生产者释放锁才能取元素。生产者执行解锁前已无需再等其他资源。": {
+    "en": "[[O0]]When swapping two operations, first check whether this introduces any new waiting.[[C0]] With a full queue, if the producer holds the lock while waiting for an empty slot, the consumer cannot remove an item. Once the write is complete, swapping only [[A1]] and [[A2]] still preserves mutual exclusion in the simple queue. Even if the consumer wakes early, it must wait for the producer to release the lock before removing an item. The producer no longer needs any other resource before unlocking."
+  },
+  "有些实现用整数 [[A0]] 表示真实的元素数，另用初值为零的信号量通知睡眠中的消费者。这时消费者必须在锁内检查 [[A1]]。下面是这类实现中消费者的等待部分，[[A2]] 记录已登记等待的消费者数。": {
+    "en": "Some implementations use the integer [[A0]] for the actual item count and a separate zero-initialized semaphore to notify sleeping consumers. Consumers must then check [[A1]] while holding the lock. The following is the consumer waiting portion of such an implementation; [[A2]] records the number of consumers registered as waiting."
+  },
+  "实际完成时间等于[[O0]]成功取得全部资源的时刻加服务时长[[C0]]。等待时间不能计入读写时长。若题目没有说明 FIFO，不能只按到达先后确定被唤醒的线程。": {
+    "en": "The actual completion time is [[O0]]the time at which all resources have been successfully acquired plus the service time[[C0]]. Waiting time is not part of the read/write service time. Unless the problem specifies FIFO, arrival order alone does not determine which thread is awakened."
+  },
+  "[[O0]]互斥。[[C0]] 首位读者仍要拿到 [[A1]] 才能读，写者也必须取得同一份许可。读写互斥仍成立。": {
+    "en": "[[O0]]Mutual exclusion.[[C0]] The first reader must still acquire [[A1]] before reading, and a writer must acquire the same permit. Reader-writer mutual exclusion still holds."
+  },
+  "[[O0]]先后次序。[[C0]] 某个读者可能刚放开入口还没登记，后到的写者就先取得了对象。原来“通过入口后先完成登记”的保证已经消失。": {
+    "en": "[[O0]]Ordering.[[C0]] A reader may have just released the entry permit but not yet registered when a later writer acquires the object. The original guarantee that a reader registers immediately after passing through the entry no longer holds."
+  },
+  "[[O0]]指定接收者不保证每一次发送都能被统计到。[[C0]] 同种普通信号在待处理期间仍可能合并。另一个常见误区是用 [[A1]] 替代同步。它不能保证两个线程对共享计数器的读改写互斥，也不能防止处理函数重入不安全的库函数。": {
+    "en": "[[O0]]Designating a recipient does not guarantee that every send will be counted.[[C0]] Ordinary signals of the same type can still coalesce while pending. Another common mistake is using [[A1]] instead of synchronization. It cannot make two threads' read-modify-write operations on a shared counter mutually exclusive, nor can it prevent a handler from reentering a non-reentrant library function."
+  },
+  "[[O0]]目录权限要针对操作判断。[[C0]] [[A1]] 允许列出名字，[[A2]] 允许按名字查找目录项、穿过该目录，[[A3]] 配合 [[A4]] 通常允许增删目录项。删除文件主要看父目录的权限，文件本身只读也可能被删除。": {
+    "en": "[[O0]]Directory permissions must be evaluated for each operation.[[C0]] [[A1]] allows listing names, [[A2]] allows looking up directory entries by name and traversing the directory, and [[A3]] together with [[A4]] usually allows adding or removing entries. Deleting a file depends primarily on the parent directory's permissions; the file itself may be read-only and still be deleted."
+  },
+  "[[A0]] 指定创建文件时要清掉哪些权限位。若程序请求权限为 [[A1]]，常规权限结果为 [[A2]]。例如 [[A3]] 时，普通文件请求 [[A4]] 得到 [[A5]]，目录请求 [[A6]] 得到 [[A7]]。[[O8]]掩码只清位，不会给原来没有的权限加位。[[C8]]": {
+    "en": "[[A0]] specifies which permission bits to clear when creating a file. If the program requests mode [[A1]], the resulting permission bits are [[A2]]. For example, with [[A3]], a regular-file request for [[A4]] yields [[A5]], while a directory request for [[A6]] yields [[A7]]. [[O8]]The mask only clears bits; it cannot add permissions that were not requested.[[C8]]"
+  },
+  "Shell 默认把描述符 [[A0]] 分别用作标准输入、标准输出、标准错误。[[A1]] 让描述符 [[A2]] 引用[[O3]]执行这一操作时[[C3]]描述符 [[A4]] 所指的对象。之后重新设置 [[A5]]，不会让 [[A6]] 跟着改变。": {
+    "en": "The shell uses descriptors [[A0]] for standard input, standard output, and standard error by default. [[A1]] makes descriptor [[A2]] refer to the object to which descriptor [[A4]] refers [[O3]]when this operation is performed[[C3]]. Reassigning [[A5]] afterward does not make [[A6]] follow it."
+  },
+  "[[A0]] 能列出运行时解析到的依赖及路径。在本课 Ubuntu 环境中它由 [[A1]] 提供。若题目明确限定 GNU binutils，可用 [[A2]] 或 [[A3]] 查直接依赖项 [[A4]]。": {
+    "en": "[[A0]] can list the dependencies resolved at runtime and their paths. In this course's Ubuntu environment, it is provided by [[A1]]. If the problem restricts the tools to GNU binutils, use [[A2]] or [[A3]] to inspect the [[A4]] entries for direct dependencies."
+  },
+  "[[O0]]目标文件不存在，或有普通依赖的修改时间晚于它时，通常需要重建。[[C0]] 只在源码里写 [[A1]]，上面的简单规则并不会自动知道这个关系。可另写 [[A2]]，也可让编译器用 [[A3]] 生成依赖文件，再由 Makefile 引入。": {
+    "en": "[[O0]]A target file usually needs to be rebuilt when it does not exist or when an ordinary dependency has a later modification time.[[C0]] Writing [[A1]] in the source does not make the simple rule above infer that dependency automatically. You can also write [[A2]], or have the compiler generate dependency files with [[A3]] and include them from the Makefile."
+  },
+  "[[O0]]浮点题[[C0]]可以写条件和循环，但不能直接做浮点运算。函数收到一个 [[A1]]，它的 [[A2]] 位恰好是一个单精度浮点数的编码。要按 IEEE 754 拆出符号、阶码和小数部分，才能实现乘二、转整数或比较大小。": {
+    "en": "[[O0]]Floating-point problems[[C0]] allow conditions and loops, but not direct floating-point operations. The function receives a [[A1]] whose [[A2]] bits are exactly the encoding of a single-precision floating-point number. You must extract the sign, exponent, and fraction fields according to IEEE 754 to implement doubling, conversion to an integer, or comparison."
+  },
+  "[[O0]]掩码[[C0]]是用来选择某些位的位串。比如 [[A1]] 保留最低八位，因为低八位与 [[A2]] 做与运算后保持原值，更高位与 [[A3]] 做与运算后都变成零。下面多数技巧都可以先看一位会发生什么，再推广到整串。": {
+    "en": "[[O0]]A mask[[C0]] is a bit string used to select certain bits. For example, [[A1]] retains the lowest eight bits: ANDing those bits with [[A2]] preserves them, while ANDing the higher bits with [[A3]] clears them. Most of the techniques below can be understood by first considering one bit and then generalizing to the whole string."
+  },
+  "[[O0]]最小负数是取负的特殊点。[[C0]] [[A1]] 位补码能表示 [[A2]]，却不能表示正的 [[A3]]。在实验的定宽位模式下，对最小负数取反加一又得到原位串。因此 [[A4]] 需要排除这个输入。": {
+    "en": "[[O0]]The most negative number is a special case for negation.[[C0]] A [[A1]]-bit two's complement representation can represent [[A2]] but not positive [[A3]]. In the lab's fixed-width bit representation, complementing the most negative number and adding one produces the original bit string. Therefore, [[A4]] must exclude this input."
+  },
+  "减半时还要看舍入后的进位。原编码为 [[A0]] 时，阶码为 [[A1]]，小数域全一。恢复隐含位后有 [[A2]] 个一，右移得 [[A3]]，向偶数舍入再加一，结果为 [[A4]]，恰好回到最小正规格化正数。若在舍入后强行把结果与 [[A5]] 相与，就会把本应进入阶码的进位清掉。": {
+    "en": "When halving, you must also account for a carry caused by rounding. When the original encoding is [[A0]], the exponent is [[A1]] and the fraction field is all ones. Restoring the implicit bit produces [[A2]] ones; shifting right gives [[A3]], and round-to-even adds one, producing [[A4]], the smallest positive normal number. If you forcibly AND the rounded result with [[A5]], you clear the carry that should have entered the exponent field."
+  },
+  "[[A0]] 的移位方向取决于小数点位置。恢复隐含位后的整数为 [[A1]]，原数的绝对值为 [[A2]]。所以 [[A3]] 时右移、[[A4]] 时不动、[[A5]] 时左移。右移时直接舍弃低位，再按符号取正负，得到向零截断的整数。": {
+    "en": "The shift direction in [[A0]] depends on the position of the binary point. After restoring the implicit bit, the integer is [[A1]], and the original number's absolute value is [[A2]]. Thus, shift right when [[A3]], do not shift when [[A4]], and shift left when [[A5]]. A right shift discards the low bits; applying the sign then produces an integer truncated toward zero."
+  },
+  "例如，看到程序连续读了六个整数，还要弄清第一项有什么限制、后面的每一项由前面哪几项算出、循环检查到哪里才结束。[[O0]]同名关卡可以换常量，也可以换算法，判断依据是这份程序实际执行的指令。[[C0]]": {
+    "en": "For example, if the program reads six integers in succession, you must still determine any restriction on the first item, which preceding items determine each later item, and where the loop terminates. [[O0]]Phases with the same name can use different constants or even different algorithms; the actual instructions executed by this program are the basis for judgment.[[C0]]"
+  },
+  "源码级单步依赖调试信息，一行 C 可能对应多条机器指令。只有反汇编时用 [[A0]] 和 [[A1]] 更直观。[[A2]] 在执行到指定位置时停下，[[A3]] 在表达式的值发生变化时停下。[[A4]] 列调用栈，[[A5]] 选当前帧，[[A6]] 选调用者帧。切换观察的帧不会让程序真的返回上一层。": {
+    "en": "Source-level stepping depends on debug information, and one line of C may correspond to multiple machine instructions. When only disassembly is available, [[A0]] and [[A1]] are more intuitive. [[A2]] stops at the specified location, while [[A3]] stops when the expression's value changes. [[A4]] lists the call stack, [[A5]] selects the current frame, and [[A6]] selects the caller's frame. Switching the observed frame does not actually return the program to the caller."
+  },
+  "[[A0]] 从同一地址起读六个八字节值，按十六进制显示，共 [[A1]] 字节。[[A2]] 则只读 [[A3]] 字节。若内存里存的是六个 [[A4]]，用前者会把相邻的两个整数合在一起显示，还会继续读到数组以外。": {
+    "en": "[[A0]] reads six eight-byte values starting at the same address and displays them in hexadecimal, for a total of [[A1]] bytes. [[A2]] reads only [[A3]] bytes. If memory contains six [[A4]] values, the former combines adjacent pairs of integers in the display and continues reading beyond the array."
+  },
+  "[[A0]] 把文件名交给程序。程序忽略空行，先读文件，读到 EOF 后再读标准输入，所以可以把前面已完成的行保存在文件中，后面继续手动输入。[[A1]] 则由 Shell 把标准输入本身换成文件，到文件末尾时没有自动切回键盘这一步。": {
+    "en": "[[A0]] passes the filename to the program. The program ignores blank lines, reads the file first, and then reads standard input after EOF, so completed input lines can be saved in the file before you continue entering lines manually. With [[A1]], the shell replaces standard input itself with the file; at end of file, it does not automatically switch back to the keyboard."
+  },
+  "GDB 的 [[A0]]、[[A1]] 切换显示布局。[[A2]] 在每次停下时显示下一条指令": {
+    "en": "GDB's [[A0]] and [[A1]] switch the display layout. [[A2]] displays the next instruction whenever the program stops."
+  },
+  "[[O0]]找输入。[[C0]] [[A1]] 从 [[A2]] 中按格式串 [[A3]] 提取数据，写进 [[A4]] 和 [[A5]]。调用前，[[A6]] 和 [[A7]] 分别指向输入串和格式串，[[A8]]、[[A9]] 指向两个结果要存放的位置。": {
+    "en": "[[O0]]Find the input.[[C0]] [[A1]] extracts data from [[A2]] according to format string [[A3]] and writes it to [[A4]] and [[A5]]. Before the call, [[A6]] and [[A7]] point to the input string and format string, respectively, and [[A8]] and [[A9]] point to the locations where the two results will be stored."
+  },
+  "[[O0]]看读到了几项。[[C0]] 返回后 [[A1]] 保存成功赋值的项数。若 [[A2]] 后的 [[A3]] 跳向失败分支，就说明只读到一项也不够，至少要成功读出两项。": {
+    "en": "[[O0]]Check how many items were read.[[C0]] After the call returns, [[A1]] holds the number of successfully assigned items. If the [[A3]] after [[A2]] jumps to the failure branch, reading only one item is insufficient; at least two items must be read successfully."
+  },
+  "[[O0]]判断哪条路能继续。[[C0]] [[A1]] 按 [[A2]] 设置标志。[[A3]] 做无符号比较，负下标按无符号解释会变成很大的数，常与超出上界的下标一起被排除。[[A4]] 做有符号比较。进入某个分支后，还要查看各分支汇合处有没有新的条件。": {
+    "en": "[[O0]]Determine which path can continue.[[C0]] [[A1]] sets the flags according to [[A2]]. [[A3]] performs an unsigned comparison; a negative index interpreted as unsigned becomes a very large number and is often rejected together with indices above the upper bound. [[A4]] performs a signed comparison. After entering a branch, also check whether the branch merge point imposes any further conditions."
+  },
+  "[[A0]] 用[[O1]]下一条指令地址[[C1]]加位移得到表首 [[A2]]。": {
+    "en": "[[A0]] adds the displacement to [[O1]]the address of the next instruction[[C1]] to obtain the table base [[A2]]."
+  },
+  "[[A0]] 将位移加回 [[A1]]，得到跳转目标。若表项字节为 [[A2]]，其值为 [[A3]]，目标在 [[A4]]。下标只用于找到表项，不能再额外加一次 [[A5]]。": {
+    "en": "[[A0]] adds the displacement back to [[A1]], producing the jump target. If the table-entry bytes are [[A2]], their value is [[A3]] and the target is at [[A4]]. The index is used only to locate the table entry; do not add [[A5]] a second time."
+  },
+  "若汇编直接从八字节表项取地址并跳转，就按绝对地址表解释。判断依据是[[O0]]加载宽度、扩展方式、之后有没有加基址[[C0]]，不能只看间接跳转这一条。": {
+    "en": "If the assembly loads an address directly from an eight-byte table entry and jumps to it, interpret the table as an absolute-address table. The decision depends on [[O0]]the load width, the extension method, and whether a base address is added afterward[[C0]], not merely on the presence of an indirect jump."
+  },
+  "例如 [[A0]] 和 [[A1]] 的前三个字节相同，[[A2]] 的上限为 [[A3]] 时返回零。上限为 [[A4]] 时会比较 [[A5]] 与 [[A6]]，返回负值。[[O7]]字符 [[A8]] 的编码为 [[A9]]，字符串终止符 [[A10]] 的编码为 [[A11]]。[[C7]]": {
+    "en": "For example, the first three bytes of [[A0]] and [[A1]] are identical, so [[A2]] returns zero when the limit is [[A3]]. When the limit is [[A4]], it compares [[A5]] with [[A6]] and returns a negative value. [[O7]]The character [[A8]] has encoding [[A9]], and the string terminator [[A10]] has encoding [[A11]].[[C7]]"
+  },
+  "[[A0]] 把每个两位十六进制数解释为一个字节，数与数之间用空白分隔。写出 [[A1]] 才表示一个值为零的字节。文本中分隔数字的空格不计入输出，转换工具也不会替用户调整整数的端序。": {
+    "en": "[[A0]] interprets each pair of hexadecimal digits as one byte, with values separated by whitespace. You must write [[A1]] to represent a zero-valued byte. Whitespace separating values in the text does not appear in the output, and the conversion tool does not adjust integer byte order for the user."
+  },
+  "[[O0]]返回导向编程（ROP）[[C0]] 利用程序中已有的指令片段来改变控制流。这解释了为什么即使栈上的数据不能作为指令执行，仍然需要检查写入范围和返回前的栈状态。": {
+    "en": "[[O0]]Return-oriented programming (ROP)[[C0]] uses existing instruction sequences in the program to change control flow. This explains why write bounds and the stack state before a return must still be checked even when data on the stack cannot be executed as instructions."
+  },
+  "Part A 还要检查栈和寄存器是否正确恢复。链表求和的结果放在 [[A0]]，冒泡排序要在原数组中完成。Part C 用长度 [[A1]] 到 [[A2]] 的数组测量平均 CPE，函数仍须正确处理其他合法长度。汇编后代码和栈合计受约 [[A3]] 的空间限制，自定义处理器还必须能运行通用 Y86-64 程序。": {
+    "en": "Part A also checks whether the stack and registers are restored correctly. The linked-list sum is returned in [[A0]], and bubble sort must modify the original array in place. Part C measures average CPE using arrays of lengths [[A1]] through [[A2]], but the function must still handle all other valid lengths correctly. The assembled code and stack together are subject to a space limit of approximately [[A3]], and the custom processor must also be able to run general Y86-64 programs."
+  },
+  "分支顺序地址改由 [[A0]] 携带": {
+    "en": "The sequential address of the branch is instead carried by [[A0]]."
+  },
+  "例如 [[A0]] 在 E 判断分支结果，下一拍分支进入 M，取指逻辑看 [[A1]] 和 [[A2]]。此时 [[A3]] 已属于另一条指令。[[O4]]不能把一条指令的类型和另一条指令的条件结果拼起来。[[C4]]": {
+    "en": "For example, [[A0]] determines the branch outcome in E. On the next cycle, the branch enters M, and the fetch logic examines [[A1]] and [[A2]]. By then, [[A3]] already belongs to another instruction. [[O4]]Do not combine one instruction's type with another instruction's condition result.[[C4]]"
+  },
+  "标准版中 [[A0]] 依次产生结果、条件码与条件判断，传播到第 [[A1]] 层。并行的其他短路径即使再快，也不会消掉这条依赖。": {
+    "en": "In the standard version, [[A0]] successively produces the result, condition codes, and condition evaluation, reaching layer [[A1]] in the propagation order. Other shorter paths in parallel, however fast, do not eliminate this dependency."
+  },
+  "[[O0]]Part A，写缓存模拟器。[[C0]] 给 [[A1]] 一组缓存参数和按时间排列的访存记录。每读一条，就要判断目标块在不在缓存里。若所在组已满，还要按 LRU 规则淘汰最久没有使用的块。最后统计命中、未命中和淘汰次数。": {
+    "en": "[[O0]]Part A: Write a cache simulator.[[C0]] [[A1]] receives a set of cache parameters and a time-ordered memory-access trace. For each record, it determines whether the target block is in the cache. If the selected set is full, it evicts the least recently used block according to LRU. Finally, it reports the numbers of hits, misses, and evictions."
+  },
+  "本版考查 [[A0]]、[[A1]] 和 [[A2]] 三种尺寸。Valgrind 记录程序实际访问过的地址，参考模拟器 [[A3]] 再根据这些地址统计未命中次数。": {
+    "en": "This version tests the [[A0]], [[A1]], and [[A2]] matrix sizes. Valgrind records the addresses that the program actually accesses, and the reference simulator [[A3]] then uses those addresses to count misses."
+  },
+  "可用 [[A0]] 保存缓存行": {
+    "en": "You may use [[A0]] to store cache lines."
+  },
+  "用 [[A0]] 汇总。[[A1]] 用于对照逐次访问": {
+    "en": "Summarize with [[A0]]. Use [[A1]] to compare the accesses one by one."
+  },
+  "[[A0]] 要解析两种输入。[[A1]] 处理启动程序时写的选项，[[A2]] 与 [[A3]] 处理轨迹文件中的每一行。": {
+    "en": "[[A0]] parses two kinds of input. [[A1]] processes the options supplied when the program starts, while [[A2]] and [[A3]] process each line of the trace file."
+  },
+  "[[A0]] 有 [[A1]] 行、[[A2]] 列，转置后得到 [[A3]]，要求 [[A4]]。先固定 [[A5]]，看 [[A6]] 每增加 [[A7]] 会访问哪里。": {
+    "en": "[[A0]] has [[A1]] rows and [[A2]] columns; its transpose is [[A3]], with [[A4]]. First hold [[A5]] fixed and examine which locations are accessed as [[A6]] increases by [[A7]]."
+  },
+  "朴素转置刚装入 B 的一整条缓存行，只改了其中一个整数，就去写下一行了。等到 [[A0]] 增加、程序回来写旁边的整数时，原缓存行可能早已被替换。": {
+    "en": "A naive transpose brings an entire cache line of B into the cache, modifies only one integer, and then moves on to write another line. By the time [[A0]] increases and the program returns to write the adjacent integer, the original cache line may already have been evicted."
+  },
+  "Shell Lab 要你用 C 写一个简化的 Linux 命令解释器 [[A0]]（Tiny Shell）。终端把你键入的字符交给它，[[A1]] 负责理解命令、启动程序，并跟踪程序是在运行、暂停还是已经退出。": {
+    "en": "Shell Lab asks you to write a simplified Linux command interpreter in C called [[A0]] (Tiny Shell). The terminal passes the characters you type to it, and [[A1]] interprets commands, launches programs, and tracks whether each program is running, stopped, or has exited."
+  },
+  "[[A0]] 让 Shell 查自己的作业表，列出刚才的任务。这里的 [[A1]] 是 Shell 分配的作业号。": {
+    "en": "[[A0]] makes the shell inspect its job table and list the job just created. Here, [[A1]] is the job ID assigned by the shell."
+  },
+  "[[A0]] 先把命令行拆成程序名、参数、输入输出文件和后台标记。[[A1]] 再决定由谁执行。[[A2]]、[[A3]]、[[A4]]、[[A5]]、[[A6]] 是内建命令，由 Shell 自己处理。以 [[A7]] 为例，若只让新建的子进程修改作业表，父进程看不到这次修改，也就不会开始等待。": {
+    "en": "[[A0]] first splits the command line into the program name, arguments, input and output files, and background flag. [[A1]] then decides who will execute it. [[A2]], [[A3]], [[A4]], [[A5]], and [[A6]] are built-in commands handled by the shell itself. Take [[A7]] as an example: if only the newly created child process modifies the job table, the parent does not see the modification and therefore does not begin waiting."
+  },
+  "外部程序由子进程调用 [[A0]] 启动。[[A1]] 不搜索 [[A2]]，因此要给出能直接定位程序的绝对或相对路径。本版允许同一条命令同时用 [[A3]] 和 [[A4]]，没有实现一般管道。": {
+    "en": "The child process starts external programs by calling [[A0]]. [[A1]] does not search [[A2]], so you must provide an absolute or relative path that directly locates the program. This version allows [[A3]] and [[A4]] in the same command but does not implement general pipelines."
+  },
+  "作业被信号终止时，处理函数要报告 PID 和终止信号。实验给出的 [[A0]] 支持 [[A1]] 和 [[A2]]，分别输出整数和百分号。它只实现了受限的格式化功能，不能照搬 [[A3]] 的 [[A4]] 等格式。": {
+    "en": "When a job is terminated by a signal, the handler must report its PID and the terminating signal. The [[A0]] function supplied with the lab supports [[A1]] and [[A2]], which print an integer and a percent sign, respectively. It implements only limited formatting and does not support [[A3]] formats such as [[A4]]."
+  },
+  "一次取出一个孩子的状态，此时才能用状态宏解释 [[A0]]": {
+    "en": "Reaps one child's status at a time; only then can the status macros be used to interpret [[A0]]."
+  },
+  "平时写 C 程序时，调用 [[A0]] 就能拿到一块内存，用完再调用 [[A1]]。Malloc Lab 要你自己实现这两个函数背后的管理逻辑，以及 [[A2]] 和 [[A3]]。": {
+    "en": "When writing C programs, you call [[A0]] to obtain a block of memory and call [[A1]] when you are done with it. Malloc Lab asks you to implement the management logic behind these two functions, as well as [[A2]] and [[A3]]."
+  },
+  "在 [[A0]] 里，大小相近的空闲块被放在同一条链表上。这叫[[O1]]分离空闲链表[[C1]]。它能缩小搜索范围。用相对堆起点的偏移量记录链接，还可以减少管理信息占用的空间。": {
+    "en": "In [[A0]], free blocks of similar sizes are placed on the same linked list. These are called [[O1]]segregated free lists[[C1]]. They narrow the search range. Recording links as offsets relative to the start of the heap can also reduce the space used by management information."
+  },
+  "调用 [[A0]] 时，程序只传进来一个地址，分配器怎么知道要释放多少字节？分配时，它已经在 [[A1]] 前面留了一小段空间，记录整块大小和使用状态。这段记录就是[[O2]]块头[[C2]]。用户拿到的 [[A3]] 指向紧跟在块头后面的可用空间。": {
+    "en": "When [[A0]] is called, the program passes in only an address. How does the allocator know how many bytes to free? During allocation, it has already reserved a small space before [[A1]] to record the size of the entire block and its usage status. This record is the [[O2]]block header[[C2]]. The [[A3]] returned to the user points to the usable space immediately after the block header."
+  },
+  "[[O0]]右边有足够的空闲空间。[[C0]] 把右块从空闲链表里摘下，扩大当前块。用户数据的起点不动，所以不用复制。": {
+    "en": "[[O0]]There is enough free space on the right.[[C0]] Remove the right block from the free list and extend the current block. The starting address of the user data does not move, so no copying is necessary."
+  },
+  "[[A0]] 要求两个字节区间不重叠。另行分配成功的新块和仍在使用的旧块互不重叠，可以用它复制。": {
+    "en": "[[A0]] requires that the two byte ranges not overlap. A separately allocated new block and the old block still in use do not overlap, so it can be used for copying."
+  },
+  "[[A0]] 要保证保留 [[A1]] 个字节。计算可复制的有效载荷上限时要扣掉头部等开销。本实现已分配块只有四字节头部，所以扩容时旧块可供复制的空间为 [[A2]]。": {
+    "en": "[[A0]] must preserve [[A1]] bytes. When calculating the maximum payload available for copying, subtract overhead such as the header. In this implementation, an allocated block has only a four-byte header, so the space available for copying from the old block during expansion is [[A2]]."
+  },
+  "[[A0]] 中 [[A1]] 先用除法判断乘积是否超出 [[A2]] 范围。若先乘再检查，乘积可能已经回绕成很小的数。": {
+    "en": "In [[A0]], [[A1]] first uses division to check whether the product would exceed the range of [[A2]]. If you multiply first and then check, the product may already have wrapped around to a very small number."
+  },
+  "[[A0]] 成功时取得一个 fd，[[A1]]、[[A2]]、[[A3]] 成功时返回 [[A4]]，[[A5]] 成功时再返回一个新 fd。[[O6]]客户端用原来的套接字连接，服务器保留监听套接字，另外取出已连接套接字。[[C6]]": {
+    "en": "On success, [[A0]] returns an fd; [[A1]], [[A2]], and [[A3]] return [[A4]] on success; and [[A5]] returns a new fd on success. [[O6]]The client uses the original socket to connect, while the server keeps the listening socket and obtains a separate connected socket.[[C6]]"
+  },
+  "这里的 [[A0]] 只数 [[A1]]。HTTP 头部的空行标志[[O2]]首部结束[[C2]]，正文仍需按长度或协议规定的结束方式读取。教材的 HTTP/1.0 关闭连接模型下，没有给出正文长度时可以读到正常 EOF。若声明了长度却提前结束，已经收到的内容不能作为完整响应缓存。": {
+    "en": "Here, [[A0]] counts only [[A1]]. The blank line after the HTTP headers marks [[O2]]the end of the headers[[C2]]; the body must still be read according to its length or the termination method specified by the protocol. In the textbook's HTTP/1.0 connection-close model, when no body length is given, read until normal EOF. If a length is declared but the response ends early, the received content cannot be cached as a complete response."
+  },
+  "尽量读满 [[A0]] 字节，提前遇 EOF 可以少读。可接着使用同一 [[A1]] 中已预读的数据": {
+    "en": "Attempts to read [[A0]] bytes, but may return fewer if EOF occurs early. It can then continue with data already read ahead in the same [[A1]]"
+  },
+  "[[A0]] 等指定的可结合线程退出并回收它。[[A1]] 让线程结束后自动回收线程资源。[[O2]]这两种方式都不会替程序关闭尚未关闭的连接。[[C2]] 成功创建线程后由工作线程关闭客户 fd，创建失败则由主线程关闭它。": {
+    "en": "[[A0]] waits for the specified joinable thread to exit and reaps it. [[A1]] causes thread resources to be reclaimed automatically when the thread terminates. [[O2]]Neither mechanism closes open connections on the program's behalf.[[C2]] After a thread is created successfully, the worker thread closes the client fd; if creation fails, the main thread closes it."
+  },
+  "[[A0]] 中没有对应的链接条目": {
+    "en": "[[A0]] has no corresponding symbol-table entry"
+  },
+  "传统 [[A0]] 下的全局暂定定义，链接时再按大小和对齐要求安排存储": {
+    "en": "Traditional [[A0]] uses a global tentative definition; storage is assigned during linking according to size and alignment requirements"
+  },
+  "定位和合并为 [[A0]]": {
+    "en": "Locating and coalescing take [[A0]]"
+  },
+  "单次标记可为 [[A0]]，一趟完整扫描为 [[A1]]": {
+    "en": "A single mark can be [[A0]]; one full scan takes [[A1]]"
+  },
+  "读的是共享的源对象，复制后得到的 [[A0]] 属于当前函数调用": {
+    "en": "The value read comes from the shared source object; the resulting copy [[A0]] belongs to the current function invocation."
+  },
+  "在课程 Linux 环境中均可删除空目录。[[A0]] 会递归处理目录内容，[[A1]]默认不删目录。": {
+    "en": "Either command removes an empty directory in the course Linux environment. [[A0]] will recursively handle directory contents, [[A1]] by default does not delete directories."
+  },
+  "[[A0]] 增加库搜索目录，[[A1]] 请求链接 [[A2]] 或 [[A3]]。静态库通常放在引用它的目标文件后面": {
+    "en": "[[A0]] Adds library search directories, [[A1]] requests linking against [[A2]] or [[A3]]. Static libraries are usually placed after the target files that reference them."
+  },
+  "[[A0]] 生成调试信息，[[A1]] 关闭大多数优化。[[A2]] 可以和 [[A3]] 同用，优化后变量可能没有独立的存储位置": {
+    "en": "[[A0]] Generate debug information, [[A1]] Turn off most optimizations. [[A2]] can be used together with [[A3]], and after optimization, variables may not have distinct storage locations"
   }
 }
