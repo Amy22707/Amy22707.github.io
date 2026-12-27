@@ -1,4 +1,115 @@
 {
+  "设刚进入被调函数时 [[A0]] 的值为 [[A1]]。[[A2]] 已把下一条指令的地址压在 [[A3]] 处。按 System V AMD64 约定，若参数全是 [[A4]]，第七个参数就在 [[A5]]，第八个在 [[A6]]。[[O7]]后续压栈会移动栈顶，原来那几个值仍在原地址。[[C7]]": {
+    "en": "Let [[A0]] equal [[A1]] on entry to the callee. The [[A2]] instruction has already pushed the address of the next instruction onto the stack at [[A3]]. Under the System V AMD64 calling convention, if all arguments are of type [[A4]], the seventh argument is at [[A5]] and the eighth at [[A6]]. [[O7]]Subsequent pushes move the top of the stack, but the original values stay at the same addresses.[[C7]]"
+  },
+  "当前 [[A0]]": {
+    "en": "Current [[A0]]"
+  },
+  "[[A0]] 之后": {
+    "en": "After [[A0]]"
+  },
+  "又执行 [[A0]]": {
+    "en": "After also executing [[A0]]"
+  },
+  "若还要调用别的函数，先检查调用前栈顶是否按 [[A0]] 字节对齐。返回时先撤销局部空间，再按压栈的相反顺序恢复寄存器。执行普通 [[A1]] 前，栈顶应重新指向 [[A2]] 处的返回地址。": {
+    "en": "Before making another call, check that the stack pointer is aligned to a [[A0]]-byte boundary. On return, first release the local stack space, then restore the registers in reverse push order. Just before a normal [[A1]], the stack pointer should once again point to the return address at [[A2]]."
+  },
+  "设 [[A0]] 后面紧跟 [[A1]]。加载指令在 E 阶段算出的是地址，下一拍到 M 阶段末才拿到要相加的数。": {
+    "en": "Suppose [[A0]] is immediately followed by [[A1]]. The load computes the address in E. The value needed for the addition is not available until the end of M in the next cycle."
+  },
+  "[[A0]] 等待操作数": {
+    "en": "[[A0]] waits for an operand"
+  },
+  "仍是同一条 [[A0]]，可通过转发取得访存结果": {
+    "en": "The same [[A0]] can now receive the memory result via forwarding"
+  },
+  "[[A0]] 计算和": {
+    "en": "[[A0]] computes the sum"
+  },
+  "在第 [[A0]] 拍末，[[O1]]暂停 F、D 是为了保留等待者，给 E 插气泡是为了让加载指令继续向前走，同时不让加法过早进入 E[[C1]]。如果把加载指令也冻结在 E，下一拍仍然拿不到数据。": {
+    "en": "At the end of cycle [[A0]], [[O1]]stalling F and D keeps the waiting instruction in place, while inserting a bubble into E lets the load advance without letting the addition enter E too soon[[C1]]. If the load were also frozen in E, the data would still be unavailable in the next cycle."
+  },
+  "沿用每块 [[A0]] 字节、两组、每组两行的配置，采用写回、写分配和 LRU。下表只记录第 [[A1]] 组，左边最久未用，右边最近使用，星号标记脏块。[[A2]]、[[A3]] 后面是十进制字节地址，方括号里是[[O4]]主存块号[[C4]]。": {
+    "en": "As before, the cache has [[A0]]-byte blocks and two sets of two lines each. It uses write-back, write-allocate, and LRU replacement. The table tracks only set [[A1]], from least recently used on the left to most recently used on the right. An asterisk marks a dirty block. The numbers following [[A2]] and [[A3]] are decimal byte addresses. The numbers in brackets are [[O4]]main memory block numbers[[C4]]."
+  },
+  "共 [[A0]] 次缺失、[[A1]] 次替换、[[A2]] 次写回。[[O3]]读操作也可能引起写回，写操作也可能完全不访问下一级[[C3]]。区别在于这次访问有没有挤掉旧块，以及旧块是否为脏块。": {
+    "en": "There are [[A0]] misses, [[A1]] evictions, and [[A2]] write-backs. [[O3]]A read can trigger a write-back, and a write can leave the next level untouched[[C3]]. What matters is whether the access evicts an old block and whether that block is dirty."
+  },
+  "一个成功的 [[A0]] 只把[[O1]]执行到它的那条路径[[C1]]分成两条。连续 [[A2]] 次且所有进程都执行每次 [[A3]] 时才有 [[A4]] 个进程。遇到 [[A5]]、[[A6]] 或 [[A7]]，把父进程的返回值记为真，子进程的 [[A8]] 记为假，再按短路规则决定谁继续执行。": {
+    "en": "A successful [[A0]] splits only [[O1]]the execution path that reaches it[[C1]] into two. After [[A2]] consecutive calls, you get [[A4]] processes only if every process executes every [[A3]]. For [[A5]], [[A6]], or [[A7]], treat the parent's return value as true and the child's [[A8]] as false. Then apply short-circuit evaluation to determine which processes continue."
+  },
+  "判断某串输出能否出现时，先写出每个进程内部的先后关系。父进程成功等到指定子进程终止后，等待之后的操作才能发生。这个约束不规定等待之前父子谁先运行。若使用 [[A0]]，还要按第 18 讲区分调用时刻和缓冲区真正写出的时刻。": {
+    "en": "To decide whether an output sequence is possible, first list the ordering constraints within each process. Operations after a successful wait for a specific child can occur only once that child has terminated. This says nothing about whether the parent or child runs first before the wait. When using [[A0]], distinguish the time of the call from the time the buffer is actually written out, as in Lecture 18."
+  },
+  "两次查询都要选组、核对标记，差别在于查找的对象。设页大小为 [[A0]] 字节，TLB 有 [[A1]] 组，数据 Cache 每块 [[A2]] 字节、共 [[A3]] 组。这里按物理地址查询数据 Cache。": {
+    "en": "Both lookups select a set and check a tag, but they look up different objects. Suppose each page contains [[A0]] bytes, the TLB has [[A1]] sets, and the data cache has [[A2]]-byte blocks and [[A3]] sets. Here the data cache is accessed using physical addresses."
+  },
+  "[[A0]]，即 VPN": {
+    "en": "[[A0]], the VPN"
+  },
+  "[[A0]]，即块号": {
+    "en": "[[A0]], the block number"
+  },
+  "用 [[A0]] 选块内字节": {
+    "en": "Use [[A0]] to select the byte within the block"
+  },
+  "一张 [[A0]] 页包含 [[A1]] 个 [[A2]] 字节的块。顺序读过这些块时，一条 TLB 记录就能翻译整页的地址，但每进入一个新块仍可能发生数据缺失。反过来，翻译记录被替换后，数据块也可能还在 Cache 中。": {
+    "en": "A [[A0]] page contains [[A1]] blocks of [[A2]] bytes each. When reading them sequentially, one TLB entry covers the whole page, but each new block may still cause a data cache miss. Conversely, a data block may remain cached after its translation has been evicted."
+  },
+  "沿用上例，把 [[A0]] 除以页大小 [[A1]]，可以确定物理页号为 [[A2]]，页内偏移为 [[A3]]。[[O4]]偏移可以直接还原，虚拟页号要查映射。[[C4]]": {
+    "en": "Continuing the previous example, divide [[A0]] by the page size [[A1]] to obtain the physical page number [[A2]] and the page offset [[A3]]. [[O4]]The offset can be recovered directly; the virtual page number requires a mapping lookup.[[C4]]"
+  },
+  "若只给出物理地址，通常没有唯一答案。若给出进程页表，找出映射到该物理页的所有有效 VPN，分别计算 [[A0]]。两个虚拟页可以指向同一物理页。只查 TLB 得到的是已缓存的候选映射，可能漏掉其他映射。": {
+    "en": "A physical address alone usually does not determine a unique virtual address. Given the process's page table, find all valid VPNs that map to that physical page and compute [[A0]] for each. Two virtual pages can map to the same physical page. The TLB lists only cached candidates, so it may omit other mappings."
+  },
+  "[[A0]] 成功，第一次累加就得到奇怪的数": {
+    "en": "[[A0]] succeeds, but the very first addition yields an unexpected value"
+  },
+  "[[A0]] 先读后写。先初始化整数数组，或用 [[A1]] 清零": {
+    "en": "[[A0]] reads before writing. Initialize the integer array first, or use [[A1]] to zero it."
+  },
+  "[[A0]] 后旧指针偶尔还能读出原值": {
+    "en": "After [[A0]], the old pointer sometimes still reads the original value"
+  },
+  "[[A0]] 后已把 [[A1]] 置空，仍出现释放后访问": {
+    "en": "A use-after-free still occurs even after setting [[A1]] to null following [[A0]]"
+  },
+  "其他指针可能仍指向原块，给 [[A0]] 赋值不会修改它们": {
+    "en": "Other pointers may still refer to the original block. Assigning to [[A0]] does not change them."
+  },
+  "[[O0]]握手由两端内核完成，[[A1]] 负责把排队的连接交给应用。[[C0]] 客户端发送 SYN，服务器回复 SYN 和 ACK，客户端再发 ACK。SYN 用来同步初始序列号，ACK 表示确认。因此客户端 [[A2]] 成功时，服务器程序可能还没有从 [[A3]] 返回。监听端口可以相同，内核靠连接四元组区分不同客户。": {
+    "en": "[[O0]]The kernels at both ends perform the handshake; [[A1]] hands a queued connection to the application.[[C0]] The client sends a SYN, the server replies with a SYN and ACK, and the client sends an ACK. SYN synchronizes initial sequence numbers, and ACK acknowledges receipt. When the client's [[A2]] succeeds, the server application may not yet have returned from [[A3]]. Clients can share the same listening port because the kernel distinguishes connections by their four-tuples."
+  },
+  "TCP 的两个方向可以分别结束。若客户端已发完请求，仍想读取服务器的全部回复，可以调用 [[A0]] 结束发送方向。服务器读完已有字节后再读才得到 EOF，此时仍可发回响应。正常关闭时双方各发送 FIN 并得到确认，确认和本方的 FIN 可以合并。[[O1]]读到 EOF 说明对方这一路不会再发数据，不能据此断定自己也不能写。[[C1]]": {
+    "en": "The two directions of a TCP connection can close independently. After sending its request, a client that still wants to read the entire response can call [[A0]] to close its sending side. The server sees EOF only on a read after consuming the remaining bytes and can still send a response. In an orderly close, each side sends a FIN and receives an acknowledgment. Acknowledging the peer's FIN and sending one's own FIN can be combined. [[O1]]EOF means the peer will send no more data in that direction. It does not mean you can no longer write.[[C1]]"
+  },
+  "[[A0]] 就绪与 RIO 缓冲的区别": {
+    "en": "Readiness in [[A0]] vs. Buffering in RIO"
+  },
+  "[[A0]] 查看内核中描述符的状态。[[A1]] 在用户空间还有自己的缓冲区，两者看到的字节可能不同。": {
+    "en": "[[A0]] checks descriptor state in the kernel. [[A1]] also has a user-space buffer, so the two may see different bytes."
+  },
+  "[[A0]] 报告可读，但读行函数取完现有字节后，可能继续等换行符": {
+    "en": "[[A0]] reports the descriptor as readable, but the line reader may consume the available bytes and then wait for a newline"
+  },
+  "第一次调用只返回第一行。即使内核接收队列已空，RIO 中仍有第二行，直接回到 [[A0]] 可能一直等不到新的可读事件": {
+    "en": "The first call returns only the first line. Even if the kernel receive queue is empty, RIO still has the second line. Going straight back to [[A0]] may leave the program waiting indefinitely for another readability event"
+  },
+  "把 [[A0]] 和 [[A1]] 分别理解为[[O2]]现在还能领取的空位和产品[[C2]]。例如容量为 [[A3]] 的空队列，生产者刚成功执行 [[A4]]，还在等 [[A5]]。此时数组里没有产品，空位许可却只剩 [[A6]] 份，因为它已经预订了一格。": {
+    "en": "Think of [[A0]] and [[A1]] as the numbers of [[O2]]free slots and items still available to claim[[C2]], respectively. Consider an empty queue of capacity [[A3]]. A producer has just successfully executed [[A4]] and is waiting for [[A5]]. The array contains no items, yet only [[A6]] free-slot permits remain because the producer has already reserved one slot."
+  },
+  "因此，只有没有线程处在申请与交接之间时，才能直接用 [[A0]] 核对容量。若中途暂停，还要加上生产者和消费者已领走、尚未交还的许可。队头与队尾下标相等也不能单独判空，绕一圈填满时二者同样可能相等。": {
+    "en": "Only when no thread is between claiming a permit and handing it off can you use [[A0]] alone to check the capacity. At an intermediate point, also count the permits producers and consumers have claimed but not yet returned. Equal head and tail indices alone do not imply an empty queue: they can also coincide when the queue wraps around and fills up."
+  },
+  "假设写者正独占数据，第一位读者已将人数从 [[A0]] 加到 [[A1]]，正在等待数据许可。此时人数表示[[O2]]已登记[[C2]]，还不能说明读者已经开始读。": {
+    "en": "Suppose a writer has exclusive access to the data. The first reader has incremented the count from [[A0]] to [[A1]] and is waiting for the data permit. The count tells us that the reader has [[O2]]registered[[C2]], not that it has started reading."
+  },
+  "如果先释放计数锁再等待数据，第二位读者就能把人数加到 [[A0]]。它发现自己并非第一位，便跳过数据许可的申请，直接进入仍有写者的区域。标准写法让第一位读者拿到数据许可后再放开计数锁。写者完成写入时可以直接归还数据许可，无须取得这把计数锁。": {
+    "en": "If the first reader releases the count lock before waiting for access to the data, the second reader can increment the count to [[A0]]. Seeing that it is not the first reader, it skips acquiring the data permit and enters while the writer is still inside. In the standard implementation, the first reader holds the count lock until it has acquired the data permit. The writer can return that permit when it finishes without acquiring the count lock."
+  },
+  "统一加锁顺序破坏的是[[O0]]循环等待[[C0]]。检查一段代码能否死锁时，尝试写出让每个线程都停住的执行顺序。仅看到一个线程阻塞还不够，持有资源的线程如果能独立运行到释放操作，等待就有机会结束。": {
+    "en": "A consistent lock acquisition order breaks [[O0]]circular wait[[C0]]. To check for a possible deadlock, try to construct an execution order that leaves every thread stuck. One blocked thread is not enough: if the resource holder can reach the release operation independently, the wait can still end."
+  },
   "[[O0]]对象被共享，不等于已经发生数据竞争。[[C0]] 还要找出访问是否落在同一内存位置、是否有写入、是否有同步。两个线程分别写同一数组的奇偶下标，可以没有数据竞争。如果写的是同一缓存行上的不同元素，缓存行仍可能在核心间反复传递，影响性能，这叫伪共享。": {
     "en": "[[O0]]Sharing an object does not necessarily mean that a data race has occurred.[[C0]] You must also check whether accesses target the same memory location, whether either access writes, and whether synchronization is present. Two threads writing to even and odd indices of the same array may avoid a data race. If they write to different elements on the same cache line, the line may still shuttle between cores and hurt performance; this is called false sharing."
   },
@@ -1468,9 +1579,6 @@
   },
   "[[A0]] 先走，计数从 [[A1]] 变成 [[A2]]，还不能放行写者。[[A3]] 离开时计数变成 [[A4]]，归还 [[A5]]，[[A6]] 才能写。": {
     "en": "[[A0]] leaves first; the count changes from [[A1]] to [[A2]], so writers cannot proceed yet. When [[A3]] leaves, the count becomes [[A4]], releasing [[A5]], and only then can [[A6]] write."
-  },
-  "第一位读者如果遇到正在写的线程，会[[O0]]拿着 [[A1]] 等 [[A2]][[C0]]。这样后来的读者无法把计数加到 [[A3]] 后绕过等待。写者退出只需 [[A4]]，不需要 [[A5]]，因此此处有继续执行的路径。": {
-    "en": "If the first reader encounters a thread that is writing, it will [[O0]]hold [[A1]] and wait for [[A2]][[C0]]. Thus, later readers cannot increment the count to [[A3]] and bypass the wait. Writers only need to [[A4]] upon exiting, and [[A5]] is not needed, so there is a path to continue execution here."
   },
   "再看 [[A0]] 依次到达的情形。[[A1]] 先取得 [[A2]]，等 [[A3]] 读完。[[A4]] 这次在 [[A5]] 处等待。[[A6]] 退出时[[O7]]不用再申请 [[A8]][[C7]]，所以可以归还 [[A9]]，让 [[A10]] 开始写。如果还有其他写者已经登记，[[A11]] 继续由写者这一组占用，直到最后一位写者退出。连续到来的写者也可能让读者饥饿。": {
     "en": "Next, consider [[A0]] arriving in sequence. [[A1]] first acquires [[A2]] and waits for [[A3]] to finish reading. This time, [[A4]] waits at [[A5]]. On exit, [[A6]] [[O7]]does not need to acquire [[A8]] again[[C7]], so it can release [[A9]] and allow [[A10]] to start writing. If other writers have already registered, [[A11]] remains held by the writer group until the last writer exits. A continuous stream of writers can also starve readers."
