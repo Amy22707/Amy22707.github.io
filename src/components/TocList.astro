@@ -1,0 +1,24 @@
+---
+interface Section {
+  slug: string;
+  text: string;
+  children: Section[];
+}
+interface Props { sections: Section[] }
+const { sections } = Astro.props;
+---
+
+<ol>
+  {sections.map(({ slug, text, children }) => (
+    <li>
+      {children.length ? (
+        <details>
+          <summary><a href={`#${slug}`}>{text}</a></summary>
+          <Astro.self sections={children} />
+        </details>
+      ) : (
+        <a href={`#${slug}`}>{text}</a>
+      )}
+    </li>
+  ))}
+</ol>

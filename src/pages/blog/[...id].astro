@@ -2,6 +2,7 @@
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PostDates from "../../components/PostDates.astro";
+import TocList from "../../components/TocList.astro";
 import GiscusComments from "../../components/GiscusComments.astro";
 import { getTagHref } from "../../utils/blogTags";
 
@@ -21,21 +22,26 @@ export async function getStaticPaths() {
 
 const { post, previousPost, nextPost } = Astro.props;
 const { Content, headings } = await render(post);
-const tocHeadings = headings.filter((heading) => heading.depth >= 1 && heading.depth <= 4);
+type Section = (typeof headings)[number] & { children: Section[] };
+const tocHeadings: Section[] = [];
+const parents: Section[] = [];
+for (const heading of headings) {
+  if (heading.depth > 4) continue;
+  while (parents.length && parents[parents.length - 1].depth >= heading.depth) parents.pop();
+  const section = { ...heading, children: [] };
+  (parents.at(-1)?.children ?? tocHeadings).push(section);
+  parents.push(section);
+}
 ---
 
 <BaseLayout title={post.data.title} description={post.data.description}>
   <div class:list={["article-layout", tocHeadings.length === 0 && "without-toc"]}>
     {tocHeadings.length > 0 && (
       <aside class="article-toc" aria-label="Table of contents">
-        <p>On this page</p>
-        <ol>
-          {tocHeadings.map((heading) => (
-            <li class={`toc-depth-${heading.depth}`}>
-              <a href={`#${heading.slug}`}>{heading.text}</a>
-            </li>
-          ))}
-        </ol>
+        <details open>
+          <summary class="toc-title">On this page</summary>
+          <TocList sections={tocHeadings} />
+        </details>
       </aside>
     )}
 
@@ -85,3 +91,56 @@ const tocHeadings = headings.filter((heading) => heading.depth >= 1 && heading.d
     </article>
   </div>
 </BaseLayout>
+
+<script>
+  const toc = document.querySelector<HTMLElement>(".article-toc");
+  if (toc) {
+    const links = new Map(
+      Array.from(toc.querySelectorAll<HTMLAnchorElement>("a"), link => [link.hash, link] as const)
+    );
+    function reveal(link: HTMLAnchorElement) {
+      for (let branch = link.closest("details"); branch; branch = branch.parentElement?.closest("details") ?? null) {
+        branch.open = true;
+      }
+    }
+    function followHash() {
+      const link = links.get(location.hash);
+      if (!link) return;
+      reveal(link);
+      const bounds = link.getBoundingClientRect();
+      const panel = toc!.getBoundingClientRect();
+      if (bounds.top < panel.top || bounds.bottom > panel.bottom) {
+        toc!.scrollTop += bounds.top - panel.top - panel.height / 3;
+      }
+    }
+    toc.addEventListener("click", event => {
+      if (event.target instanceof HTMLAnchorElement && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+        reveal(event.target);
+      }
+    });
+    followHash();
+    window.addEventListener("hashchange", followHash);
+
+    // Mark the reading position without reopening branches the reader closed.
+    const sections = Array.from(links.values()).map(link => ({
+      link, heading: document.getElementById(link.getAttribute("href")!.slice(1))
+    })).filter(item => item.heading);
+    let active: HTMLAnchorElement | undefined;
+    function markCurrent() {
+      let low = 0, high = sections.length;
+      while (low < high) {
+        const mid = (low + high) >>> 1;
+        if (sections[mid].heading!.getBoundingClientRect().top <= 112) low = mid + 1;
+        else high = mid;
+      }
+      const next = sections[low - 1]?.link;
+      if (active === next) return;
+      active?.removeAttribute("aria-current");
+      next?.setAttribute("aria-current", "location");
+      active = next;
+    }
+    markCurrent();
+    window.addEventListener("scroll", markCurrent, { passive: true });
+    window.addEventListener("resize", markCurrent);
+  }
+</script>

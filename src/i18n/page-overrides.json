@@ -1,4 +1,36 @@
 {
+  "index.html": {
+    "Background": {
+      "zh": "个人背景"
+    },
+    "I'm Xue Zhiyao, an undergraduate at Peking University. I study Information and Computing Science in the Zhi Class at PKU EECS.": {
+      "zh": "我是薛之瑶，北京大学信息科学技术学院智班本科生，专业是信息与计算科学。"
+    },
+    "Research Interests": {
+      "zh": "研究兴趣"
+    },
+    "My research interests center on AI agents and AI systems, with a focus on efficient inference for large language models.": {
+      "zh": "我的研究兴趣是智能体与 AI 系统，尤其关注大语言模型的高效推理。"
+    },
+    "AI & Systems": {
+      "zh": "人工智能与系统"
+    },
+    "LLM Inference": {
+      "zh": "大模型推理"
+    },
+    "Model Training & Evaluation": {
+      "zh": "模型训练与评估"
+    },
+    "Concurrent Programming": {
+      "zh": "并发编程"
+    },
+    "Application Development": {
+      "zh": "应用开发"
+    },
+    "Browser Extensions": {
+      "zh": "浏览器扩展"
+    }
+  },
   "blog/december2026/index.html": {
     "倒排文档": {
       "en": "Inverted Index"
