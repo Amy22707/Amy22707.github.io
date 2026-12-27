@@ -3,6 +3,7 @@ title: ICS学习笔记
 description: 计算机系统导论
 publishedAt: 2026-10-03
 updatedAt: 2026-12-20
+draft: false
 pinned: true
 pinOrder: 1
 tags:

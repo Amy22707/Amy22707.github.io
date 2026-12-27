@@ -11,11 +11,38 @@ source whenever you push the homepage's `main` branch to its normal GitHub remot
 npm.cmd run setup:studio-sync
 ```
 
-The installer creates only `.git/hooks/pre-push`, which delegates to the tracked
-`.githooks/pre-push`. It does not change `core.hooksPath` or replace existing
-post-commit/post-checkout hooks. If a different pre-push hook or custom hooks path
+The installer creates `pre-commit` and `pre-push` in `.git/hooks`, delegating to
+the matching files under `.githooks`. It does not change `core.hooksPath` or replace existing
+post-commit/post-checkout hooks. If a different hook of either name or custom hooks path
 already exists, installation stops rather than overwriting it. Each new clone needs
 this setup once and needs the separate Studio checkout in the location above.
+
+## Blog drafts
+
+Use this front matter for a new post in `src/content/blog/`:
+
+```yaml
+---
+title: "Post title"
+description: "Short description"
+publishedAt: 2026-12-28
+updatedAt: 2026-12-28
+draft: true
+pinned: false
+pinOrder: 100
+tags: []
+---
+```
+
+The commit hook unstages Markdown and MDX drafts without changing the local
+files. A draft-only commit stops. To publish, set `draft: false`, stage the file
+again, commit and push normally. An omitted draft flag still means published.
+Changing a published post back to a draft keeps the last committed version
+public; it does not remove existing Git history. The push check blocks outgoing
+commits containing drafts even if a later commit removes them.
+
+These checks run locally. Install the hooks in each clone and use a Git client
+that runs hooks. Attachments outside the post are separate files.
 
 ## Normal use
 

@@ -3,6 +3,9 @@ title: Hello World
 description: 建站杂谈
 publishedAt: 2026-07-06
 updatedAt: 2026-07-06
+draft: false
+pinned: false
+pinOrder: 100
 tags:
   - Astro
   - 前端

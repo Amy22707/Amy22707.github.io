@@ -3,6 +3,9 @@ title: 26fall数算做题记录 - October
 description: 2026.10做题记录
 publishedAt: 2026-10-01
 updatedAt: 2026-10-30
+draft: false
+pinned: false
+pinOrder: 100
 tags:
   - 算法
   - Cpp

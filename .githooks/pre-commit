@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+if command -v node >/dev/null 2>&1; then
+  node=node
+else
+  node=/c/Program\ Files/nodejs/node.exe
+fi
+exec "$node" --input-type=module -e 'import { excludeDrafts } from "./scripts/blog-drafts.mjs"; try { excludeDrafts(process.cwd()); } catch (error) { console.error(error.message); process.exitCode = 1; }'

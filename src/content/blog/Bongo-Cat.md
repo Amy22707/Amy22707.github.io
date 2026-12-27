@@ -3,6 +3,9 @@ title: Bongo Cat连点器脚本
 description: 基于Windows的连续键盘输入
 publishedAt: 2026-10-25
 updatedAt: 2026-10-25
+draft: false
+pinned: false
+pinOrder: 100
 tags:
   - Python
   - 游戏

@@ -11,13 +11,21 @@ try {
   const hooks = resolve(root, git(root, ['rev-parse', '--git-path', 'hooks']).stdout.trim());
   const within = relative(root, hooks);
   if (within.startsWith('..') || isAbsolute(within)) throw new Error('Hook directory is outside this workspace. Install manually; no external metadata was changed.');
-  const destination = resolve(hooks, 'pre-push');
-  let previous = '';
-  try { if ((await lstat(destination)).isSymbolicLink()) throw new Error('Refusing to overwrite a symlinked pre-push hook.'); previous = await readFile(destination, 'utf8'); } catch (error) { if (error.code !== 'ENOENT') throw error; }
-  if (previous && !previous.includes(marker)) throw new Error('A pre-push hook already exists. It was not overwritten; chain the tracked .githooks/pre-push manually.');
-  const content = '#!/bin/sh\n' + marker + '\nrepo_root="$(git rev-parse --show-toplevel)" || exit 1\nexec sh "$repo_root/.githooks/pre-push" "$@"\n';
+  const names = ['pre-commit', 'pre-push'];
+  for (const name of names) {
+    const destination = resolve(hooks, name);
+    try {
+      if ((await lstat(destination)).isSymbolicLink()) throw new Error(`Refusing to overwrite a symlinked ${name} hook.`);
+      const previous = await readFile(destination, 'utf8');
+      if (previous && !previous.includes(marker)) throw new Error(`Existing ${name} hook found. Chain .githooks/${name} manually.`);
+    } catch (error) { if (error.code !== 'ENOENT') throw error; }
+  }
   await mkdir(hooks, { recursive: true });
-  await writeFile(destination, content, { mode: 0o755 });
-  await chmod(destination, 0o755);
-  console.log('Studio pre-push synchronization installed. Existing post-commit/post-checkout hooks were preserved. No commits or pushes were made.');
+  for (const name of names) {
+    const destination = resolve(hooks, name);
+    const content = '#!/bin/sh\n' + marker + '\nrepo_root="$(git rev-parse --show-toplevel)" || exit 1\nexec sh "$repo_root/.githooks/' + name + '" "$@"\n';
+    await writeFile(destination, content, { mode: 0o755 });
+    await chmod(destination, 0o755);
+  }
+  console.log('Blog draft protection and Studio synchronization installed. No commits or pushes were made.');
 } catch(error) { console.error(error.message); process.exitCode=1; }
